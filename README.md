@@ -75,7 +75,7 @@ You need Python 3.12 or later. Running tasks needs Linux x86-64 with Docker Engi
 ```sh
 pip install harbor==0.22.0
 export ANTHROPIC_API_KEY=...
-harbor run -d accelerate-bench/accelerate-bench@v1.1 \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 
@@ -198,9 +198,18 @@ When you report results, run each task once, keep infrastructure and API failure
 
 CI runs the downloader tests and checks the 33 contamination markers on Python 3.12 and 3.13. To run the tests locally: `python -m unittest discover -s tests -p test_download_data.py -v`.
 
-## Version 1.1
+## Version 1.1 and `v1.1-rc1`
 
-Version 1.1 is the version evaluated in the paper. It starts from task source `20261010-v5-timing3` and includes the later v1.1 revisions of MHM2, Fluidity, SU2 and IO500. [PACKAGING.md](public-release/PACKAGING.md) describes each change and how the archive is verified; the [v1.1 release](https://github.com/AdAstraAbyssoque/accelerate-bench/releases/tag/v1.1) lists the archive and its checksums.
+Version 1.1 is the version evaluated in the paper. It starts from task source `20261010-v5-timing3` and includes the later v1.1 revisions of MHM2, Fluidity, SU2 and IO500.
+
+`v1.1-rc1` is a packaging and Harbor compatibility release candidate on top of v1.1 with **no changes to task prompts, source code, workloads, correctness checks or scoring**:
+
+- **`nemo-lock-exchange`**: removed the broken empty `tests/docker-compose.yaml` sidecar stub (`harbor-docker-egress-control-sidecar`).
+- **`tucker-reconstruction`**: removed empty `environment.docker_image = ""` from `task.toml` and `pull_policy: never` from `environment/docker-compose.yaml`.
+- **Build timeouts (9 tasks)**: added `build_timeout_sec = 3600` to `[environment]` and `[verifier.environment]` for `abyss-genome-assembly`, `lammps-molecular-dynamics`, `openfoam-cavity-piso`, `qibotn-tensor-network-circuits`, `quest-circuit-simulation`, `su2-transonic-euler`, `thundersvm-train-predict`, `tucker-reconstruction` and `wtdbg2-long-read-assembly`.
+- **Schema hygiene (6 tasks)**: removed legacy `replay_apt`/`replay_pip` keys and moved `[security]`/`[public_judge]` under `[metadata]` in `lammps-molecular-dynamics`, `openfoam-cavity-piso`, `qibotn-tensor-network-circuits`, `quest-circuit-simulation`, `thundersvm-train-predict` and `tucker-reconstruction` (also removed stale internal flags from `tucker-reconstruction` `[metadata]`).
+
+[PACKAGING.md](public-release/PACKAGING.md) describes each change and how the archive is verified; the [`v1.1-rc1` release](https://github.com/AdAstraAbyssoque/accelerate-bench/releases/tag/v1.1-rc1) (and original [`v1.1` release](https://github.com/AdAstraAbyssoque/accelerate-bench/releases/tag/v1.1)) list the archives and their checksums.
 
 ## Data use, licenses and contamination
 
@@ -228,4 +237,4 @@ Contact: Bowen Liu ([bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hku
 
 Accelerate Bench 评测编码 agent 能否在保持结果正确的前提下，让完整的科学计算应用跑得更快。发布版本为论文评测所用的 v1.1，共 32 道题，以 Harbor 任务包的形式发布。
 
-最快的上手方式是 Harbor Hub：除 ICON 外的 31 道题已发布为 Harbor 数据集 [`accelerate-bench/accelerate-bench`](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench)，无需申请，`harbor run -d accelerate-bench/accelerate-bench@v1.1 -a claude-code -m anthropic/模型名` 即可运行。完整的 32 题发布包需在[数据集页面](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench)登录并提交表单，访问权限会自动开通。用 `scripts/download_data.py` 下载并逐文件校验。复现论文设置（绑定物理核）请用 `public-release/native_run.py`。每题得分为 r = C × max(0, 1 − T_候选 / T_基线)，Score@1 为 32 题平均。题目仅供评测，请勿用于训练。
+最快的上手方式是 Harbor Hub：除 ICON 外的 31 道题已发布为 Harbor 数据集 [`accelerate-bench/accelerate-bench`](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench)，无需申请，`harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -a claude-code -m anthropic/模型名` 即可运行。完整的 32 题发布包需在[数据集页面](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench)登录并提交表单，访问权限会自动开通。用 `scripts/download_data.py` 下载并逐文件校验。复现论文设置（绑定物理核）请用 `public-release/native_run.py`。每题得分为 r = C × max(0, 1 − T_候选 / T_基线)，Score@1 为 32 题平均。题目仅供评测，请勿用于训练。

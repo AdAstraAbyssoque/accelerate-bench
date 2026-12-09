@@ -2,14 +2,21 @@
 
 The code repository contains the downloader, the native Harbor runner and its profile, provenance records and the frozen canonical manifest. The controlled task assets are delivered as Harbor task packages by the [Hugging Face dataset](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench). The exact archive name, size and SHA-256 are pinned in [data-release.json](../data-release.json).
 
-The archive contains benchmark v1.1, the version evaluated in the paper. It starts from task source `20261010-v5-timing3`; for four tasks, the files that changed for v1.1 are taken from the task packages used in the v1.1 runs:
+The archive contains benchmark `v1.1-rc1`, a packaging and Harbor compatibility release candidate on top of paper benchmark v1.1 (no changes to task prompts, source code, workloads, correctness checks or scoring). Version 1.1 starts from task source `20261010-v5-timing3`; for four tasks, the files that changed for v1.1 are taken from the task packages used in the v1.1 runs:
 
 - `mhm2-metagenome-assembly`: task version 1.1.1, with a revised statement, revised correctness checks and the updated reference source archive;
 - `fluidity-heat-checkpoint`: the output parser accepts all valid VTK appended encodings, and the Ubuntu packages the task depends on are bundled in `.fluidity-ppa/` instead of being installed from the online PPA;
 - `su2-transonic-euler`: verifier time limit 14,000 s instead of 3,600 s, with command timeouts reported as evaluation errors;
 - `io500-file-io`: the system-call trace parser accepts restarted `wait4` records, and strace runs with `--seccomp-bpf`.
 
-The HF archive includes 32 task packages with 3,772 embedded canonical files. Besides the task packages and `canonical/manifest.json`, it contains only release notices: a README, licenses and third-party notices, citation metadata and the contamination markers. Two ICON grid destinations are hydrated from the original official source and checked against their frozen hashes, giving the complete 3,774-file task tree. Instructions, reference software, private judges, fixtures and scoring remain part of that tree. A judge's private execution role is distinct from whether its source is distributed.
+On top of v1.1, `v1.1-rc1` applies packaging and Harbor `task.toml`/Compose compatibility fixes across 10 tasks:
+
+- `nemo-lock-exchange`: deleted the broken empty `tests/docker-compose.yaml` sidecar stub (`harbor-docker-egress-control-sidecar`);
+- `tucker-reconstruction`: removed `environment.docker_image = ""` from `task.toml` and `pull_policy: never` from `environment/docker-compose.yaml`, and stripped stale internal flags from `[metadata]`;
+- 9 tasks missing `build_timeout_sec` (`abyss-genome-assembly`, `lammps-molecular-dynamics`, `openfoam-cavity-piso`, `qibotn-tensor-network-circuits`, `quest-circuit-simulation`, `su2-transonic-euler`, `thundersvm-train-predict`, `tucker-reconstruction`, `wtdbg2-long-read-assembly`): added `build_timeout_sec = 3600` to `[environment]` and `[verifier.environment]`;
+- 6 tasks (`lammps-molecular-dynamics`, `openfoam-cavity-piso`, `qibotn-tensor-network-circuits`, `quest-circuit-simulation`, `thundersvm-train-predict`, `tucker-reconstruction`): removed legacy `replay_apt`/`replay_pip` keys and moved top-level `[security]`/`[public_judge]` sections under `[metadata]`.
+
+The HF archive includes 32 task packages with 3,771 embedded canonical files (down from 3,772 in v1.1 due to removing `nemo-lock-exchange/tests/docker-compose.yaml`). Besides the task packages and `canonical/manifest.json`, it contains only release notices: a README, licenses and third-party notices, citation metadata and the contamination markers. Two ICON grid destinations are hydrated from the original official source and checked against their frozen hashes, giving the complete 3,773-file task tree. Instructions, reference software, private judges, fixtures and scoring remain part of that tree. A judge's private execution role is distinct from whether its source is distributed.
 
 The downloader verifies the whole archive, the embedded canonical manifest, every included task file's content/size/mode and the complete directory inventory. It rejects links, special members, traversal, duplicate entries, missing or unexpected canonical files, and drift in hashes or modes. It verifies through a temporary directory, exclusively creates the destination and links verified regular files without replacing destination entries. Existing `canonical/tasks/` directories are preserved, including concurrent creation. A filesystem error during installation leaves the partial destination for inspection and reports failure. Its `--verify-only` option performs full verification without installing.
 

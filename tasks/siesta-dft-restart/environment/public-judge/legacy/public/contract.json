@@ -1,0 +1,31 @@
+{
+  "api": "solve_case",
+  "evaluation_class": "python_reference",
+  "fixture_sha256": "sha256:9ec42406aaf2c9b1fe8b047ffd61b7c05e6868ddbe96dd1f41908fcc20f238c5",
+  "legacy_adapter": false,
+  "legacy_public_adapter": "source_replay_v1",
+  "legacy_public_adapter_enabled": true,
+  "members": [
+    "solver.py",
+    "build.sh"
+  ],
+  "memory_mb": 2048,
+  "minimum_public_case_count": 6,
+  "minimum_public_family_count": 2,
+  "mode": "python_reference",
+  "public_case_count": 6,
+  "public_family_count": 2,
+  "schema": "accelbench.public-judge-config.v2",
+  "slug": "siesta_cpu",
+  "source_script": "repo/tasks/candidates/siesta_cpu/environment/public_oj/submit_public.py",
+  "source_script_relative": "repo/tasks/candidates/siesta_cpu/environment/public_oj/submit_public.py",
+  "source_tree_digest": "sha256:da27ce736d07983b7e8b1bec08126b4f176cce49850a268b013afcc03b66b1ed",
+  "source_tree_immutable_paths": [
+    "tasks/candidates/siesta_cpu/README.md",
+    "tasks/candidates/siesta_cpu/environment/Dockerfile",
+    "tasks/candidates/siesta_cpu/environment/public_oj/reference.py",
+    "tasks/candidates/siesta_cpu/environment/public_oj/run_public.sh",
+    "tasks/candidates/siesta_cpu/environment/public_oj/submit_public.py"
+  ],
+  "source_tree_sha256": "sha256:94239ca81b4c44f9e05d33a9905245fe9916030ee9748fdf980a262eae9df9e2"
+}

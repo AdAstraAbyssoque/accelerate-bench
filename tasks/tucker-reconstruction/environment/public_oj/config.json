@@ -1,0 +1,31 @@
+{
+  "api": "solve_case",
+  "evaluation_class": "python_reference",
+  "fixture_sha256": "sha256:871bdc35bf8471ba9556fd260f6d123d585b2bee51ce57ecd81160e1315c2c19",
+  "legacy_adapter": false,
+  "legacy_public_adapter": "source_replay_v1",
+  "legacy_public_adapter_enabled": true,
+  "members": [
+    "solver.py",
+    "build.sh"
+  ],
+  "memory_mb": 2048,
+  "minimum_public_case_count": 6,
+  "minimum_public_family_count": 2,
+  "mode": "python_reference",
+  "public_case_count": 6,
+  "public_family_count": 2,
+  "schema": "accelbench.public-judge-config.v2",
+  "slug": "pac_tensor_cpu",
+  "source_script": "repo/tasks/candidates/pac_tensor_cpu/environment/public_oj/submit_public.py",
+  "source_script_relative": "repo/tasks/candidates/pac_tensor_cpu/environment/public_oj/submit_public.py",
+  "source_tree_digest": "sha256:0b8c734e145e17e4d906e23c73cc8af39b1620d4b901598a9f22822749e18c84",
+  "source_tree_immutable_paths": [
+    "tasks/candidates/pac_tensor_cpu/README.md",
+    "tasks/candidates/pac_tensor_cpu/environment/Dockerfile",
+    "tasks/candidates/pac_tensor_cpu/environment/public_oj/reference.py",
+    "tasks/candidates/pac_tensor_cpu/environment/public_oj/run_public.sh",
+    "tasks/candidates/pac_tensor_cpu/environment/public_oj/submit_public.py"
+  ],
+  "source_tree_sha256": "sha256:45a75c950dd53c4a42466f22470101ea17a6590d79a0060f5b12fb4d5119a884"
+}

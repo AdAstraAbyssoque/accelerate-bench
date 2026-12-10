@@ -1,0 +1,174 @@
+# Harbor Hub leaderboard definition for Accelerate Bench v1.1.
+#
+# Existing Hub entry:
+# leaderboard_id: d6a848b8-8b2e-4a63-b830-01e1a9cf1f6b
+# package: accelerate-bench/accelerate-bench
+# name: main
+# visibility: public
+#
+# Reconcile Hub definition (requires org-owner HARBOR_API_KEY):
+#   harbor hub leaderboard update accelerate-bench/accelerate-bench/main \
+#     --config leaderboard/leaderboard.yaml
+package: accelerate-bench/accelerate-bench
+name: main
+title: Accelerate Bench
+description: >-
+  Official Benchmark v1.1 results (paper Table 1): 16 coding agents evaluated
+  across all 32 scientific optimization tasks (including ICON) under pinned-CPU
+  native scoring (one run per agent and task). Full per-task breakdown at
+  [acceleratebench.com](https://acceleratebench.com/#leaderboard). † Three
+  Claude Opus 5.5 runs (Graph sparsification, PRESTO, VPIC) were stopped by the
+  provider's safety system and count as 0 (65.6% on the other 29 tasks).
+visibility: public
+dataset_version_ids:
+- 2c9a8b93-0060-45d4-b9d9-0817e1e14ccf
+- e2cc4438-79c1-43e8-9f29-7057040219b8
+metadata_schema:
+  type: object
+  required:
+  - model_display
+  - agent_display
+  - reasoning_effort
+  - model_org
+  - agent_org
+  - date
+  - display_date
+  properties:
+    model_display:
+      type: string
+      minLength: 1
+    agent_display: &link_or_uri
+      oneOf:
+      - type: string
+        format: uri
+        minLength: 1
+      - type: object
+        required:
+        - url
+        - label
+        properties:
+          url:
+            type: string
+            format: uri
+            minLength: 1
+          label:
+            type: string
+            minLength: 1
+        additionalProperties: false
+    reasoning_effort:
+      type: string
+      minLength: 1
+    model_org: *link_or_uri
+    agent_org: *link_or_uri
+    date:
+      type: string
+      pattern: ^\d{4}-\d{2}-\d{2}$
+    display_date:
+      type: string
+      minLength: 1
+  additionalProperties: false
+metrics_schema:
+  type: object
+  required:
+  - score_at_1
+  - display_score_at_1
+  - gm_speedup
+  - display_gm_speedup
+  - a_125
+  - display_a_125
+  - a_2
+  - display_a_2
+  properties:
+    score_at_1:
+      type: number
+      minimum: 0
+      maximum: 100
+    display_score_at_1:
+      type: string
+      minLength: 1
+    gm_speedup:
+      type: number
+      minimum: 0
+    display_gm_speedup:
+      type: string
+      minLength: 1
+    a_125:
+      type: number
+      minimum: 0
+      maximum: 100
+    display_a_125:
+      type: string
+      minLength: 1
+    a_2:
+      type: number
+      minimum: 0
+      maximum: 100
+    display_a_2:
+      type: string
+      minLength: 1
+  additionalProperties: false
+columns:
+- id: model_display
+  type: text
+  header: Model
+  accessor: metadata.model_display
+- id: agent_display
+  type: link
+  header: Agent
+  accessor: metadata.agent_display
+- id: reasoning_effort
+  type: text
+  header: Effort
+  accessor: metadata.reasoning_effort
+- id: score_at_1
+  type: number
+  align: right
+  header: Score@1
+  accessor: metrics.score_at_1
+  description: Mean correctness-gated runtime savings (%) across all 32 tasks.
+  display_type: markdown
+  display_accessor: metrics.display_score_at_1
+- id: gm_speedup
+  type: number
+  align: right
+  header: GM Speedup
+  accessor: metrics.gm_speedup
+  description: Geometric mean speedup across 32 tasks (failures count as 1.0x).
+  display_type: text
+  display_accessor: metrics.display_gm_speedup
+- id: a_125
+  type: number
+  align: right
+  header: A1.25
+  accessor: metrics.a_125
+  description: Share of tasks correct and at least 1.25x faster (%).
+  display_type: text
+  display_accessor: metrics.display_a_125
+- id: a_2
+  type: number
+  align: right
+  header: A2
+  accessor: metrics.a_2
+  description: Share of tasks correct and at least 2.0x faster (%).
+  display_type: text
+  display_accessor: metrics.display_a_2
+- id: model_org
+  type: link
+  header: Model Org
+  accessor: metadata.model_org
+- id: agent_org
+  type: link
+  header: Agent Org
+  accessor: metadata.agent_org
+- id: date
+  type: date
+  align: right
+  header: Date
+  accessor: metadata.date
+  display_type: text
+  display_accessor: metadata.display_date
+rank_by:
+- accessor: metrics.score_at_1
+  direction: desc
+- accessor: metrics.gm_speedup
+  direction: desc

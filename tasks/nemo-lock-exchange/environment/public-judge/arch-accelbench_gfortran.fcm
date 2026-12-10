@@ -1,0 +1,20 @@
+# Reproducible GNU/OpenMPI/NetCDF build used by the AccelBench judge image.
+%NCDF_INC            -I/usr/include
+%NCDF_LIB            -lnetcdff -lnetcdf
+
+%CPP                 cpp -Dkey_nosignedzero
+%FC                  mpif90 -c -cpp
+%FCFLAGS             -fdefault-real-8 -O2 -fcray-pointer -ffree-line-length-none
+%FFLAGS              %FCFLAGS
+%LD                  mpif90
+%LDFLAGS
+%FPPFLAGS            -P -traditional
+%AR                  ar
+%ARFLAGS             rs
+%MK                  make
+%USER_INC            %NCDF_INC
+%USER_LIB            %NCDF_LIB
+
+%CC                  cc
+%CFLAGS              -O0
+

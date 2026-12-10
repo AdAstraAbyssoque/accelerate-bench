@@ -1,0 +1,13 @@
+{
+  "schema_version": "accelbench.palabos-cpu-public-fixture.v2",
+  "profile": "public",
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id)",
+  "cases": [
+    {"case_id":"public_poiseuille_01","family":"poiseuille_flow","width":16,"height":12,"density":1.0,"relaxation":0.8,"boundary":"periodic_x","steps":18,"phase":0.25,"amplitude":0.018,"drive":0.006,"wall_speed":0.0},
+    {"case_id":"public_poiseuille_02","family":"poiseuille_flow","width":20,"height":15,"density":1.2,"relaxation":0.7,"boundary":"bounce_back_y","steps":23,"phase":1.5,"amplitude":0.024,"drive":0.008,"wall_speed":0.002},
+    {"case_id":"public_poiseuille_03","family":"poiseuille_flow","width":24,"height":18,"density":0.9,"relaxation":0.6,"boundary":"periodic_x","steps":29,"phase":2.75,"amplitude":0.013,"drive":0.004,"wall_speed":0.0},
+    {"case_id":"public_shear_01","family":"shear_wave","width":18,"height":14,"density":1.1,"relaxation":0.75,"boundary":"periodic_xy","steps":20,"phase":0.5,"amplitude":0.021,"drive":0.0,"wall_speed":0.0},
+    {"case_id":"public_shear_02","family":"shear_wave","width":22,"height":16,"density":0.8,"relaxation":0.65,"boundary":"bounce_back_y","steps":26,"phase":3.25,"amplitude":0.016,"drive":0.0,"wall_speed":0.0015},
+    {"case_id":"public_shear_03","family":"shear_wave","width":26,"height":20,"density":1.3,"relaxation":0.55,"boundary":"periodic_xy","steps":32,"phase":4.5,"amplitude":0.027,"drive":0.0,"wall_speed":0.0}
+  ]
+}

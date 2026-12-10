@@ -1,0 +1,97 @@
+{
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "case_digest": "sha256:9d91099b0954d4ffd1f2416e1ffef4bafac110075c5a02f99dc7f8f5874195d6",
+      "case_id": "public_heldout_00",
+      "family": "general_reciprocal_vectors",
+      "family_mode": 0,
+      "lmax": 4,
+      "repetitions": 5,
+      "seed": 5836882691524622008,
+      "vector_count": 20000
+    },
+    {
+      "case_digest": "sha256:11c8d469b8d568fed831b9fd08c6658e69648109e76ec7b312bf548c24cefaab",
+      "case_id": "public_heldout_01",
+      "family": "general_reciprocal_vectors",
+      "family_mode": 0,
+      "lmax": 8,
+      "repetitions": 5,
+      "seed": 8210859175287843993,
+      "vector_count": 30000
+    },
+    {
+      "case_digest": "sha256:61f4566d216fdf8484f83b13d731d5638b0abd027048cae63ceffbe39f62cfea",
+      "case_id": "public_heldout_02",
+      "family": "general_reciprocal_vectors",
+      "family_mode": 0,
+      "lmax": 12,
+      "repetitions": 5,
+      "seed": 7440220999543113972,
+      "vector_count": 30000
+    },
+    {
+      "case_digest": "sha256:a48fa50774f6654f55b5b8c379d9667f3ad112f2ed29e63a60f050ac439537e3",
+      "case_id": "public_heldout_03",
+      "family": "general_reciprocal_vectors",
+      "family_mode": 0,
+      "lmax": 16,
+      "repetitions": 6,
+      "seed": 4884190645142971746,
+      "vector_count": 25000
+    },
+    {
+      "case_digest": "sha256:5f9f67fc94d4fc0696fb4a014354d9976c8dd025c375930f5e6f9608592f590a",
+      "case_id": "public_heldout_04",
+      "family": "axis_origin_stress",
+      "family_mode": 1,
+      "lmax": 5,
+      "repetitions": 9,
+      "seed": 990085874981009199,
+      "vector_count": 20000
+    },
+    {
+      "case_digest": "sha256:67ec5dcea9446475653eaad1d2e1605d48211570bd6fa11069886dca900b1a9e",
+      "case_id": "public_heldout_05",
+      "family": "axis_origin_stress",
+      "family_mode": 1,
+      "lmax": 9,
+      "repetitions": 9,
+      "seed": 48290246169550731,
+      "vector_count": 30000
+    },
+    {
+      "case_digest": "sha256:72e0a2ab610234b2540a430713778a84b3f94ef4ab9b9776f9449e78bb03aa9e",
+      "case_id": "public_heldout_06",
+      "family": "axis_origin_stress",
+      "family_mode": 1,
+      "lmax": 13,
+      "repetitions": 9,
+      "seed": 7365519692803533008,
+      "vector_count": 30000
+    },
+    {
+      "case_digest": "sha256:3bc7961ccf9aff771b6d6eed526ca5a3f0aa45dd9a3474be7be3202513f72de5",
+      "case_id": "public_heldout_07",
+      "family": "axis_origin_stress",
+      "family_mode": 1,
+      "lmax": 17,
+      "repetitions": 10,
+      "seed": 6718523209076970156,
+      "vector_count": 25000
+    }
+  ],
+  "competition_material_used": false,
+  "contains_expected_outputs": false,
+  "fixture_kind": "host_generated_reciprocal_vector_parameters",
+  "full_qe_runtime_used": false,
+  "generator_seed_commitment": "sha256:6005c50ac1c166283b142d24a78a79eb6e8bec3c02f4ca8d41886ba390cd752f",
+  "hidden_contract": true,
+  "hidden_profile": "private",
+  "profile": "private",
+  "pseudopotential_used": false,
+  "reference_backend": "independent_associated_legendre_recurrence",
+  "schema_version": "accelbench.qe-ylmr2-public-fixture.v1",
+  "slug": "qe_cpu"
+}

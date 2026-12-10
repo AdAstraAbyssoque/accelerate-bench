@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "case_file": "cases/pub-steady-04k.case",
+      "case_id": "pub-steady-04k",
+      "case_sha256": "sha256:ca4d8d882a5533fc0c7ca435e873943fbf8f2fd26516623eebb20d9938971315",
+      "family": "steady_latency"
+    },
+    {
+      "case_file": "cases/pub-steady-08k.case",
+      "case_id": "pub-steady-08k",
+      "case_sha256": "sha256:9fec36f2f4820a4b44e37d8235e2c6bf9c73c7b3632d8a9731f2a3d70cd451e4",
+      "family": "steady_latency"
+    },
+    {
+      "case_file": "cases/pub-steady-12k.case",
+      "case_id": "pub-steady-12k",
+      "case_sha256": "sha256:0234c84bf0596ff5d12db64f9005dd712d69651807b7d7907ecbc242de7600e1",
+      "family": "steady_latency"
+    },
+    {
+      "case_file": "cases/pub-steady-18k.case",
+      "case_id": "pub-steady-18k",
+      "case_sha256": "sha256:f09f51320e519ca20a5d4ed7719d46559ff14936ec02db6e6f11e2fc091204e9",
+      "family": "steady_latency"
+    },
+    {
+      "case_file": "cases/pub-bursty-05k.case",
+      "case_id": "pub-bursty-05k",
+      "case_sha256": "sha256:e1da45dcd851264df7cae3c46b0411a230a4b00a4bce632bb7d720dffe3b7291",
+      "family": "bursty_io"
+    },
+    {
+      "case_file": "cases/pub-bursty-09k.case",
+      "case_id": "pub-bursty-09k",
+      "case_sha256": "sha256:13a29147c782e17c332398e6fc7fd0d657cb1a8131a250ec886e384f8512e7f4",
+      "family": "bursty_io"
+    },
+    {
+      "case_file": "cases/pub-bursty-14k.case",
+      "case_id": "pub-bursty-14k",
+      "case_sha256": "sha256:b34dc54aedc9469d6f6f5a59dbf4ebbd9933f66f74ae7caf203927cab6ccd56e",
+      "family": "bursty_io"
+    },
+    {
+      "case_file": "cases/pub-bursty-20k.case",
+      "case_id": "pub-bursty-20k",
+      "case_sha256": "sha256:eb48b603722aa5d01078570eb9f86683c404c2304ebdb8c696f19d5261cdca91",
+      "family": "bursty_io"
+    }
+  ],
+  "profile": "public",
+  "schema_version": "accelbench.datalife-native-public-cases.v1",
+  "slug": "datalife_cpu"
+}

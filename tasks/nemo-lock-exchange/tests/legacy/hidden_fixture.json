@@ -1,0 +1,78 @@
+{
+  "schema": "accelbench.nemo-retained.no-identity-gate.v1",
+  "profile": "private",
+  "cases": [
+    {
+      "case_id": "public-heldout_00",
+      "family": "t_level_columns",
+      "ncol": 1024,
+      "nlev": 64,
+      "klev": 0,
+      "repetitions": 25,
+      "seed": 17011
+    },
+    {
+      "case_id": "public-heldout_01",
+      "family": "t_level_columns",
+      "ncol": 1536,
+      "nlev": 96,
+      "klev": 0,
+      "repetitions": 22,
+      "seed": 17029
+    },
+    {
+      "case_id": "public-heldout_02",
+      "family": "w_level_columns",
+      "ncol": 1280,
+      "nlev": 72,
+      "klev": 1,
+      "repetitions": 25,
+      "seed": 17041
+    },
+    {
+      "case_id": "public-heldout_03",
+      "family": "w_level_columns",
+      "ncol": 2048,
+      "nlev": 80,
+      "klev": 1,
+      "repetitions": 22,
+      "seed": 17053
+    },
+    {
+      "case_id": "public-heldout_21",
+      "family": "t_level_columns",
+      "ncol": 1024,
+      "nlev": 64,
+      "klev": 0,
+      "repetitions": 46,
+      "seed": 17011
+    },
+    {
+      "case_id": "public-heldout_22",
+      "family": "t_level_columns",
+      "ncol": 1536,
+      "nlev": 96,
+      "klev": 0,
+      "repetitions": 43,
+      "seed": 17029
+    },
+    {
+      "case_id": "public-heldout_23",
+      "family": "w_level_columns",
+      "ncol": 1280,
+      "nlev": 72,
+      "klev": 1,
+      "repetitions": 46,
+      "seed": 17041
+    },
+    {
+      "case_id": "public-heldout_24",
+      "family": "w_level_columns",
+      "ncol": 2048,
+      "nlev": 80,
+      "klev": 1,
+      "repetitions": 43,
+      "seed": 17053
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "api": "solve_case",
+  "candidate_module": "solver.py",
+  "hidden_formal_eligible": false,
+  "hidden_provenance": "source_private",
+  "legacy_adapter": true,
+  "legacy_adapter_min_cases": 12,
+  "legacy_adapter_min_families": 2,
+  "legacy_source_cli_contract_status": "not_applicable",
+  "members": [
+    "solver.py"
+  ],
+  "mode": "python_reference",
+  "pilot_hidden": null,
+  "public_case_count": 0,
+  "public_family_count": 1,
+  "slug": "asc26_qibotn_cpu",
+  "source_hidden_case_limit": 12,
+  "source_hidden_cli_paths": {},
+  "source_hidden_evidence_file": null,
+  "source_hidden_evidence_schema": "accelbench.source-hidden-evidence.v2",
+  "source_hidden_family_count": 2,
+  "source_hidden_profile": "final",
+  "source_hidden_receipt_case_limit": null,
+  "source_hidden_receipt_contract": null,
+  "source_hidden_receipt_family_limit": null,
+  "source_hidden_receipt_schema": "accelbench.source-hidden-receipt.v2",
+  "source_hidden_receipt_status": "legacy",
+  "source_hidden_seed": null,
+  "source_hidden_target_seconds": 3600,
+  "source_hidden_tests_present": true,
+  "source_hidden_trusted_roots": null
+}

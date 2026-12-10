@@ -1,0 +1,62 @@
+{
+  "schema_version": "accelbench.native-surface-lock.v1",
+  "slug": "qe_cpu",
+  "formal_status": "certification_pending",
+  "participant_surface": {
+    "archive_member_count": 1,
+    "editable_files": [
+      {
+        "path": "upflib/ylmr2.f90",
+        "pristine_sha256": "sha256:b66a8b4db439829adb0db09d54889714ee9a10eafb165dd6eb82d2cf317c44cb",
+        "upstream_exact": true
+      }
+    ],
+    "participant_selectors": []
+  },
+  "host_surface": {
+    "support": {
+      "path": "environment/vendor/upf_support.f90",
+      "sha256": "sha256:65cbfd53138dfcf399cdf925094a2e5badc8eb3629d0793c199bfc4dd661f211"
+    },
+    "driver": {
+      "path": "environment/vendor/qe_ylmr2_driver.f90",
+      "sha256": "sha256:53c9cef92220ff779c5215102d793478d7b9fd7b19dbf20a35479db690baabde"
+    },
+    "reference_backend": "independent associated-Legendre recurrence",
+    "reference_binary_participant_mounted": false,
+    "build_case_material_supplied": false
+  },
+  "build": {
+    "compiler": "gfortran",
+    "flags": [
+      "-O3",
+      "-cpp",
+      "-std=f2008",
+      "-march=x86-64-v3",
+      "-fno-math-errno",
+      "-pipe"
+    ],
+    "threads": 1,
+    "network": false
+  },
+  "output_contract": {
+    "fields": [
+      "count",
+      "aggregate_1",
+      "aggregate_2",
+      "aggregate_3",
+      "aggregate_4",
+      "aggregate_5"
+    ],
+    "participant_reported_timing_used": false,
+    "correctness_reference": "host-owned independent associated-Legendre recurrence",
+    "finite_required": true
+  },
+  "claims": {
+    "full_qe_build": false,
+    "sc21_input_reproduction": false,
+    "pseudopotential_use": false,
+    "fft_blas_mpi_gpu_runtime_use": false,
+    "application_derived_real_kernel": true
+  }
+}

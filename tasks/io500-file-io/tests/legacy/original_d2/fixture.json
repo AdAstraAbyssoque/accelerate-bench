@@ -1,0 +1,66 @@
+{
+  "case_digest_algorithm": "sha256(case_file_bytes)",
+  "cases": [
+    {
+      "case_file": "cases/case-01.case",
+      "case_id": "d2-01",
+      "case_sha256": "sha256:4b7f65478f45dccb0484145416ef7291d9c6f21113791397c56824ac45295274",
+      "family": "file_per_process",
+      "mode": "sequential"
+    },
+    {
+      "case_file": "cases/case-02.case",
+      "case_id": "d2-02",
+      "case_sha256": "sha256:c84a91930d00f5ee34501814bf4fca72c56831a5f8354bbfbbf8a1b6df106b53",
+      "family": "file_per_process",
+      "mode": "random_write"
+    },
+    {
+      "case_file": "cases/case-03.case",
+      "case_id": "d2-03",
+      "case_sha256": "sha256:5955711549a166d3942a1482cbb887c0ec050a03718bb1ad7bda0bf0546dd494",
+      "family": "file_per_process",
+      "mode": "random_read"
+    },
+    {
+      "case_file": "cases/case-04.case",
+      "case_id": "d2-04",
+      "case_sha256": "sha256:905f578a0bd98af81376467879fbf377e8ace285011f23f92570bad8375fb02f",
+      "family": "file_per_process",
+      "mode": "random_write"
+    },
+    {
+      "case_file": "cases/case-05.case",
+      "case_id": "d2-05",
+      "case_sha256": "sha256:562dcb55396cceb53682996c591c1b60e1e741be1d5db38829f2fa3f8ed93193",
+      "family": "shared_file",
+      "mode": "sequential"
+    },
+    {
+      "case_file": "cases/case-06.case",
+      "case_id": "d2-06",
+      "case_sha256": "sha256:b5186c194a4850acc494c0313789c5fbc85eb77ea8f5bab911608c1e90cb2687",
+      "family": "shared_file",
+      "mode": "random_write"
+    },
+    {
+      "case_file": "cases/case-07.case",
+      "case_id": "d2-07",
+      "case_sha256": "sha256:4dc906a2eaf1a58be8d620167520e4bc3412488d446182e894b4e92c8652089c",
+      "family": "shared_file",
+      "mode": "random_read"
+    },
+    {
+      "case_file": "cases/case-08.case",
+      "case_id": "d2-08",
+      "case_sha256": "sha256:ac2cf65815f0981757d7ba6716f64cb76516c5c6b86b441de56a706dd7335114",
+      "family": "shared_file",
+      "mode": "random_write"
+    }
+  ],
+  "fixture_commitment": "sha256:d0c2f14f99ab66101332dbf41afe12357d97175f040d09a9986540ceaee6327a",
+  "fixture_kind": "host_generated_native_ior_offset_descriptors",
+  "profile": "d2",
+  "schema_version": "accelbench.ior-native-d2-fixture.v1",
+  "slug": "io500_cpu"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "gpaw_cpu",
+  "member": "c/bmgs/fd.c",
+  "public_cases": 8,
+  "private_cases": 16,
+  "oracle_kind": "pristine_reference",
+  "entrypoint": "native_runtime.py",
+  "original_private_cases": 8,
+  "new_private_cases": 8,
+  "restored_original_d2": true,
+  "original_private_scoring": false,
+  "input_encoding": "base64",
+  "hidden_provenance": "original_native_d2_and_supplementary_private_cases"
+}

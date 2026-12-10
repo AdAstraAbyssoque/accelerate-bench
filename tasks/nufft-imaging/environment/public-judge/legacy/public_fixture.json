@@ -1,0 +1,14 @@
+{
+  "schema_version": "accelbench.pac2020-nufft-preprocess-public-fixture.v1",
+  "profile": "public",
+  "generator": "splitmix64-coordinate-families-v1",
+  "case_digest_algorithm": "sha256(canonical_case_spec_without_case_id_or_case_digest)",
+  "cases": [
+    {"case_id": "public-u1", "family": "uniform_periodic", "seed": 1229782938247303441, "ndim": 1, "npoints": 513, "bins_per_dimension": 64},
+    {"case_id": "public-u2", "family": "uniform_periodic", "seed": 2459565876494606882, "ndim": 2, "npoints": 701, "bins_per_dimension": 16},
+    {"case_id": "public-c2", "family": "clustered", "seed": 3689348814741910323, "ndim": 2, "npoints": 611, "bins_per_dimension": 17},
+    {"case_id": "public-c3", "family": "clustered", "seed": 4919131752989213764, "ndim": 3, "npoints": 733, "bins_per_dimension": 8},
+    {"case_id": "public-b1", "family": "boundary_anisotropic", "seed": 6148914691236517205, "ndim": 1, "npoints": 777, "bins_per_dimension": 63},
+    {"case_id": "public-b3", "family": "boundary_anisotropic", "seed": 7378697629483820646, "ndim": 3, "npoints": 823, "bins_per_dimension": 9}
+  ]
+}

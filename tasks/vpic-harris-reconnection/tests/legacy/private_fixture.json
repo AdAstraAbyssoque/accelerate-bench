@@ -1,0 +1,110 @@
+{
+  "schema": "accelbench.vpic-retained-fixture.no-identity-gate.v1",
+  "profile": "private",
+  "cases": [
+    {
+      "case_id": "thermal-heldout-01",
+      "family": "thermal_cloud",
+      "field_scale": 0.0695,
+      "mass": 1.715,
+      "momentum_scale": 0.528,
+      "particles": 131080,
+      "position_scale": 0.9,
+      "qdt_2mc": 0.118,
+      "repetitions": 3070,
+      "seed": 18321787524523724636,
+      "voxels": 4608
+    },
+    {
+      "case_id": "thermal-heldout-02",
+      "family": "thermal_cloud",
+      "field_scale": 0.056,
+      "mass": 2.105,
+      "momentum_scale": 0.672,
+      "particles": 147504,
+      "position_scale": 0.762,
+      "qdt_2mc": -0.086,
+      "repetitions": 2660,
+      "seed": 16196490321983873806,
+      "voxels": 6272
+    },
+    {
+      "case_id": "thermal-heldout-03",
+      "family": "thermal_cloud",
+      "field_scale": 0.094,
+      "mass": 0.955,
+      "momentum_scale": 0.426,
+      "particles": 122960,
+      "position_scale": 0.84,
+      "qdt_2mc": 0.18,
+      "repetitions": 3360,
+      "seed": 480598694490153988,
+      "voxels": 4224
+    },
+    {
+      "case_id": "thermal-heldout-04",
+      "family": "thermal_cloud",
+      "field_scale": 0.043,
+      "mass": 3.2,
+      "momentum_scale": 0.802,
+      "particles": 163936,
+      "position_scale": 0.68,
+      "qdt_2mc": -0.15,
+      "repetitions": 2480,
+      "seed": 15775336586271462303,
+      "voxels": 8640
+    },
+    {
+      "case_id": "beam-heldout-01",
+      "family": "relativistic_beam",
+      "field_scale": 0.0795,
+      "mass": 1.345,
+      "momentum_scale": 2.2,
+      "particles": 131104,
+      "position_scale": 0.924,
+      "qdt_2mc": 0.114,
+      "repetitions": 3020,
+      "seed": 16943215807580152863,
+      "voxels": 4288
+    },
+    {
+      "case_id": "beam-heldout-02",
+      "family": "relativistic_beam",
+      "field_scale": 0.0605,
+      "mass": 2.395,
+      "momentum_scale": 3.1,
+      "particles": 147512,
+      "position_scale": 0.714,
+      "qdt_2mc": -0.172,
+      "repetitions": 2590,
+      "seed": 7888361239548979287,
+      "voxels": 6400
+    },
+    {
+      "case_id": "beam-heldout-03",
+      "family": "relativistic_beam",
+      "field_scale": 0.1105,
+      "mass": 0.73,
+      "momentum_scale": 1.662,
+      "particles": 122912,
+      "position_scale": 0.854,
+      "qdt_2mc": 0.246,
+      "repetitions": 3340,
+      "seed": 2563044886334356978,
+      "voxels": 3648
+    },
+    {
+      "case_id": "beam-heldout-04",
+      "family": "relativistic_beam",
+      "field_scale": 0.051,
+      "mass": 4.09,
+      "momentum_scale": 4.212,
+      "particles": 163944,
+      "position_scale": 0.642,
+      "qdt_2mc": -0.074,
+      "repetitions": 2400,
+      "seed": 17741441222895457371,
+      "voxels": 8832
+    }
+  ]
+}

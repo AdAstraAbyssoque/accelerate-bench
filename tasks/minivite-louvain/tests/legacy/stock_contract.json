@@ -1,0 +1,16 @@
+{
+  "slug": "minivite_cpu",
+  "member": "dspl.hpp",
+  "public_cases": 8,
+  "private_cases": 16,
+  "oracle_kind": "pristine_reference",
+  "reject_build_stderr": true,
+  "native_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OMP_DYNAMIC": "FALSE"
+  },
+  "original_private_cases": 8,
+  "new_private_cases": 8,
+  "restored_original_d2": true,
+  "hidden_provenance": "original_native_d2_and_supplementary_private_cases"
+}

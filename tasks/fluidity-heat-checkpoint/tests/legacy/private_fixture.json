@@ -1,0 +1,78 @@
+{
+  "schema": "accelbench.fluidity-retained.no-identity-gate.v1",
+  "profile": "private",
+  "cases": [
+    {
+      "case_id": "public_heldout_00",
+      "family": "isotropic_metric_triangles",
+      "family_mode": 0,
+      "operation": 0,
+      "triangle_count": 60000,
+      "repetitions": 33,
+      "seed": 6472020143724880718
+    },
+    {
+      "case_id": "public_heldout_01",
+      "family": "isotropic_metric_triangles",
+      "family_mode": 0,
+      "operation": 1,
+      "triangle_count": 80000,
+      "repetitions": 30,
+      "seed": 4142325281553050143
+    },
+    {
+      "case_id": "public_heldout_02",
+      "family": "isotropic_metric_triangles",
+      "family_mode": 0,
+      "operation": 2,
+      "triangle_count": 100000,
+      "repetitions": 27,
+      "seed": 5790456535850594767
+    },
+    {
+      "case_id": "public_heldout_03",
+      "family": "isotropic_metric_triangles",
+      "family_mode": 0,
+      "operation": 0,
+      "triangle_count": 120000,
+      "repetitions": 24,
+      "seed": 4119767731762739348
+    },
+    {
+      "case_id": "public_heldout_04",
+      "family": "anisotropic_degenerate_triangles",
+      "family_mode": 1,
+      "operation": 1,
+      "triangle_count": 70000,
+      "repetitions": 35,
+      "seed": 2826682430915313191
+    },
+    {
+      "case_id": "public_heldout_05",
+      "family": "anisotropic_degenerate_triangles",
+      "family_mode": 1,
+      "operation": 2,
+      "triangle_count": 90000,
+      "repetitions": 32,
+      "seed": 3013348164157879924
+    },
+    {
+      "case_id": "public_heldout_06",
+      "family": "anisotropic_degenerate_triangles",
+      "family_mode": 1,
+      "operation": 0,
+      "triangle_count": 110000,
+      "repetitions": 29,
+      "seed": 8908362176657938597
+    },
+    {
+      "case_id": "public_heldout_07",
+      "family": "anisotropic_degenerate_triangles",
+      "family_mode": 1,
+      "operation": 1,
+      "triangle_count": 130000,
+      "repetitions": 26,
+      "seed": 1691709363304583126
+    }
+  ]
+}

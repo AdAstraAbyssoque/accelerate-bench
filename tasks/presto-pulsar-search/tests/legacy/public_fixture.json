@@ -1,0 +1,95 @@
+{
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "case_digest": "sha256:811f2767a5ed2fa4ea6890db7812d41c5b5ef8b3fb7d6871f406072d8a964cb1",
+      "case_id": "public_fractional_offset_banks_01",
+      "family": "fractional_offset_banks",
+      "numbetween": 2,
+      "numkern": 512,
+      "offset_count": 4000,
+      "offset_start": 0.2905532875251784,
+      "offset_step": 0.516623761420077
+    },
+    {
+      "case_digest": "sha256:7a4bd168d6b7e8b1fc7ee4577233d033823d0c716b114413bad30ab7c5304ffc",
+      "case_id": "public_fractional_offset_banks_02",
+      "family": "fractional_offset_banks",
+      "numbetween": 4,
+      "numkern": 1024,
+      "offset_count": 5000,
+      "offset_start": 0.29099229976020347,
+      "offset_step": 0.6259008476593486
+    },
+    {
+      "case_digest": "sha256:7480b1833e66ede6bf2cc86b8ebb20620a120b021dc4acd6f23dad9ac2ac1624",
+      "case_id": "public_fractional_offset_banks_03",
+      "family": "fractional_offset_banks",
+      "numbetween": 8,
+      "numkern": 2048,
+      "offset_count": 4000,
+      "offset_start": 0.07206462038099089,
+      "offset_step": 0.7148785988439434
+    },
+    {
+      "case_digest": "sha256:4f914a7588dc77fd1a3f6a23113bace95a9e3b61d169034adc601d39cfd89eb9",
+      "case_id": "public_fractional_offset_banks_04",
+      "family": "fractional_offset_banks",
+      "numbetween": 16,
+      "numkern": 4096,
+      "offset_count": 2000,
+      "offset_start": 0.3962392347506602,
+      "offset_step": 0.5298781997570812
+    },
+    {
+      "case_digest": "sha256:5915faa20c7f62da543f96df451106ae1d315fbecaf9882ed961a5172bade85d",
+      "case_id": "public_near_zero_correction_banks_05",
+      "family": "near_zero_correction_banks",
+      "numbetween": 2,
+      "numkern": 768,
+      "offset_count": 5000,
+      "offset_start": 1.3564982595987026e-06,
+      "offset_step": 6.171903521999892e-09
+    },
+    {
+      "case_digest": "sha256:e62b0b64028c714880d74e95d01c5ac0fb51608a2ec664247a60e658aae4d845",
+      "case_id": "public_near_zero_correction_banks_06",
+      "family": "near_zero_correction_banks",
+      "numbetween": 4,
+      "numkern": 1280,
+      "offset_count": 4000,
+      "offset_start": 3.7629762823080248e-06,
+      "offset_step": 5.211463156280577e-09
+    },
+    {
+      "case_digest": "sha256:35fb4bad9f3a38d1963bc8cfbc3f2e6234e577544d954e91c6f62df617b7a594",
+      "case_id": "public_near_zero_correction_banks_07",
+      "family": "near_zero_correction_banks",
+      "numbetween": 8,
+      "numkern": 2560,
+      "offset_count": 3000,
+      "offset_start": 2.5591284646710937e-06,
+      "offset_step": 3.911586180084621e-09
+    },
+    {
+      "case_digest": "sha256:ef16e3da9996912d5c63b55bdbed149e8564d90ba52036b9dd4757fb02d3870d",
+      "case_id": "public_near_zero_correction_banks_08",
+      "family": "near_zero_correction_banks",
+      "numbetween": 16,
+      "numkern": 4096,
+      "offset_count": 2000,
+      "offset_start": 2.016996140937256e-07,
+      "offset_step": 2.957631714260358e-09
+    }
+  ],
+  "competition_material_used": false,
+  "duplicate_input_repetitions_used": false,
+  "fixture_kind": "host_generated_fourier_response_parameters",
+  "full_presto_runtime_used": false,
+  "generator_seed_commitment": "sha256:9cbbdb5ef53b0f78a27194954065960491efcd03426c07960654e1f58cb72617",
+  "profile": "public",
+  "reference_backend": "independent_direct_sinc_evaluation",
+  "schema_version": "accelbench.presto-response-public-fixture.v1",
+  "slug": "presto_cpu",
+  "telescope_payload_used": false
+}

@@ -1,0 +1,25 @@
+#!/bin/sh
+# Local MPI launcher using the same settings as the Fluidity public/private judge.
+set -eu
+if [ "$#" -lt 2 ]; then
+    echo "Usage: fluidity-mpi RANKS COMMAND [ARG ...] (RANKS: 1 or 2)" >&2
+    exit 2
+fi
+case "$1" in
+    1|2) ranks="$1"; shift ;;
+    *) echo "RANKS must be 1 or 2 for the packaged Fluidity cases" >&2; exit 2 ;;
+esac
+export LANG='C'
+export LC_ALL='C'
+export OMP_NUM_THREADS='1'
+export OMP_DYNAMIC='FALSE'
+export OMPI_ALLOW_RUN_AS_ROOT='1'
+export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM='1'
+export OMPI_MCA_plm='isolated'
+export OMPI_MCA_btl='self,tcp'
+export OMPI_MCA_pml='ob1'
+export OMPI_MCA_btl_tcp_if_include='lo'
+export OMPI_MCA_oob_tcp_if_include='lo'
+export OMPI_MCA_io='romio314'
+export OMPI_MCA_sharedfp='individual'
+exec mpirun --allow-run-as-root --bind-to none --oversubscribe -np "$ranks" "$@"

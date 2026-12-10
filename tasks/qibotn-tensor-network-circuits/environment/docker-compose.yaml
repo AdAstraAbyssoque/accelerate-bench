@@ -1,0 +1,59 @@
+services:
+  main:
+    build:
+      context: ${CONTEXT_DIR}
+      dockerfile: Dockerfile
+    image: ${MAIN_IMAGE_NAME}
+    depends_on:
+      public-judge:
+        condition: service_healthy
+    networks:
+    - judge_net
+    - public_net
+    user: 0:0
+    cap_drop:
+    - ALL
+    security_opt:
+    - no-new-privileges:true
+  public-judge:
+    build:
+      context: ${CONTEXT_DIR}/public-judge
+    expose:
+    - '8080'
+    read_only: true
+    tmpfs:
+    - /tmp:size=512m,mode=0755,exec
+    - /opt/judge/repo/workspace:size=1024m,mode=0755
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+    cap_add:
+    - CHOWN
+    - DAC_OVERRIDE
+    - FOWNER
+    - SETUID
+    - SETGID
+    - SETPCAP
+    user: 0:0
+    environment:
+      ACCELBENCH_PUBLIC_EVALUATION_TIMEOUT_SECONDS: '1800'
+    cpus: 4.0
+    mem_limit: 32768m
+    healthcheck:
+      test:
+      - CMD
+      - /opt/judge/healthcheck
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    networks:
+    - judge_net
+    volumes:
+    - public-submissions:/tmp/public-submissions
+networks:
+  judge_net:
+    internal: true
+  public_net: null
+volumes:
+  public-submissions: {}

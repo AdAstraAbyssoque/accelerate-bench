@@ -1,0 +1,13 @@
+{
+  "slug": "hpl_cpu",
+  "member": "src/pauxil/HPL_dlaswp00N.c",
+  "public_cases": 8,
+  "private_cases": 9,
+  "oracle_kind": "pristine_reference",
+  "entrypoint": "native_runtime.py",
+  "families": 3,
+  "original_private_cases": 9,
+  "new_private_cases": 0,
+  "input_encoding": "base64",
+  "hidden_provenance": "retained_original_native_private_suite"
+}

@@ -30,23 +30,88 @@ jobs:
         run: python3 -m unittest discover -s tests -p test_download_data.py -v
       - name: Check downloader command
         run: python3 scripts/download_data.py --help
+      - name: Check release metadata locks and task schemas
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, tomllib
+          from pathlib import Path
+
+          release = json.loads(Path('release/data-release.json').read_text())
+          manifest_bytes = Path('release/manifest.json').read_bytes()
+          assert hashlib.sha256(manifest_bytes).hexdigest() == release['canonical_manifest_sha256']
+
+          lock = json.loads(Path('release/profiles/LOCK.json').read_text())
+          for rel, expected_sha in lock['files'].items():
+              assert hashlib.sha256(Path(rel).read_bytes()).hexdigest() == expected_sha, rel
+
+          manifest = json.loads(manifest_bytes)
+          task_ids = sorted(manifest['tasks'])
+          assert len(task_ids) == 32
+          for tid in task_ids:
+              tdir = Path('tasks') / tid
+              assert tdir.is_dir(), tid
+              tomllib.loads((tdir / 'task.toml').read_text())
+              for req in ['instruction.md', 'README.md', 'environment/Dockerfile', 'tests/Dockerfile', 'tests/test.sh']:
+                  assert (tdir / req).is_file(), f'Missing {tid}/{req}'
+
+          oversized = [str(p) for p in Path('tasks').rglob('*') if p.is_file() and p.stat().st_size > 2 * 1024 * 1024]
+          assert not oversized, f'Oversized files in tasks/: {oversized}'
+          print('Release locks, 32 task.toml schemas, and tasks/ file-size limits verified.')
+          PY
       - name: Check release and task canaries
         shell: bash
         run: |
-          python3 tools/scan_canaries.py --manifest canaries.json CONTAMINATION_NOTICE.md contamination/tasks/*.md > /tmp/canary-scan.json
+          shopt -s nullglob
+          python3 scripts/scan_canaries.py --manifest release/canaries.json \
+            docs/CONTAMINATION_NOTICE.md \
+            release/contamination/tasks/*.md \
+            tasks/README.md \
+            tasks/*/task.toml \
+            tasks/*/instruction.md \
+            tasks/*/README.md \
+            tasks/*/environment/Dockerfile \
+            tasks/*/tests/Dockerfile \
+            tasks/*/tests/test.sh \
+            tasks/*/tests/application_judge.py \
+            tasks/*/tests/hidden_eval.py \
+            tasks/*/tests/application_eval.py \
+            tasks/*/tests/eval_core.py \
+            > /tmp/canary-scan.json
           python3 - <<'PY'
           import json
           from pathlib import Path
-          manifest = json.loads(Path('canaries.json').read_text())
+
+          manifest = json.loads(Path('release/canaries.json').read_text())
           result = json.loads(Path('/tmp/canary-scan.json').read_text())
-          expected = {manifest['release_marker']} | {row['marker'] for row in manifest['tasks']}
+          rel_marker = manifest['release_marker']
+          expected = {rel_marker} | {row['marker'] for row in manifest['tasks']}
           found = {hit['marker'] for row in result['files'] for hit in row['matches']}
-          assert not result['errors']
+          assert not result['errors'], result['errors']
           assert found == expected and len(found) == 33
-          assert len(result['files']) == 33
+
           by_file = {row['file']: {hit['marker'] for hit in row['matches']} for row in result['files']}
-          assert manifest['release_marker'] in by_file['CONTAMINATION_NOTICE.md']
+          assert rel_marker in by_file['docs/CONTAMINATION_NOTICE.md']
+          assert rel_marker in by_file['tasks/README.md']
+
           for task in manifest['tasks']:
-              assert task['marker'] in by_file['contamination/tasks/' + task['task_id'] + '.md']
-          print('All 33 release/task markers are present in their distributed notices.')
+              tid = task['task_id']
+              t_marker = task['marker']
+              sidecar = f'release/contamination/tasks/{tid}.md'
+              assert t_marker in by_file[sidecar], sidecar
+              assert rel_marker in by_file[sidecar], sidecar
+              for sub in ['task.toml', 'instruction.md', 'README.md', 'environment/Dockerfile', 'tests/Dockerfile', 'tests/test.sh']:
+                  fpath = f'tasks/{tid}/{sub}'
+                  assert rel_marker in by_file[fpath], f'Missing release canary in {fpath}'
+                  assert t_marker in by_file[fpath], f'Missing task canary in {fpath}'
+              verifier_hits = [
+                  f'tasks/{tid}/tests/{name}'
+                  for name in ('application_judge.py', 'hidden_eval.py', 'application_eval.py', 'eval_core.py')
+                  if f'tasks/{tid}/tests/{name}' in by_file
+              ]
+              assert verifier_hits, f'No primary verifier script scanned for {tid}'
+              for fpath in verifier_hits:
+                  assert rel_marker in by_file[fpath], f'Missing release canary in {fpath}'
+                  assert t_marker in by_file[fpath], f'Missing task canary in {fpath}'
+
+          print(f'All 33 release/task markers verified across {len(result["files"])} files (notices, sidecars, and all 32 tasks).')
           PY

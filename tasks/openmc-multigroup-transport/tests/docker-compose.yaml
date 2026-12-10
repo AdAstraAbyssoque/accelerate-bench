@@ -1,0 +1,3 @@
+services:
+  main:
+    pids_limit: 256

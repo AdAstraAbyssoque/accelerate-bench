@@ -1,0 +1,19 @@
+{
+  "schema_version": "accelbench.gpaw-fd-public-fixture.v1",
+  "slug": "gpaw_cpu",
+  "profile": "public",
+  "competition_material_used": false,
+  "paw_setup_used": false,
+  "reference_backend": "independent_scalar_gpaw_fd",
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {"case_id":"public-laplace-01","case_digest":"sha256:e90e65613608400fbfb3ac419ef7c1bdb3afdfc69dfbc382694c1f810bb3a6f9","family":"laplace_density","operator":"laplace","order":3,"direction":0,"dimensions":[48,52,56],"spacing":[0.22,0.25,0.28],"scale":-0.5,"repetitions":120,"seed":1000003},
+    {"case_id":"public-laplace-02","case_digest":"sha256:296c01376de959960a0f2413ad7ca13dfb2a77cc3d6716b74b2b1f483b374833","family":"laplace_density","operator":"laplace","order":5,"direction":1,"dimensions":[60,64,68],"spacing":[0.31,0.27,0.24],"scale":0.75,"repetitions":90,"seed":1000033},
+    {"case_id":"public-laplace-03","case_digest":"sha256:9735982c338051e409316c0d160a58ba95d8da36edf1fb26f856d58bd564be10","family":"laplace_density","operator":"laplace","order":7,"direction":2,"dimensions":[72,56,64],"spacing":[0.19,0.23,0.29],"scale":-1.1,"repetitions":70,"seed":1000037},
+    {"case_id":"public-laplace-04","case_digest":"sha256:68e033776577254443a6bcb093249f4e0274914ee7402d3f2dd2586626f152a0","family":"laplace_density","operator":"laplace","order":9,"direction":0,"dimensions":[80,72,60],"spacing":[0.35,0.32,0.26],"scale":0.45,"repetitions":55,"seed":1000039},
+    {"case_id":"public-gradient-01","case_digest":"sha256:976a9a7eea34b886fc416feec281b4ec8f0cd0541c4d789352bad1cc6a6218af","family":"directional_gradient","operator":"gradient","order":3,"direction":0,"dimensions":[63,47,55],"spacing":[0.24,0.28,0.21],"scale":1.2,"repetitions":220,"seed":2000003},
+    {"case_id":"public-gradient-02","case_digest":"sha256:2c8b7b5ee5a6b7764afad2c16d947d0416ef49324d94c001145b91ae64bae23c","family":"directional_gradient","operator":"gradient","order":3,"direction":1,"dimensions":[72,54,66],"spacing":[0.29,0.18,0.25],"scale":-0.8,"repetitions":180,"seed":2000029},
+    {"case_id":"public-gradient-03","case_digest":"sha256:0a6c183a12530a80c9ae6a11bdd4f29cfb5d2cd0a5914d72a12bc10dc9083ef7","family":"directional_gradient","operator":"gradient","order":3,"direction":2,"dimensions":[81,61,53],"spacing":[0.27,0.33,0.17],"scale":1.55,"repetitions":150,"seed":2000039},
+    {"case_id":"public-gradient-04","case_digest":"sha256:915eae4ada93528d52faa42b95d158639d0f2375c3829ca4e1b32350673f1e94","family":"directional_gradient","operator":"gradient","order":3,"direction":0,"dimensions":[68,76,58],"spacing":[0.16,0.26,0.31],"scale":0.65,"repetitions":170,"seed":2000081}
+  ]
+}

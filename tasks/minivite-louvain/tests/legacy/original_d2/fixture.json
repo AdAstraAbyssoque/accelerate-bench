@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "candidate_count": 96,
+      "case_digest": "sha256:28a2ce7019900e4d2be4dddc26f422a6dd94be76ae0a18e0f0f670cbe9a3f7e0",
+      "case_id": "private_local_01",
+      "family": "local_community_moves",
+      "local_count": 128,
+      "remote_count": 0,
+      "repetitions": 2500001,
+      "scenario": "balanced",
+      "seed": 4339171784881708724,
+      "state_commitment": "sha256:378212028a582d85ff81c41dba110dc8a59d8806a316ee84e1d961ce478e7d88"
+    },
+    {
+      "candidate_count": 128,
+      "case_digest": "sha256:f10dc2e2bf9ee108f582964b7bd7da5ee3c026d2bdb281d20a3c55dc4878b5b8",
+      "case_id": "private_local_02",
+      "family": "local_community_moves",
+      "local_count": 160,
+      "remote_count": 0,
+      "repetitions": 2600001,
+      "scenario": "gain_ties",
+      "seed": 4307618670476923652,
+      "state_commitment": "sha256:03c1534366f79e1af7762240eda64e4a36052d4ab3442f730169750f03e86a9a"
+    },
+    {
+      "candidate_count": 160,
+      "case_digest": "sha256:231574aee383f2589d8c64cf350436c2cfdfd4cd4f28ff22d0173d5cfd411bae",
+      "case_id": "private_local_03",
+      "family": "local_community_moves",
+      "local_count": 192,
+      "remote_count": 0,
+      "repetitions": 2700001,
+      "scenario": "singleton_guard",
+      "seed": 4205479978564134249,
+      "state_commitment": "sha256:ea74c2b15b4c1c259a702461f25335083f00d4b953022580e5fb449104646278"
+    },
+    {
+      "candidate_count": 192,
+      "case_digest": "sha256:65cbe9a04b8126a2fa82fd25f5de30bfc2dab2b01d47b00bbfe6926503a80de7",
+      "case_id": "private_local_04",
+      "family": "local_community_moves",
+      "local_count": 224,
+      "remote_count": 0,
+      "repetitions": 2800001,
+      "scenario": "degree_skew",
+      "seed": 1271737992716847096,
+      "state_commitment": "sha256:cc8241f35935bee8f58d75389cf7794d5cb91b2340f0b01bebcae07ed0ceb1b8"
+    },
+    {
+      "candidate_count": 96,
+      "case_digest": "sha256:de146dc320122f6055da5a942e44acafb2520b375046403bb14ba7e1d5a8abb0",
+      "case_id": "private_remote_01",
+      "family": "remote_community_moves",
+      "local_count": 72,
+      "remote_count": 96,
+      "repetitions": 2500001,
+      "scenario": "balanced",
+      "seed": 2891554563048567839,
+      "state_commitment": "sha256:fe7a7c74d13469bff3689fb21151d91f739583c7098a518b0d3b7751716fcca5"
+    },
+    {
+      "candidate_count": 128,
+      "case_digest": "sha256:64a778de00703b5b0299ea5a5e6068497da337cf69f209c2152f867a4e487d50",
+      "case_id": "private_remote_02",
+      "family": "remote_community_moves",
+      "local_count": 80,
+      "remote_count": 128,
+      "repetitions": 2600001,
+      "scenario": "gain_ties",
+      "seed": 2621977921865864375,
+      "state_commitment": "sha256:9ab27f4f77b3001e2884e5599aca76df9ddcf7092d4a793dc0d583f192a5d5c7"
+    },
+    {
+      "candidate_count": 160,
+      "case_digest": "sha256:c5b140df918e42891a3f96d77d9edfc650313cb760de7e9e79c081e5dc4c6faa",
+      "case_id": "private_remote_03",
+      "family": "remote_community_moves",
+      "local_count": 88,
+      "remote_count": 160,
+      "repetitions": 2700001,
+      "scenario": "singleton_guard",
+      "seed": 1210420912031248880,
+      "state_commitment": "sha256:292d28e9451e399897b71eab95d230655a141619da7a22bcc7a8b39db94a1af9"
+    },
+    {
+      "candidate_count": 192,
+      "case_digest": "sha256:2bf7fa86b977bdab6ecec60fa6884112163a09b9f09c0219b22a7f251e2d0e7e",
+      "case_id": "private_remote_04",
+      "family": "remote_community_moves",
+      "local_count": 96,
+      "remote_count": 192,
+      "repetitions": 2800001,
+      "scenario": "degree_skew",
+      "seed": 2881298513768028763,
+      "state_commitment": "sha256:1e898234cdcd37246822358ca731d854c93452edbcde36cd3c870c6be9bbdb22"
+    }
+  ],
+  "competition_material_used": false,
+  "generator": "evals/pilots/indyscc22_minivite_cpu/evidence/generate_native_private_d2.py",
+  "profile": "private_d2",
+  "schema_version": "accelbench.minivite-native-fixture.v1",
+  "seed_commitment": "sha256:609778728b28859e3fffa5ab63b5e7015ef72f932c63e5cec5fa9e480b341742"
+}

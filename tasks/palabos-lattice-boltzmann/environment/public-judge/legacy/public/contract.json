@@ -1,0 +1,9 @@
+{
+  "slug": "palabos_cpu",
+  "mode": "python_reference",
+  "api": "solve_case",
+  "candidate_module": "solver.py",
+  "required_hidden_cases": 6,
+  "measurement_repeats": 8,
+  "original_private_case_count": 6
+}

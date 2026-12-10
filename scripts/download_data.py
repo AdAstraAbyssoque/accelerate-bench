@@ -21,7 +21,7 @@ def digest_file(path):
 
 
 def verify_and_install(archive, root, release, verify_only=False):
-    manifest_path = root / 'canonical/manifest.json'
+    manifest_path = root / 'release/manifest.json'
     manifest_bytes = manifest_path.read_bytes()
     if hashlib.sha256(manifest_bytes).hexdigest() != release['canonical_manifest_sha256']:
         raise ValueError('Canonical manifest differs from the release lock')
@@ -37,6 +37,8 @@ def verify_and_install(archive, root, release, verify_only=False):
         raise ValueError('Canonical directory must not be a symlink')
     if not verify_only and (target.exists() or target.is_symlink()):
         raise FileExistsError('canonical/tasks already exists; preserve it and verify separately')
+    if not verify_only:
+        canonical.mkdir(exist_ok=True)
     required_bytes = sum(row['size_bytes'] for row in expected.values())
     if not verify_only and shutil.disk_usage(canonical).free < required_bytes + 64 * 1024**2:
         raise ValueError('Not enough free disk space for the verified task tree')
@@ -130,7 +132,7 @@ def main():
     parser.add_argument('--revision', help='HF commit/tag override; exact content lock still applies')
     parser.add_argument('--verify-only', action='store_true', help='Verify every canonical byte/mode without installing')
     args = parser.parse_args()
-    release = json.loads((ROOT / 'data-release.json').read_text())
+    release = json.loads((ROOT / 'release/data-release.json').read_text())
     archive = args.archive
     if archive is None:
         from huggingface_hub import hf_hub_download

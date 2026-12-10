@@ -1,0 +1,92 @@
+{
+  "schema_version": "accelbench.quest-cpu-public-fixture.v1",
+  "profile": "public",
+  "fixture_policy": "public_cases_only_host_reference_generated",
+  "case_digest_algorithm": "sha256(canonical_workload_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "case_id": "public_sv_bell_2q",
+      "family": "state_vector_circuits",
+      "qubits": 2,
+      "gates": [
+        {"name": "h", "targets": [0]},
+        {"name": "cx", "controls": [0], "targets": [1]}
+      ]
+    },
+    {
+      "case_id": "public_sv_phase_3q",
+      "family": "state_vector_circuits",
+      "qubits": 3,
+      "gates": [
+        {"name": "h", "targets": [0]},
+        {"name": "x", "targets": [1]},
+        {"name": "z", "targets": [2]},
+        {"name": "cx", "controls": [0], "targets": [2]}
+      ]
+    },
+    {
+      "case_id": "public_sv_ghz_4q",
+      "family": "state_vector_circuits",
+      "qubits": 4,
+      "gates": [
+        {"name": "h", "targets": [0]},
+        {"name": "cx", "controls": [0], "targets": [1]},
+        {"name": "cx", "controls": [1], "targets": [2]},
+        {"name": "cx", "controls": [2], "targets": [3]}
+      ]
+    },
+    {
+      "case_id": "public_sv_mixed_5q",
+      "family": "state_vector_circuits",
+      "qubits": 5,
+      "gates": [
+        {"name": "h", "targets": [0]},
+        {"name": "x", "targets": [1]},
+        {"name": "cx", "controls": [0], "targets": [1]},
+        {"name": "h", "targets": [2]},
+        {"name": "cx", "controls": [2], "targets": [3]},
+        {"name": "z", "targets": [4]}
+      ]
+    },
+    {
+      "case_id": "public_dm_bell_2q",
+      "family": "density_matrix_circuits",
+      "qubits": 2,
+      "gates": [
+        {"name": "h", "targets": [0]},
+        {"name": "cx", "controls": [0], "targets": [1]}
+      ]
+    },
+    {
+      "case_id": "public_dm_single_1q",
+      "family": "density_matrix_circuits",
+      "qubits": 1,
+      "gates": [
+        {"name": "h", "targets": [0]},
+        {"name": "z", "targets": [0]}
+      ]
+    },
+    {
+      "case_id": "public_dm_phase_3q",
+      "family": "density_matrix_circuits",
+      "qubits": 3,
+      "gates": [
+        {"name": "h", "targets": [0]},
+        {"name": "z", "targets": [1]},
+        {"name": "cx", "controls": [0], "targets": [1]},
+        {"name": "x", "targets": [2]}
+      ]
+    },
+    {
+      "case_id": "public_dm_entangle_4q",
+      "family": "density_matrix_circuits",
+      "qubits": 4,
+      "gates": [
+        {"name": "h", "targets": [0]},
+        {"name": "cx", "controls": [0], "targets": [1]},
+        {"name": "h", "targets": [2]},
+        {"name": "cx", "controls": [2], "targets": [3]}
+      ]
+    }
+  ]
+}

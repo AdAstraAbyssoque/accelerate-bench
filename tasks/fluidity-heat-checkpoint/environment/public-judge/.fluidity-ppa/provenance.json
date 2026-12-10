@@ -1,0 +1,98 @@
+{
+  "source": "https://ppa.launchpadcontent.net/fluidity-core/ppa/ubuntu/",
+  "index_sha256": "bac551c79f3827158e0712085172833a89f5590fcdc4e861e50ab6fd9ab889f7",
+  "index_matches_release_sha256": true,
+  "packages": [
+    {
+      "file": "fluidity_4.1.17bionic4_amd64.deb",
+      "size": 58928236,
+      "sha256": "1cbf2294342223aa4a1e3db09f00d0b179d2ff3112a9769deec57071fb05d746"
+    },
+    {
+      "file": "fluidity-dev_1.0.88bionic1_amd64.deb",
+      "size": 2200,
+      "sha256": "796766fd88677477273e687f1bc6e9c2e060fe1a10d1f82d684be197315efb5a"
+    },
+    {
+      "file": "libopenmpi-dev_2.1.1-9_amd64.deb",
+      "size": 1030096,
+      "sha256": "30a96cc28cd03f9caca36d9e97a2dad66981b4fe37ff04411e7d708a80a9ccf4"
+    },
+    {
+      "file": "libopenmpi2_2.1.1-9_amd64.deb",
+      "size": 2065584,
+      "sha256": "84cb08ba3764e26476af70d22580b5ffe5cf2367b202c7d7fe215f6cc5960035"
+    },
+    {
+      "file": "libpetsc3.8.3_1fluiditybionic1_amd64.deb",
+      "size": 6533436,
+      "sha256": "2d5974d675165f2360a0d0d08c5ce75029e6f6fad1065dbb7f2c7cbf76449fd2"
+    },
+    {
+      "file": "libpetsc3.8.3-dev_1fluiditybionic1_amd64.deb",
+      "size": 21566888,
+      "sha256": "4787d912aab85a307b027b46ea109cb6494c7e08ec3a01ddb89608cf7c677af8"
+    },
+    {
+      "file": "libspud-dev_1.1.8.2-1bionic1_amd64.deb",
+      "size": 333660,
+      "sha256": "72180be9577ee71038e4f807df2441fe6a610a155e78bd91c5b79d2b2636aa22"
+    },
+    {
+      "file": "libsupermesh_1.0-1bionic1_amd64.deb",
+      "size": 462848,
+      "sha256": "7376243fa9d9307a53f875ac3abbd6b224bc948384c8b7bab256869619bd008f"
+    },
+    {
+      "file": "libsupermesh-dev_1.0-1bionic1_amd64.deb",
+      "size": 66088,
+      "sha256": "7b888277a9efbf8ec05b91493ed4a04edfd9281634f1231bdb65d455d04e3898"
+    },
+    {
+      "file": "libzoltan_3.82-1bionic4_amd64.deb",
+      "size": 1588968,
+      "sha256": "4b52b8a974ce635019d2e2131a898f059c743a21e6a1f452182a941c456240a5"
+    },
+    {
+      "file": "libzoltan-dev_3.82-1bionic4_amd64.deb",
+      "size": 92360,
+      "sha256": "03b9e373f8306e150a42206294a0e03c55ed2f9bd24022c0289f58997704430b"
+    },
+    {
+      "file": "openmpi-bin_2.1.1-9_amd64.deb",
+      "size": 193296,
+      "sha256": "df5949c70177c11b38bc012bc7caaa30ad7ea2d4ffe721b00eb1ad9631f07c8a"
+    },
+    {
+      "file": "openmpi-common_2.1.1-9_all.deb",
+      "size": 154296,
+      "sha256": "cdc1d80290fa5d7413866660ac069d341d2fbd49fe7306bb09bcc8041cc6801d"
+    },
+    {
+      "file": "python3-dxdiff_1.1.8.2-1bionic1_all.deb",
+      "size": 12464,
+      "sha256": "b5719ca55d82998be4c5b69fb869235bdfe77ab22e2a18aef70b7dd47e21c6a3"
+    },
+    {
+      "file": "python3-fluidity_4.1.17bionic4_amd64.deb",
+      "size": 68296,
+      "sha256": "92b526f0a7dbce4c121e0879ae1672d281b8e4e37116a7a683c9904589b6b898"
+    },
+    {
+      "file": "python3-spud_1.1.8.2-1bionic1_amd64.deb",
+      "size": 11860,
+      "sha256": "30a9d809634c739145e9c744177729e974e60d2abb4c02696047887eab7073a2"
+    },
+    {
+      "file": "spud-diamond_1.1.8.2-1bionic1_all.deb",
+      "size": 58664,
+      "sha256": "c156798892a4f5947146da8f866268a8ba8ac65e214afee3e53922cec22281c4"
+    },
+    {
+      "file": "spudtools_1.1.8.2-1bionic1_all.deb",
+      "size": 8644,
+      "sha256": "e1359817fa21c5c08380cf183a9d94f5344a9ed9cbbcad6a4d19178604c8ce45"
+    }
+  ],
+  "purpose": "Same official PPA packages, frozen locally to eliminate Cloud PPA connectivity dependency"
+}

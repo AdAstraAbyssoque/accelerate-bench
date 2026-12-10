@@ -1,0 +1,14 @@
+#NEXUS
+[Generated AccelBench D2 fixture; no SC17 competition material.]
+begin data;
+    dimensions ntax=6 nchar=30;
+    format datatype=PROTEIN missing=? gap=-;
+    matrix
+    protein_taxon_01         WYACDEFGHIKLMNPARSTVWYACDEFGHI
+    protein_taxon_02         WYAMDEFGHIKLMNPQRSTVWYACDEPGHI
+    protein_taxon_03         WYACDEFRHIKLMNDQRSTVWMACDEFGHI
+    protein_taxon_04         WYPCDEFGHAKLMNPQRSHVWYACDRFGHI
+    protein_taxon_05         WYACDETGHIKLMFPQRSTVPYACDEFAHW
+    protein_taxon_06         WRACDEFGDIALMNPMRKTVWYACTEFGHI
+    ;
+end;

@@ -1,0 +1,27 @@
+{
+  "schema": "accelbench.openfoam-cfd-reference.v1",
+  "profiles": {
+    "final_a": {
+      "cell_count": 9216, "time_step_count": 1200,
+      "mean_kinetic_energy": 0.030915924911464443,
+      "max_velocity": 0.9181298491772681,
+      "mean_pressure": -0.026208705854897454,
+      "pressure_span": 0.913990805743,
+      "max_abs_cumulative_continuity": 7.32609532388e-18,
+      "probe_u_x_25": -8.05151068133e-05,
+      "probe_u_x_50": -6.00343183807e-06,
+      "probe_u_y_75": 0.0103803626669
+    },
+    "final_b": {
+      "cell_count": 7744, "time_step_count": 1000,
+      "mean_kinetic_energy": 0.014576079840726577,
+      "max_velocity": 0.7266669860468822,
+      "mean_pressure": -0.010390882752013008,
+      "pressure_span": 0.5468036436466,
+      "max_abs_cumulative_continuity": 7.89671105426e-18,
+      "probe_u_x_25": -3.73055867294e-05,
+      "probe_u_x_50": -1.88866557459e-05,
+      "probe_u_y_75": 0.0089100459485
+    }
+  }
+}

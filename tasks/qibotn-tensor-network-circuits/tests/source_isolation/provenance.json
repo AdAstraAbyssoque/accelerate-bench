@@ -1,0 +1,5 @@
+{
+  "url": "https://raw.githubusercontent.com/moby/profiles/main/seccomp/default.json",
+  "upstream_sha256": "536529b665dd0972c37bfb569f5d4ac8a53592e7b00752bc39ff063ca9864c74",
+  "change": "Permit only unshare(CLONE_NEWUSER | CLONE_NEWPID | CLONE_NEWNET), flags 0x70000000; retain all other default rules."
+}

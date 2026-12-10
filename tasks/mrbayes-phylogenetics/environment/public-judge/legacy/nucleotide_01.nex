@@ -1,0 +1,12 @@
+#NEXUS
+[Generated AccelBench D2 fixture; no SC17 competition material.]
+begin data;
+    dimensions ntax=4 nchar=24;
+    format datatype=DNA missing=? gap=-;
+    matrix
+    dna_taxon_01             ACGAACGTACGTACGTACGTACGT
+    dna_taxon_02             ACGTACGTACGTACATACGTAAGT
+    dna_taxon_03             AAGTACGTACGTACGAACGTACGT
+    dna_taxon_04             ACATACGTAAGTACGTACGAACGT
+    ;
+end;

@@ -1,0 +1,42 @@
+{
+  "schema": "accelbench.nemo-retained.no-identity-gate.v1",
+  "profile": "public",
+  "cases": [
+    {
+      "case_id": "public-t-01",
+      "family": "t_level_columns",
+      "ncol": 1024,
+      "nlev": 64,
+      "klev": 0,
+      "repetitions": 24,
+      "seed": 17011
+    },
+    {
+      "case_id": "public-t-02",
+      "family": "t_level_columns",
+      "ncol": 1536,
+      "nlev": 96,
+      "klev": 0,
+      "repetitions": 20,
+      "seed": 17029
+    },
+    {
+      "case_id": "public-w-01",
+      "family": "w_level_columns",
+      "ncol": 1280,
+      "nlev": 72,
+      "klev": 1,
+      "repetitions": 22,
+      "seed": 17041
+    },
+    {
+      "case_id": "public-w-02",
+      "family": "w_level_columns",
+      "ncol": 2048,
+      "nlev": 80,
+      "klev": 1,
+      "repetitions": 18,
+      "seed": 17053
+    }
+  ]
+}

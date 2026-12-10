@@ -1,0 +1,102 @@
+{
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "case_digest": "sha256:561b78536baac7e86e0ed66cb57c1f46d61808f9532360512ae5bd918b2f4187",
+      "case_id": "public_structured_diffusion_ldu_01",
+      "cell_count": 65536,
+      "face_count": 262144,
+      "family": "structured_diffusion_ldu",
+      "family_mode": 0,
+      "operation": 0,
+      "repetitions": 24,
+      "seed": 5534779215243981390
+    },
+    {
+      "case_digest": "sha256:26e0e35e319b20dd1398e54a97b3b447eea2c1f4e31c84f828601377259fd5c8",
+      "case_id": "public_structured_diffusion_ldu_02",
+      "cell_count": 98304,
+      "face_count": 393216,
+      "family": "structured_diffusion_ldu",
+      "family_mode": 0,
+      "operation": 1,
+      "repetitions": 20,
+      "seed": 3913570527779741625
+    },
+    {
+      "case_digest": "sha256:58d5de047b4fa3994ed6103771f627e0eeec52adadfffd831be253694df6cf20",
+      "case_id": "public_structured_diffusion_ldu_03",
+      "cell_count": 131072,
+      "face_count": 524288,
+      "family": "structured_diffusion_ldu",
+      "family_mode": 0,
+      "operation": 2,
+      "repetitions": 16,
+      "seed": 8126775654633226776
+    },
+    {
+      "case_digest": "sha256:e2905728acb93a98ca9fd8c622d012c00da0830b2e341e7889fde49c92b0d35c",
+      "case_id": "public_structured_diffusion_ldu_04",
+      "cell_count": 196608,
+      "face_count": 786432,
+      "family": "structured_diffusion_ldu",
+      "family_mode": 0,
+      "operation": 0,
+      "repetitions": 12,
+      "seed": 121920361984495037
+    },
+    {
+      "case_digest": "sha256:66d49aeb6db9bee5bfbc5832a93d9dd8c62b7927a6f5eebc70baf33eb199b187",
+      "case_id": "public_asymmetric_transport_ldu_05",
+      "cell_count": 65536,
+      "face_count": 393216,
+      "family": "asymmetric_transport_ldu",
+      "family_mode": 1,
+      "operation": 2,
+      "repetitions": 22,
+      "seed": 8826367156522798392
+    },
+    {
+      "case_digest": "sha256:b4a793150d0749ce1b7ac5d280cf6bf41a594a335332dd4c6542c7ac269b8615",
+      "case_id": "public_asymmetric_transport_ldu_06",
+      "cell_count": 98304,
+      "face_count": 589824,
+      "family": "asymmetric_transport_ldu",
+      "family_mode": 1,
+      "operation": 0,
+      "repetitions": 18,
+      "seed": 5623539903493347296
+    },
+    {
+      "case_digest": "sha256:bde423a399be85af16f0b927df2228df81faf61952e017ed310b76e25435f4ee",
+      "case_id": "public_asymmetric_transport_ldu_07",
+      "cell_count": 131072,
+      "face_count": 786432,
+      "family": "asymmetric_transport_ldu",
+      "family_mode": 1,
+      "operation": 1,
+      "repetitions": 14,
+      "seed": 5886199030250136693
+    },
+    {
+      "case_digest": "sha256:16256a4f71ea20ccffcfcc583b8611b68016e16a99f216cac14f558c78d8c27a",
+      "case_id": "public_asymmetric_transport_ldu_08",
+      "cell_count": 196608,
+      "face_count": 1179648,
+      "family": "asymmetric_transport_ldu",
+      "family_mode": 1,
+      "operation": 2,
+      "repetitions": 10,
+      "seed": 2614451086100152819
+    }
+  ],
+  "competition_material_used": false,
+  "fixture_kind": "host_generated_sparse_ldu_parameters",
+  "full_openfoam_runtime_used": false,
+  "generator_seed_commitment": "sha256:33b69c851e9a8c54ef7660a50b4bef10c343a35dd3be265fcaad6a2ef6287491",
+  "profile": "public",
+  "reference_backend": "independent_scalar_ldu_operations",
+  "schema_version": "accelbench.openfoam-ldu-public-fixture.v1",
+  "slug": "openfoam_cpu",
+  "tutorial_mesh_used": false
+}

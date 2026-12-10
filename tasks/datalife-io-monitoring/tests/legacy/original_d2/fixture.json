@@ -1,0 +1,58 @@
+{
+  "case_digest_algorithm": "sha256(case_file_bytes)",
+  "cases": [
+    {
+      "case_file": "cases/case-01.case",
+      "case_id": "d2-01",
+      "case_sha256": "sha256:124cd77b7cc266c4d728cc2c62c86f7110a7409cd0fff476d5ccc41c121d7280",
+      "family": "steady_latency"
+    },
+    {
+      "case_file": "cases/case-02.case",
+      "case_id": "d2-02",
+      "case_sha256": "sha256:4ce81172542ce0683252bd74e999c7c2fdff92b9332d340bed9a10da22684707",
+      "family": "steady_latency"
+    },
+    {
+      "case_file": "cases/case-03.case",
+      "case_id": "d2-03",
+      "case_sha256": "sha256:3b70c32fff0be4fea41f64ef90b4e82a4aad0b5735dcdfb591842cba5c9d3d6e",
+      "family": "steady_latency"
+    },
+    {
+      "case_file": "cases/case-04.case",
+      "case_id": "d2-04",
+      "case_sha256": "sha256:80300b4832589df9056ac28d017fc40cca150d0552aea0886aafd163e3efda8e",
+      "family": "steady_latency"
+    },
+    {
+      "case_file": "cases/case-05.case",
+      "case_id": "d2-05",
+      "case_sha256": "sha256:f293080fb3323898eee5d765cafeab0f800ea2d9a6a9be7441c392c848f7f831",
+      "family": "bursty_io"
+    },
+    {
+      "case_file": "cases/case-06.case",
+      "case_id": "d2-06",
+      "case_sha256": "sha256:b4f3c56101d7f539be8b4e6ffeec2b8a4768c5867b17d5a4abf42df987191901",
+      "family": "bursty_io"
+    },
+    {
+      "case_file": "cases/case-07.case",
+      "case_id": "d2-07",
+      "case_sha256": "sha256:edaa0da1cf7d8626c78209772042fc336cb06703de6064e4e853a4c92d85a7b3",
+      "family": "bursty_io"
+    },
+    {
+      "case_file": "cases/case-08.case",
+      "case_id": "d2-08",
+      "case_sha256": "sha256:af29c7127d01526e37988dff14e544e240c55f1cac1ed61cc4033fc8851b2e0e",
+      "family": "bursty_io"
+    }
+  ],
+  "fixture_commitment": "sha256:ded787fd3ddc887828b1d6533e4a3a916df2c5ef25453aa1483944dae2014425",
+  "fixture_kind": "host_generated_native_histogram_descriptors",
+  "profile": "d2",
+  "schema_version": "accelbench.datalife-native-d2-fixture.v1",
+  "slug": "datalife_cpu"
+}

@@ -1,0 +1,42 @@
+{
+  "case_count": 8,
+  "case_family_count": 2,
+  "case_output_digests": [
+    {
+      "case_digest": "sha256:29359aa1d45110d1a75f5bc3eada086c3aff2e61e32e97677d6667b96ceaaeab",
+      "expected_output_digest": "sha256:168b53b447ec9e9f5a5d3269ddbcc7ecde4d9d3614302b0744e046344a5e1001"
+    },
+    {
+      "case_digest": "sha256:740bf96c47531777dedee7c552b2362060f965042e3285e401577d527012cd27",
+      "expected_output_digest": "sha256:4baeb90fde7d5034a1c82199eb9ac4db0761935b75ff248d48a4bf94bbfc05a2"
+    },
+    {
+      "case_digest": "sha256:75821cd0095624c5f5b3423c01176b1bf936c714d0ec6df33043061fa94b8512",
+      "expected_output_digest": "sha256:0938c59f529e0aa9f452cb22dc1605d41b4a5ba489274882aa651d4a4dd7a315"
+    },
+    {
+      "case_digest": "sha256:967e8a70accc8c1b6c44c70a41c4ef4696f7568262892613e4c555d26beca72a",
+      "expected_output_digest": "sha256:a804d93fea0d213b90da2bec299d2f29e39f4768c8b4e760253960a24f8f5c75"
+    },
+    {
+      "case_digest": "sha256:9b819f1dcca883104135117d6cf10a83decca67b9dea4171838ceaafc39bde06",
+      "expected_output_digest": "sha256:92182eef27efbd602a24e93373a2f7330bc6a2b6bce2e31311c57d597ca7d1bd"
+    },
+    {
+      "case_digest": "sha256:b97651f5967e1514478998f1bc68d8c722671b9c41cd2ab2c3150c0cb661aa40",
+      "expected_output_digest": "sha256:4935b72c4052bbf2401dcd9ea1b3e5784218787e78e141cbc1c5521accd3725c"
+    },
+    {
+      "case_digest": "sha256:f1a647b6889e8f35813f717cda2e39f235ac78105d912b30c4c8f51681f6f95b",
+      "expected_output_digest": "sha256:03dee1cf6b1e96cddcb2128fe3e88142367243531328505540e20600f9f12621"
+    },
+    {
+      "case_digest": "sha256:fc138e1c7c784316ae7faf0c7939c1efed55f0a159188d932fb6248e51d13842",
+      "expected_output_digest": "sha256:aed5978330d8d5167acb1f622b758a9e9175068e250f18b604afcf21d55395e7"
+    }
+  ],
+  "manifest_digest": "sha256:e1c33d5cd1426e888017f83363e87f80a74c3e4c70c2c2796646cea9e0ad71f7",
+  "schema_version": "accelbench.mrbayes-private-reference.v1",
+  "slug": "mrbayes_cpu",
+  "source_revision": "8819c865c3123f94467e4ca7af4467b31fdf230d"
+}

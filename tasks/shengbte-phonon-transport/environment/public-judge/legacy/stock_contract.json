@@ -1,0 +1,14 @@
+{
+  "slug": "shengbte_cpu",
+  "member": "Src/conductivity.f90",
+  "public_cases": 8,
+  "private_cases": 16,
+  "families": 3,
+  "input_encoding": "base64",
+  "oracle_kind": "pristine_reference",
+  "max_source_bytes": 1048576,
+  "original_private_cases": 8,
+  "new_private_cases": 8,
+  "restored_original_d2": true,
+  "hidden_provenance": "original_native_d2_and_supplementary_private_cases"
+}

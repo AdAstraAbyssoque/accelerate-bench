@@ -1,10 +1,27 @@
+# Environment
+.env
+.env.*
+
+# Python
 .venv*/
 __pycache__/
 *.pyc
-.env
-.env.*
-canonical/tasks/
-generated/
+.pytest_cache/
+.mypy_cache/
+
+# OS & IDEs
+.DS_Store
+.vscode/
+.cursor/
+.idea/
+
+# Harbor & local runs
+jobs/
+datasets/
 runs/
+generated/
+
+# Hydrated canonical archive & external data cache
+canonical/tasks/
 asset-cache/
 .download-*

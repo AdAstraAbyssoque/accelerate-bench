@@ -1,0 +1,811 @@
+{
+  "case_count": 8,
+  "case_digest_algorithm": "sha256(canonical_family_qubits_repetitions_gates_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "case_digest": "sha256:edef01cacd30f90a12f2761fc67a57cdba619f5d6cfc20e15ea8baae1fe58a59",
+      "case_id": "private_0_0",
+      "family": "state_vector_circuits",
+      "gates": [
+        {
+          "name": "h",
+          "targets": [
+            8
+          ]
+        },
+        {
+          "controls": [
+            8
+          ],
+          "name": "cx",
+          "targets": [
+            16
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            17
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            14
+          ]
+        },
+        {
+          "controls": [
+            17
+          ],
+          "name": "cx",
+          "targets": [
+            2
+          ]
+        },
+        {
+          "controls": [
+            16
+          ],
+          "name": "cx",
+          "targets": [
+            17
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            9
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            17
+          ]
+        }
+      ],
+      "qubits": 18,
+      "repetitions": 161
+    },
+    {
+      "case_digest": "sha256:73a6e436080cf586a4612096ead540fb52f8c05a0f846d8e36925f4529e3aaed",
+      "case_id": "private_0_1",
+      "family": "state_vector_circuits",
+      "gates": [
+        {
+          "name": "h",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "controls": [
+            6
+          ],
+          "name": "cx",
+          "targets": [
+            8
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            18
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            16
+          ]
+        },
+        {
+          "controls": [
+            6
+          ],
+          "name": "cx",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            15
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            12
+          ]
+        },
+        {
+          "controls": [
+            17
+          ],
+          "name": "cx",
+          "targets": [
+            10
+          ]
+        },
+        {
+          "controls": [
+            12
+          ],
+          "name": "cx",
+          "targets": [
+            18
+          ]
+        },
+        {
+          "controls": [
+            6
+          ],
+          "name": "cx",
+          "targets": [
+            18
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            2
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            4
+          ]
+        }
+      ],
+      "qubits": 19,
+      "repetitions": 321
+    },
+    {
+      "case_digest": "sha256:836107cefb9c9266a7cc61d1f14833d6d34c345d12fe77630ae91f2ee8823e24",
+      "case_id": "private_0_2",
+      "family": "state_vector_circuits",
+      "gates": [
+        {
+          "name": "h",
+          "targets": [
+            4
+          ]
+        },
+        {
+          "controls": [
+            4
+          ],
+          "name": "cx",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            9
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            12
+          ]
+        },
+        {
+          "controls": [
+            8
+          ],
+          "name": "cx",
+          "targets": [
+            10
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            17
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            12
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            9
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            7
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            4
+          ]
+        },
+        {
+          "controls": [
+            11
+          ],
+          "name": "cx",
+          "targets": [
+            13
+          ]
+        },
+        {
+          "controls": [
+            19
+          ],
+          "name": "cx",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            18
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            4
+          ]
+        },
+        {
+          "controls": [
+            8
+          ],
+          "name": "cx",
+          "targets": [
+            7
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            7
+          ]
+        }
+      ],
+      "qubits": 20,
+      "repetitions": 401
+    },
+    {
+      "case_digest": "sha256:57a1c339945889fbf108279b0b7d1a1efbcb473b0f46ba17666f4e930c472e54",
+      "case_id": "private_0_3",
+      "family": "state_vector_circuits",
+      "gates": [
+        {
+          "name": "h",
+          "targets": [
+            8
+          ]
+        },
+        {
+          "controls": [
+            8
+          ],
+          "name": "cx",
+          "targets": [
+            11
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            14
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "controls": [
+            4
+          ],
+          "name": "cx",
+          "targets": [
+            8
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            11
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            18
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            5
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            12
+          ]
+        },
+        {
+          "controls": [
+            5
+          ],
+          "name": "cx",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            14
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            17
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            5
+          ]
+        },
+        {
+          "controls": [
+            11
+          ],
+          "name": "cx",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            0
+          ]
+        }
+      ],
+      "qubits": 20,
+      "repetitions": 481
+    },
+    {
+      "case_digest": "sha256:c686d1a22fae813c331c419fe2c327f5238a4c1402713142e950885c6a9524b0",
+      "case_id": "private_1_0",
+      "family": "density_matrix_circuits",
+      "gates": [
+        {
+          "name": "h",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "controls": [
+            1
+          ],
+          "name": "cx",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            7
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            7
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            0
+          ]
+        },
+        {
+          "controls": [
+            0
+          ],
+          "name": "cx",
+          "targets": [
+            2
+          ]
+        }
+      ],
+      "qubits": 8,
+      "repetitions": 161
+    },
+    {
+      "case_digest": "sha256:ebb900e32289d3db71070a63b30b8c69a55042080e5fe0ce6881cb5b4b2da6ca",
+      "case_id": "private_1_1",
+      "family": "density_matrix_circuits",
+      "gates": [
+        {
+          "name": "h",
+          "targets": [
+            5
+          ]
+        },
+        {
+          "controls": [
+            5
+          ],
+          "name": "cx",
+          "targets": [
+            4
+          ]
+        },
+        {
+          "controls": [
+            3
+          ],
+          "name": "cx",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            2
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            5
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            0
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            0
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            7
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            5
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "controls": [
+            4
+          ],
+          "name": "cx",
+          "targets": [
+            0
+          ]
+        },
+        {
+          "controls": [
+            4
+          ],
+          "name": "cx",
+          "targets": [
+            7
+          ]
+        }
+      ],
+      "qubits": 9,
+      "repetitions": 241
+    },
+    {
+      "case_digest": "sha256:0bc2433b6a3f7c4a606eec48bbd4ba47723b83d8857facfd201f9bfee17bbac0",
+      "case_id": "private_1_2",
+      "family": "density_matrix_circuits",
+      "gates": [
+        {
+          "name": "h",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "controls": [
+            1
+          ],
+          "name": "cx",
+          "targets": [
+            7
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            8
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            0
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            0
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            7
+          ]
+        },
+        {
+          "controls": [
+            0
+          ],
+          "name": "cx",
+          "targets": [
+            8
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "controls": [
+            1
+          ],
+          "name": "cx",
+          "targets": [
+            5
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            3
+          ]
+        },
+        {
+          "controls": [
+            2
+          ],
+          "name": "cx",
+          "targets": [
+            3
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            0
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            0
+          ]
+        }
+      ],
+      "qubits": 10,
+      "repetitions": 281
+    },
+    {
+      "case_digest": "sha256:5ca7149eb35abb7fba83fe0beecd90200673abf06981753c8d8ccaf5b88f4ee7",
+      "case_id": "private_1_3",
+      "family": "density_matrix_circuits",
+      "gates": [
+        {
+          "name": "h",
+          "targets": [
+            1
+          ]
+        },
+        {
+          "controls": [
+            1
+          ],
+          "name": "cx",
+          "targets": [
+            8
+          ]
+        },
+        {
+          "controls": [
+            4
+          ],
+          "name": "cx",
+          "targets": [
+            3
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "name": "x",
+          "targets": [
+            0
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            3
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            6
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            8
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            3
+          ]
+        },
+        {
+          "controls": [
+            4
+          ],
+          "name": "cx",
+          "targets": [
+            9
+          ]
+        },
+        {
+          "controls": [
+            7
+          ],
+          "name": "cx",
+          "targets": [
+            3
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            7
+          ]
+        },
+        {
+          "name": "h",
+          "targets": [
+            4
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            9
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            9
+          ]
+        },
+        {
+          "name": "z",
+          "targets": [
+            2
+          ]
+        }
+      ],
+      "qubits": 10,
+      "repetitions": 321
+    }
+  ],
+  "created_at_utc": "2026-08-28T10:58:54+00:00",
+  "family_counts": {
+    "density_matrix_circuits": 4,
+    "state_vector_circuits": 4
+  },
+  "generator_seed": "d67dab293dbb2cedfe7e972ab12a2129",
+  "generator_source_sha256": "sha256:a30884c8ebf4a2de28c2b489f96d21a9cb32f5e4b5a732cae9a3670963b05c3c",
+  "generator_version": "quest-private-d2-generator.v2",
+  "manifest_digest": "sha256:743f204b42a9d7d66a9d9402d90ecd2038e40c0d3a12b731330d5f9b9a36942a",
+  "private_case_digest_set_sha256": "sha256:7c400dd55061437006f430ffd7d24f51073357eb59a921ba458eb709c9ab7115",
+  "profile": "private_d2",
+  "scale_fixture_sha256": "sha256:246cf3eed27ad2f713da374f89824ae8beee0029450514bd44f7dae0db19fa38",
+  "scaled_helper_sha256": "sha256:e8deed74418c0f9e72b79eb70c6dbcf123902f8f357ae7f9124a33da947f84dc",
+  "schema_version": "accelbench.quest-cpu-private-d2.v2",
+  "slug": "quest_cpu",
+  "validator_source_sha256": "sha256:1de70722afd1c5d3c4728c92ed6e47630997de5b3aed19780a0cbd9806cd5535"
+}

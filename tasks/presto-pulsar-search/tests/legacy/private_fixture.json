@@ -1,0 +1,95 @@
+{
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "case_digest": "sha256:0761958d938e53f3ff888263f719325c741e90e09851a362a8bbef76f7b43211",
+      "case_id": "private_fractional_offset_banks_01",
+      "family": "fractional_offset_banks",
+      "numbetween": 4,
+      "numkern": 2048,
+      "offset_count": 20000,
+      "offset_start": 0.20586100802775614,
+      "offset_step": 0.5335464862695077
+    },
+    {
+      "case_digest": "sha256:5003d9cc7b0644df9e9ac098a44f045963341a2e8516240e63b24e7eb4105b55",
+      "case_id": "private_fractional_offset_banks_02",
+      "family": "fractional_offset_banks",
+      "numbetween": 8,
+      "numkern": 4096,
+      "offset_count": 20000,
+      "offset_start": 0.12211009485281005,
+      "offset_step": 0.5919705626708989
+    },
+    {
+      "case_digest": "sha256:81845afe5468e6dbf3048ff1e050df27e10792e4571e61fbac836b39f80f5455",
+      "case_id": "private_fractional_offset_banks_03",
+      "family": "fractional_offset_banks",
+      "numbetween": 16,
+      "numkern": 6144,
+      "offset_count": 15000,
+      "offset_start": 0.1213374812175314,
+      "offset_step": 0.48806284687454904
+    },
+    {
+      "case_digest": "sha256:857cfbe58245e2d97b1acdb047222e0fb735060c92d24978e9b32729dd099858",
+      "case_id": "private_fractional_offset_banks_04",
+      "family": "fractional_offset_banks",
+      "numbetween": 32,
+      "numkern": 8192,
+      "offset_count": 12000,
+      "offset_start": 0.3126496811767789,
+      "offset_step": 0.634384729210224
+    },
+    {
+      "case_digest": "sha256:9db61ab7a22edfc7a79a555f1ea1ebb0d54f4eedc7f04bdf04efedf4501e8742",
+      "case_id": "private_near_zero_correction_banks_05",
+      "family": "near_zero_correction_banks",
+      "numbetween": 4,
+      "numkern": 1536,
+      "offset_count": 25000,
+      "offset_start": 7.442589302100016e-07,
+      "offset_step": 3.4768933637926728e-09
+    },
+    {
+      "case_digest": "sha256:7ad6c2b0d57adb68930b2a50ea4fc3b81c77721e4f37cf1e73397822d31576cd",
+      "case_id": "private_near_zero_correction_banks_06",
+      "family": "near_zero_correction_banks",
+      "numbetween": 8,
+      "numkern": 3072,
+      "offset_count": 22000,
+      "offset_start": 2.38571897798292e-06,
+      "offset_step": 2.0182596661418973e-09
+    },
+    {
+      "case_digest": "sha256:33e36895576e0edf1a8f970f1c21933e5338b871dacd55a84aa999ee6c9b5ef8",
+      "case_id": "private_near_zero_correction_banks_07",
+      "family": "near_zero_correction_banks",
+      "numbetween": 16,
+      "numkern": 5120,
+      "offset_count": 16000,
+      "offset_start": 2.7975399938978808e-06,
+      "offset_step": 7.04689859095024e-09
+    },
+    {
+      "case_digest": "sha256:e57e1bdb16f69367d197f7e62e2dabb32e797ca8826af2b6894d302a1ce5d12f",
+      "case_id": "private_near_zero_correction_banks_08",
+      "family": "near_zero_correction_banks",
+      "numbetween": 32,
+      "numkern": 8192,
+      "offset_count": 12000,
+      "offset_start": 2.8887800202634354e-06,
+      "offset_step": 3.065632106188354e-09
+    }
+  ],
+  "competition_material_used": false,
+  "duplicate_input_repetitions_used": false,
+  "fixture_kind": "host_generated_fourier_response_parameters",
+  "full_presto_runtime_used": false,
+  "generator_seed_commitment": "sha256:4189534031a6052086b83a3ae0596e784c764fbc733c2415c4326ef159ce803f",
+  "profile": "private",
+  "reference_backend": "independent_direct_sinc_evaluation",
+  "schema_version": "accelbench.presto-response-private-fixture.v1",
+  "slug": "presto_cpu",
+  "telescope_payload_used": false
+}

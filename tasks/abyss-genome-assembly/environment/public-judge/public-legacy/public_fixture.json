@@ -1,0 +1,93 @@
+{
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "batch_size": 2048,
+      "case_digest": "sha256:87b21c6fc52b49b61c8be9753da32611961f5fd5b814bba2845ddb6389bca8b9",
+      "case_id": "public_canonical_reverse_complement_batches_01",
+      "family": "canonical_reverse_complement_batches",
+      "family_mode": 0,
+      "kmer_length": 19,
+      "rounds": 12,
+      "seed": 2332272447207409201
+    },
+    {
+      "batch_size": 3072,
+      "case_digest": "sha256:8d2eaea570bcb142843791ae4d54f81881d55a16adc0efd2f72731ea9f0a6ede",
+      "case_id": "public_canonical_reverse_complement_batches_02",
+      "family": "canonical_reverse_complement_batches",
+      "family_mode": 0,
+      "kmer_length": 31,
+      "rounds": 10,
+      "seed": 2633149513699703090
+    },
+    {
+      "batch_size": 4096,
+      "case_digest": "sha256:60e1cdc9985b8b63f330aa118bfd812f3e31c82095a3a2770e86a71d61d4be3b",
+      "case_id": "public_canonical_reverse_complement_batches_03",
+      "family": "canonical_reverse_complement_batches",
+      "family_mode": 0,
+      "kmer_length": 47,
+      "rounds": 8,
+      "seed": 3948869076919304221
+    },
+    {
+      "batch_size": 5120,
+      "case_digest": "sha256:b7a116ba81af1f807fb1bc5fc862475672cab0c3387218ab7059808dc4137c50",
+      "case_id": "public_canonical_reverse_complement_batches_04",
+      "family": "canonical_reverse_complement_batches",
+      "family_mode": 0,
+      "kmer_length": 63,
+      "rounds": 7,
+      "seed": 230439809625526775
+    },
+    {
+      "batch_size": 3072,
+      "case_digest": "sha256:be18d741a7fe042adb0355269f29a93c1ae09639564dcb1d33bd0bafc4271ffc",
+      "case_id": "public_bidirectional_rolling_kmers_05",
+      "family": "bidirectional_rolling_kmers",
+      "family_mode": 1,
+      "kmer_length": 21,
+      "rounds": 16,
+      "seed": 362572802897394974
+    },
+    {
+      "batch_size": 4096,
+      "case_digest": "sha256:ef480ade148f16077d87d13009ed0e1b46f2131f4c4314fa121c976dd29cb795",
+      "case_id": "public_bidirectional_rolling_kmers_06",
+      "family": "bidirectional_rolling_kmers",
+      "family_mode": 1,
+      "kmer_length": 35,
+      "rounds": 13,
+      "seed": 7736862823690948944
+    },
+    {
+      "batch_size": 5120,
+      "case_digest": "sha256:9922b725c8ca8ddad303766440fb6f698dac8c59722746164cc773ba18e931ad",
+      "case_id": "public_bidirectional_rolling_kmers_07",
+      "family": "bidirectional_rolling_kmers",
+      "family_mode": 1,
+      "kmer_length": 65,
+      "rounds": 10,
+      "seed": 8994900498631791854
+    },
+    {
+      "batch_size": 6144,
+      "case_digest": "sha256:54e5b248e2f1e5bf05246bf14d4af946875c92e67b464e47a8064f076b9e303b",
+      "case_id": "public_bidirectional_rolling_kmers_08",
+      "family": "bidirectional_rolling_kmers",
+      "family_mode": 1,
+      "kmer_length": 95,
+      "rounds": 8,
+      "seed": 7814090829453908128
+    }
+  ],
+  "fixture_kind": "host_generated_kmer_operation_parameters",
+  "full_abyss_assembler_used": false,
+  "generator_seed_commitment": "sha256:b466e12c48d3c712baa1c01beb9bc82c8046037cf91bd3e8c58be074746b8ba5",
+  "official_asc16_input_used": false,
+  "profile": "public",
+  "reference_backend": "pristine_ABySS_1_9_0_Common_Kmer_cpp_host_only_binary",
+  "schema_version": "accelbench.abyss-kmer-public-fixture.v1",
+  "slug": "abyss_cpu"
+}

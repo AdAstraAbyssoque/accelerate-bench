@@ -1,0 +1,10 @@
+{
+  "slug": "datalife_cpu",
+  "member": "Histogram.h",
+  "public_cases": 8,
+  "private_cases": 16,
+  "original_private_cases": 8,
+  "new_private_cases": 8,
+  "restored_original_d2": true,
+  "hidden_provenance": "original_native_d2_and_supplementary_private_cases"
+}

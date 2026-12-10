@@ -1,0 +1,327 @@
+Package: fluidity
+Priority: extra
+Section: science
+Installed-Size: 169863
+Maintainer: Tim Greaves <tim.greaves@imperial.ac.uk>
+Architecture: amd64
+Version: 4.1.17bionic4
+Depends: libblas3 | libblas.so.3, libc6 (>= 2.14), libgfortran4 (>= 7), liblapack3 | liblapack.so.3, libnetcdf13 (>= 3.6.1), libopenmpi2, libpython3.6 (>= 3.6.5), libstdc++6 (>= 5.2), libudunits2-0 (>= 2.2.14), libvtk7.1, libpetsc3.8.3, spud-diamond, triangle-bin, python3, gmsh, python3-lxml, python3-scipy, python3-numpy, python3-vtk7, python3-matplotlib, python3-sympy, python3-fluidity, python3-spud, libspud-dev, make
+Filename: ./fluidity_4.1.17bionic4_amd64.deb
+Size: 58928236
+MD5sum: a1495133fa2bb0d06b47fe2c7720500e
+SHA1: 5c2c7864b42add052a328ec67fb0631153374b09
+SHA256: 1cbf2294342223aa4a1e3db09f00d0b179d2ff3112a9769deec57071fb05d746
+Description: 3D adaptive CFD model from Imperial College London
+Description-md5: c3720680dbdcea24881a62904c87da04
+
+Package: fluidity-dev
+Priority: extra
+Section: devel
+Installed-Size: 10
+Maintainer: Tim Greaves <tim.greaves@imperial.ac.uk>
+Architecture: amd64
+Version: 1.0.88bionic1
+Depends: autoconf, automake, cmake, g++ (>= 4:4.6), gfortran (>= 4:4.6), ghostscript, git, gmsh, google-perftools, libarpack2-dev, libblas-dev, libboost-python1.65.1, libexodusii-dev, libglib2.0-dev, libgmp10, liblapack-dev, libmpfr6, libnetcdf-dev, libnetcdff-dev, libnetpbm10-dev, libpetsc3.8.3-dev, libqhull-dev, libspud-dev, libsupermesh-dev, libtool, libudunits2-dev, libvtk7-dev, libxml2-utils, libzoltan (>= 3.82), libzoltan-dev (>= 3.82), m4, openmpi-bin, python3-dev, python3-future, python3-h5py, python3-junit.xml, python3-lxml, python3-matplotlib, python3-meshio, python3-numpy, python3-scipy, python3-sympy, python3-uncertainties, python3-vtk7, spud-diamond, tcsh, time, trang, transfig, triangle-bin, valgrind
+Filename: ./fluidity-dev_1.0.88bionic1_amd64.deb
+Size: 2200
+MD5sum: 852b484ff4176a311434d242ec3123c2
+SHA1: 34c2da9ea221bddaf905d4e94f270d747207a1c4
+SHA256: 796766fd88677477273e687f1bc6e9c2e060fe1a10d1f82d684be197315efb5a
+Description: This is an empty package that depends on and thus provides all
+Description-md5: afadb4a9b58b8aa4afacb9e3cee6b374
+
+Package: libopenmpi-dev
+Source: openmpi
+Priority: extra
+Section: libdevel
+Installed-Size: 5032
+Maintainer: Alastair McKinstry <mckinstry@debian.org>
+Architecture: amd64
+Version: 2.1.1-9
+Replaces: libopenmpi1.10 (>= 1.10.2-1), libopenmpi1.6 (>= 1.6-1), libopenmpi2 (<= 2.0.0-1)
+Suggests: openmpi-doc
+Depends: libc6 (>= 2.8), libopenmpi2 (= 2.1.1-9), openmpi-common (= 2.1.1-9), libibverbs-dev (>= 1.1.7), libhwloc-dev
+Conflicts: libopenmpi-dev, libopenmpi2 (<= 2.0.0-1), openmpi-bin (<= 1.2.4-0), openmpi-dev
+Breaks: libopenmpi1.10 (>= 1.10.2-1), libopenmpi1.6 (>= 1.6-1), libopenmpi2 (<= 2.0.0-1)
+Filename: ./libopenmpi-dev_2.1.1-9_amd64.deb
+Size: 1030096
+MD5sum: f32d3b7b4858c8f7de5464ebd6d629a9
+SHA1: e53a9b9d1dfc7fddca7d9387667699810ab7c52f
+SHA256: 30a96cc28cd03f9caca36d9e97a2dad66981b4fe37ff04411e7d708a80a9ccf4
+Description: high performance message passing library -- header files
+Description-md5: b378507a7bc7ecccf3855f2ea92d5e20
+
+Package: libopenmpi2
+Source: openmpi
+Priority: extra
+Section: libs
+Installed-Size: 7436
+Maintainer: Alastair McKinstry <mckinstry@debian.org>
+Architecture: amd64
+Version: 2.1.1-9
+Recommends: openmpi-bin
+Replaces: libopenmpi1.10 (>= 1.10.2-1)
+Depends: libc6 (>= 2.27), libfabric1 (>= 1.5.0), libgcc1 (>= 1:3.0), libhwloc5 (>= 1.11.9), libibverbs1 (>= 1.1.6), libpsm-infinipath1 (>= 3.3+7.gec1d6d2), libstdc++6 (>= 5), libhwloc-plugins
+Conflicts: libopenmpi1.10, libopenmpi1.6
+Breaks: libopenmpi1.10 (>= 1.10.2-1)
+Filename: ./libopenmpi2_2.1.1-9_amd64.deb
+Size: 2065584
+MD5sum: 37fa0882b989a61557e55ccdf3f11dcf
+SHA1: b5afcd6d191aa5d0873dc67b8670a278423dd84d
+SHA256: 84cb08ba3764e26476af70d22580b5ffe5cf2367b202c7d7fe215f6cc5960035
+Description: high performance message passing library -- shared library
+Description-md5: 72141e1823cc63cbe9896c2f4fefec5f
+Multi-Arch: same
+
+Package: libpetsc3.8.3
+Source: petsc3.8.3
+Priority: extra
+Section: libs
+Installed-Size: 21941
+Maintainer: Tim Greaves <tim.greaves@imperial.ac.uk>
+Architecture: amd64
+Version: 1fluiditybionic1
+Depends: libblas3 | libblas.so.3, libc6 (>= 2.14), libexodusii5, libgcc1 (>= 1:4.0), libgfortran4 (>= 7), libhdf5-openmpi-100 (>= 1.8.14), liblapack3 | liblapack.so.3, libnetcdf13 (>= 3.6.1), libopenmpi2, libquadmath0 (>= 4.6), libstdc++6 (>= 5.2), libx11-6, zlib1g (>= 1:1.1.4), openmpi-bin
+Filename: ./libpetsc3.8.3_1fluiditybionic1_amd64.deb
+Size: 6533436
+MD5sum: f99f69757fdb1865d32119cd2cc89641
+SHA1: c52de7862ea6330140a75f28586606a0413cb206
+SHA256: 2d5974d675165f2360a0d0d08c5ce75029e6f6fad1065dbb7f2c7cbf76449fd2
+Description: Shared libraries for version 3.4.2 of PETSc
+Description-md5: 6b12cc19e88afcf2d9bf98b08f3b3905
+
+Package: libpetsc3.8.3-dev
+Source: petsc3.8.3
+Priority: extra
+Section: libdevel
+Installed-Size: 110958
+Maintainer: Tim Greaves <tim.greaves@imperial.ac.uk>
+Architecture: amd64
+Version: 1fluiditybionic1
+Suggests: petsc-dev (= 1fluiditybionic1), libpetsc3.8.3-dbg (= 1fluiditybionic1), petsc-doc (= 1fluiditybionic1), libluminate-dev
+Provides: petsc3.8.3-dev
+Depends: libpetsc3.8.3 (= 1fluiditybionic1), libopenmpi-dev, libblas-dev, liblapack-dev, gfortran, g++, libx11-dev, libblacs-mpi-dev, libhdf5-mpi-dev (>= 1.8.8)
+Filename: ./libpetsc3.8.3-dev_1fluiditybionic1_amd64.deb
+Size: 21566888
+MD5sum: 1d3712254e63b50084525ed446318bfe
+SHA1: 20661af369f1c1b3fba29fa503cb08c5ecb1f716
+SHA256: 4787d912aab85a307b027b46ea109cb6494c7e08ec3a01ddb89608cf7c677af8
+Description: Static libraries, shared links, header files for PETSc
+Description-md5: 9112dfe2f905627cc26844beb5348dd9
+
+Package: libspud-dev
+Source: spud
+Priority: extra
+Section: libdevel
+Installed-Size: 894
+Maintainer: The ICOM team <patrick.farrell@imperial.ac.uk>
+Architecture: amd64
+Version: 1.1.8.2-1bionic1
+Recommends: spud-diamond
+Depends: libc6 (>= 2.14), libgcc1 (>= 1:3.0), libgfortran4 (>= 7), libstdc++6 (>= 5.2), spudtools, libtinyxml-dev
+Filename: ./libspud-dev_1.1.8.2-1bionic1_amd64.deb
+Size: 333660
+MD5sum: 174bdb8f8f9a3eaa4070e17c12a1b3f5
+SHA1: 8e56a08d2e67ea1b193f85889d83598345c866c9
+SHA256: 72180be9577ee71038e4f807df2441fe6a610a155e78bd91c5b79d2b2636aa22
+Description: An automatic options system for scientific models.
+Description-md5: e3ecdcf4ba989448333e4705292c1d35
+
+Package: libsupermesh
+Priority: optional
+Section: libs
+Installed-Size: 3154
+Maintainer: James Maddison <j.r.maddison@ed.ac.uk>
+Architecture: amd64
+Version: 1.0-1bionic1
+Depends: libc6 (>= 2.14), libgcc1 (>= 1:3.0), libgfortran4 (>= 7), libjudydebian1, libopenmpi2, libstdc++6 (>= 5.2)
+Filename: ./libsupermesh_1.0-1bionic1_amd64.deb
+Size: 462848
+MD5sum: cec7d682d481fb6199bc50ad2d6aae3b
+SHA1: ced5123ffed70d190172c45a652564cdf43e7bde
+SHA256: 7376243fa9d9307a53f875ac3abbd6b224bc948384c8b7bab256869619bd008f
+Description: Parallel supermeshing library
+Description-md5: f2117c6955e70af11854e216260c5d42
+Multi-Arch: foreign
+
+Package: libsupermesh-dev
+Source: libsupermesh
+Priority: optional
+Section: libdevel
+Installed-Size: 89
+Maintainer: James Maddison <j.r.maddison@ed.ac.uk>
+Architecture: amd64
+Version: 1.0-1bionic1
+Depends: libsupermesh
+Filename: ./libsupermesh-dev_1.0-1bionic1_amd64.deb
+Size: 66088
+MD5sum: c0f33ea6aa66c0a5ac43ed876429b45a
+SHA1: 34b203f5e5413da637ef3155143e75332dde1e93
+SHA256: 7b888277a9efbf8ec05b91493ed4a04edfd9281634f1231bdb65d455d04e3898
+Description: Parallel supermeshing library module files and headers
+Description-md5: b9ab0759bba5fb67c57bd0b3bd5cdfee
+
+Package: libzoltan
+Source: zoltan
+Priority: extra
+Section: libs
+Installed-Size: 9981
+Maintainer: Tim Greaves <tim.greaves@imperial.ac.uk>
+Architecture: amd64
+Version: 3.82-1bionic4
+Depends: libopenmpi2, libpetsc3.8.3
+Filename: ./libzoltan_3.82-1bionic4_amd64.deb
+Size: 1588968
+MD5sum: f300c85b83063870403e5441db8bdf38
+SHA1: 7cd210d4a2fbb6ccfc634e1362de4b457a1cb9e5
+SHA256: 4b52b8a974ce635019d2e2131a898f059c743a21e6a1f452182a941c456240a5
+Description: Parallel partitioning, load balancing and data-management services
+Description-md5: 7c9e4670aa24cac48578273b8a40f189
+
+Package: libzoltan-dev
+Source: zoltan
+Priority: extra
+Section: libdevel
+Installed-Size: 273
+Maintainer: Tim Greaves <tim.greaves@imperial.ac.uk>
+Architecture: amd64
+Version: 3.82-1bionic4
+Depends: libzoltan (= 3.82-1bionic4)
+Filename: ./libzoltan-dev_3.82-1bionic4_amd64.deb
+Size: 92360
+MD5sum: 2df0f7ebb47297d62fd5e7d3044daf17
+SHA1: 91dcfefdd0ec12f215309f7a776a9b50ca915d27
+SHA256: 03b9e373f8306e150a42206294a0e03c55ed2f9bd24022c0289f58997704430b
+Description: Parallel partitioning, load balancing and data-management services
+Description-md5: 7c9e4670aa24cac48578273b8a40f189
+
+Package: openmpi-bin
+Source: openmpi
+Priority: extra
+Section: net
+Installed-Size: 444
+Maintainer: Alastair McKinstry <mckinstry@debian.org>
+Architecture: amd64
+Version: 2.1.1-9
+Suggests: gfortran
+Depends: libc6 (>= 2.8), libopenmpi2, openmpi-common (= 2.1.1-9)
+Conflicts: openmpi-bin
+Filename: ./openmpi-bin_2.1.1-9_amd64.deb
+Size: 193296
+MD5sum: 9e4d0ef7fe0bf7ba19a7e2004f706f2d
+SHA1: 38ad931f1440e111f13bb8001b636f6bc1207d4d
+SHA256: df5949c70177c11b38bc012bc7caaa30ad7ea2d4ffe721b00eb1ad9631f07c8a
+Description: high performance message passing library -- binaries
+Description-md5: 78ea94f34f7ce8fd7c0032e94503b6eb
+
+Package: openmpi-common
+Source: openmpi
+Priority: extra
+Section: net
+Installed-Size: 401
+Maintainer: Alastair McKinstry <mckinstry@debian.org>
+Architecture: all
+Version: 2.1.1-9
+Conflicts: openmpi-common
+Filename: ./openmpi-common_2.1.1-9_all.deb
+Size: 154296
+MD5sum: 35edd7b87bfbe6846a6ce7b8fffca14f
+SHA1: e2cc8f4ca509e01e15ccbd1696f3a17f35636215
+SHA256: cdc1d80290fa5d7413866660ac069d341d2fbd49fe7306bb09bcc8041cc6801d
+Description: high performance message passing library -- common files
+Description-md5: b52283604f1697ba67223f6535351fda
+Multi-Arch: foreign
+
+Package: python3-dxdiff
+Source: spud
+Priority: extra
+Section: python
+Installed-Size: 55
+Maintainer: The ICOM team <patrick.farrell@imperial.ac.uk>
+Architecture: all
+Version: 1.1.8.2-1bionic1
+Replaces: python-dxdiff
+Depends: python3:any (>= 3.3.2-2~)
+Conflicts: python-dxdiff
+Filename: ./python3-dxdiff_1.1.8.2-1bionic1_all.deb
+Size: 12464
+MD5sum: 98bdf69e5348385131701d7bf2bbd507
+SHA1: bb2a455d3fea186de9b0a40a8948e7ccda8607ba
+SHA256: b5719ca55d82998be4c5b69fb869235bdfe77ab22e2a18aef70b7dd47e21c6a3
+Description: An XML aware diff tool.
+Description-md5: 05291fbf195ab17298649a862553a5b9
+
+Package: python3-fluidity
+Source: fluidity
+Priority: extra
+Section: python
+Installed-Size: 400
+Maintainer: Tim Greaves <tim.greaves@imperial.ac.uk>
+Architecture: amd64
+Version: 4.1.17bionic4
+Filename: ./python3-fluidity_4.1.17bionic4_amd64.deb
+Size: 68296
+MD5sum: 1d105384951c604ccfd1974e10d1b061
+SHA1: 666cd81b8222f363003f23ea45e323703195fdc2
+SHA256: 92b526f0a7dbce4c121e0879ae1672d281b8e4e37116a7a683c9904589b6b898
+Description: 3D adaptive CFD model from Imperial College London
+Description-md5: 8c00d332ca282ea1470e6c4ece757ffe
+
+Package: python3-spud
+Source: spud
+Priority: extra
+Section: python
+Installed-Size: 38
+Maintainer: The ICOM team <patrick.farrell@imperial.ac.uk>
+Architecture: amd64
+Version: 1.1.8.2-1bionic1
+Replaces: python-spud
+Depends: libspud-dev (= 1.1.8.2-1bionic1), python3 (<< 3.7), python3 (>= 3.6~), libc6 (>= 2.4)
+Conflicts: python-spud
+Filename: ./python3-spud_1.1.8.2-1bionic1_amd64.deb
+Size: 11860
+MD5sum: 64d7022e7edbd7cde1d1745943bdb577
+SHA1: feb976b4671db193707336470c1bdd49b2adb2d7
+SHA256: 30a9d809634c739145e9c744177729e974e60d2abb4c02696047887eab7073a2
+Description: An automatic options system for scientific models (python interface).
+Description-md5: 991b3d82e94269dc7485499361f7b51f
+
+Package: spud-diamond
+Source: spud
+Priority: extra
+Section: science
+Installed-Size: 343
+Maintainer: The ICOM team <patrick.farrell@imperial.ac.uk>
+Architecture: all
+Version: 1.1.8.2-1bionic1
+Replaces: python-diamond
+Depends: python3.6:any, python3:any (>= 3.3.2-2~), python3-gi, python3-lxml, libxml2-utils, python3, spudtools, python3-dxdiff, python3-future
+Conflicts: diamond, python-diamond
+Filename: ./spud-diamond_1.1.8.2-1bionic1_all.deb
+Size: 58664
+MD5sum: c279c70b633884abe076adb66851df1e
+SHA1: e44e56d5eb54b95671338e6f66f6dbc860c22ac9
+SHA256: c156798892a4f5947146da8f866268a8ba8ac65e214afee3e53922cec22281c4
+Description: A schema-driven interface for writing XML documents
+Description-md5: 517d737219ac7f25bbb1b0b525578730
+
+Package: spudtools
+Source: spud
+Priority: extra
+Section: science
+Installed-Size: 39
+Maintainer: The ICOM team <patrick.farrell@imperial.ac.uk>
+Architecture: all
+Version: 1.1.8.2-1bionic1
+Recommends: spud-diamond
+Replaces: libspud-dev (<< 1.0.6)
+Depends: python3:any, trang (>= 20091111-1)
+Conflicts: libspud-dev (<< 1.0.6)
+Filename: ./spudtools_1.1.8.2-1bionic1_all.deb
+Size: 8644
+MD5sum: da33baffdd02963f90c7e76832e3e5a0
+SHA1: 82f666dbd98dfcd61e493373c2ee544063d60768
+SHA256: e1359817fa21c5c08380cf183a9d94f5344a9ed9cbbcad6a4d19178604c8ce45
+Description: An automatic options system for scientific models.
+Description-md5: 513bda7f19415a06382363774709c251
+

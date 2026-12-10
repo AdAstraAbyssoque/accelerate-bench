@@ -1,0 +1,19 @@
+# Public rectangular Lennard-Jones fluid, generated for AccelBench.
+units lj
+atom_style atomic
+boundary p p p
+lattice fcc 0.9000
+region box block 0 12 0 8 0 7
+create_box 1 box
+create_atoms 1 box
+mass 1 1.0
+velocity all create 0.95 514229 loop geom
+pair_style lj/cut 2.35
+pair_coeff 1 1 0.85 1.05 2.35
+neighbor 0.25 bin
+neigh_modify delay 0 every 8 check yes
+fix integrate all nve
+thermo 24
+thermo_style custom step atoms temp pe ke etotal press
+thermo_modify norm yes
+run 96

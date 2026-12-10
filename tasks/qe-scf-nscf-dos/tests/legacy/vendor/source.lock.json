@@ -1,0 +1,60 @@
+{
+  "schema_version": "accelbench.competition-source-lock.v1",
+  "slug": "qe_cpu",
+  "competition": {
+    "name": "Student Cluster Competition",
+    "year": "2021",
+    "round": "final",
+    "application": "Quantum ESPRESSO"
+  },
+  "reproduction_mode": "application_derived",
+  "formal_status": "certification_pending",
+  "source_scope": "exact Quantum ESPRESSO 6.8 upflib/ylmr2.f90 CPU kernel; no SC21 payload, pseudopotentials, full QE runtime, FFT, BLAS, MPI, or GPU stack",
+  "official_statement": {
+    "url": "https://sc26.supercomputing.org/students/cluster-competition-history/",
+    "claim": "The SC21 application listing identifies Quantum ESPRESSO; this package preserves the application identity without claiming the historical input or score."
+  },
+  "upstream": {
+    "repository": "https://github.com/QEF/q-e.git",
+    "tag": "qe-6.8",
+    "tag_object": "163724c8ec85cfe41611596a3d7954f03d90ce2d",
+    "commit": "03a7fa640903173662b24e4c30e520c9beaba16d",
+    "tree": "e0a307b324775f6d1ff3287e0f3dcb412dfccbdb",
+    "license": "GPL-2.0-or-later",
+    "license_sha256": "sha256:204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+    "readme_sha256": "sha256:1c0ff888f51bdbf14fe41e1905d4b11dc1b32d58e208ac0d70f3d56f51cea948"
+  },
+  "locked_files": [
+    {
+      "path": "upflib/ylmr2.f90",
+      "git_blob": "aa1d87f939e177481e2fa47f73af3695e5ed66c6",
+      "sha256": "sha256:b66a8b4db439829adb0db09d54889714ee9a10eafb165dd6eb82d2cf317c44cb",
+      "role": "participant-editable upstream spherical-harmonics implementation"
+    },
+    {
+      "path": "License",
+      "sha256": "sha256:204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "role": "upstream license text"
+    },
+    {
+      "path": "README.md",
+      "sha256": "sha256:1c0ff888f51bdbf14fe41e1905d4b11dc1b32d58e208ac0d70f3d56f51cea948",
+      "role": "upstream README and provenance context"
+    }
+  ],
+  "rights": {
+    "code": "source redistribution and modification permitted under GPL-2.0-or-later with tracked source and license",
+    "generated_fixture": "repository-authored deterministic reciprocal-vector parameters",
+    "official_competition_input_used": false,
+    "pseudopotential_used": false,
+    "formal_internal_scope_eligible": true,
+    "formal_open_scope_eligible": false
+  },
+  "materialization": {
+    "source_archive": "environment/vendor/qe-6.8-ylmr2.tar.gz",
+    "source_archive_sha256": "sha256:3105c1d5990b9a3b08bf7969076b7271de2e23ed394c320e3ecf5927db29fe25",
+    "network_fetch_allowed_during_evaluation": false,
+    "competition_payload_materialized": false,
+    "pseudopotential_materialized": false
+  }
+}

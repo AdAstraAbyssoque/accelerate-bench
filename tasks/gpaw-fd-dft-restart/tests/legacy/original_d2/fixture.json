@@ -1,0 +1,180 @@
+{
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "case_digest": "sha256:40cbe1480ae8c669c86d13ac565bf098099e8e666bfcc7c25a8760216b2e2fc6",
+      "case_id": "private-laplace-01",
+      "dimensions": [
+        77,
+        98,
+        90
+      ],
+      "direction": 0,
+      "family": "laplace_density",
+      "operator": "laplace",
+      "order": 3,
+      "repetitions": 812,
+      "scale": -1.580449,
+      "seed": 4753161897393052117,
+      "spacing": [
+        0.368092,
+        0.278311,
+        0.180036
+      ]
+    },
+    {
+      "case_digest": "sha256:fee4a175fb59440a41bd78042c4db908b0667d6b315574c3491b7af2515464b4",
+      "case_id": "private-laplace-02",
+      "dimensions": [
+        95,
+        73,
+        87
+      ],
+      "direction": 0,
+      "family": "laplace_density",
+      "operator": "laplace",
+      "order": 5,
+      "repetitions": 500,
+      "scale": 1.380128,
+      "seed": 4609600668433727022,
+      "spacing": [
+        0.295172,
+        0.232225,
+        0.258891
+      ]
+    },
+    {
+      "case_digest": "sha256:a9afaa68273b6923c10c670d777ddfaeb98dc82d4abd395a7e9c002c2b213371",
+      "case_id": "private-laplace-03",
+      "dimensions": [
+        76,
+        86,
+        87
+      ],
+      "direction": 0,
+      "family": "laplace_density",
+      "operator": "laplace",
+      "order": 7,
+      "repetitions": 388,
+      "scale": -0.580333,
+      "seed": 2001767244044720973,
+      "spacing": [
+        0.295101,
+        0.194919,
+        0.344982
+      ]
+    },
+    {
+      "case_digest": "sha256:78880c7a88f9f99fbeaba46c38cd631b7d7cd1651d33bc566a9dd62e3b8eac2c",
+      "case_id": "private-laplace-04",
+      "dimensions": [
+        73,
+        85,
+        76
+      ],
+      "direction": 1,
+      "family": "laplace_density",
+      "operator": "laplace",
+      "order": 9,
+      "repetitions": 295,
+      "scale": 0.887285,
+      "seed": 6543379556453055930,
+      "spacing": [
+        0.330179,
+        0.186002,
+        0.356485
+      ]
+    },
+    {
+      "case_digest": "sha256:af7d5f4a1e2e3b7617944d3f3b41a3223abd19eaeffdf55a540d465091c72c73",
+      "case_id": "private-gradient-01",
+      "dimensions": [
+        84,
+        88,
+        95
+      ],
+      "direction": 0,
+      "family": "directional_gradient",
+      "operator": "gradient",
+      "order": 3,
+      "repetitions": 1369,
+      "scale": 1.272753,
+      "seed": 1363960736109822326,
+      "spacing": [
+        0.214077,
+        0.165382,
+        0.342454
+      ]
+    },
+    {
+      "case_digest": "sha256:134449d7114ffe6d791c38a8fb84c113753fb1deaa330d0c97c693b4eaca8024",
+      "case_id": "private-gradient-02",
+      "dimensions": [
+        81,
+        91,
+        93
+      ],
+      "direction": 1,
+      "family": "directional_gradient",
+      "operator": "gradient",
+      "order": 3,
+      "repetitions": 1465,
+      "scale": -1.084074,
+      "seed": 2310052189960735932,
+      "spacing": [
+        0.227708,
+        0.226159,
+        0.269969
+      ]
+    },
+    {
+      "case_digest": "sha256:ffa30a519fb4690cc98c4af11378ed74932522ff1f4b881f59bc584f9ff77cb3",
+      "case_id": "private-gradient-03",
+      "dimensions": [
+        88,
+        98,
+        81
+      ],
+      "direction": 2,
+      "family": "directional_gradient",
+      "operator": "gradient",
+      "order": 3,
+      "repetitions": 1684,
+      "scale": -1.133391,
+      "seed": 491035462828384780,
+      "spacing": [
+        0.336232,
+        0.225981,
+        0.188828
+      ]
+    },
+    {
+      "case_digest": "sha256:9d30ff23dfb26f7499b0422eb2db6f1d0daca65aa8b76908dee7f055a9a17673",
+      "case_id": "private-gradient-04",
+      "dimensions": [
+        74,
+        76,
+        82
+      ],
+      "direction": 0,
+      "family": "directional_gradient",
+      "operator": "gradient",
+      "order": 3,
+      "repetitions": 1835,
+      "scale": 0.738584,
+      "seed": 8662686108724754827,
+      "spacing": [
+        0.22769,
+        0.242558,
+        0.202722
+      ]
+    }
+  ],
+  "competition_material_used": false,
+  "paw_setup_used": false,
+  "profile": "private",
+  "reference_backend": "independent_scalar_gpaw_fd",
+  "schema_version": "accelbench.gpaw-fd-private-fixture.v1",
+  "seed_commitment": "sha256:3e7ca608af3bf34017fc815047b38e285384c2cf597fc507cf14e4def23a2016",
+  "slug": "gpaw_cpu"
+}

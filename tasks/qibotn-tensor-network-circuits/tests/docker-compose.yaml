@@ -1,0 +1,8 @@
+services:
+  main:
+    build:
+      context: ${CONTEXT_DIR}
+      dockerfile: Dockerfile
+    image: ${MAIN_IMAGE_NAME}
+    security_opt:
+      - "seccomp=${CONTEXT_DIR}/source_isolation/qibo-namespace.json"

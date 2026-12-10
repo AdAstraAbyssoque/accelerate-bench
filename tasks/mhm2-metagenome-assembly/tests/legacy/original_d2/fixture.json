@@ -1,0 +1,101 @@
+{
+  "arcticsynth_payload_used": false,
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "algorithm": 0,
+      "buffer_bytes": 50331648,
+      "case_digest": "sha256:53c1c3e01c1ace488562a54864357ce9a22e425e0766abd39c197b4d5bcf0d68",
+      "case_id": "private_murmur3_kmer_windows_01",
+      "family": "murmur3_kmer_windows",
+      "record_length": 39,
+      "repetitions": 72,
+      "seed": 6472020143724880718,
+      "stride": 40
+    },
+    {
+      "algorithm": 0,
+      "buffer_bytes": 58720256,
+      "case_digest": "sha256:d4c35f2955623333ea9d1efd950b5570940921557c20e30ac7ddf76468ac30fd",
+      "case_id": "private_murmur3_kmer_windows_02",
+      "family": "murmur3_kmer_windows",
+      "record_length": 55,
+      "repetitions": 60,
+      "seed": 4142325281553050143,
+      "stride": 56
+    },
+    {
+      "algorithm": 0,
+      "buffer_bytes": 67108864,
+      "case_digest": "sha256:159a16ecc3d42e501f57eddb99209e37f7fdf760d387ca183cc4da3bf8321d84",
+      "case_id": "private_murmur3_kmer_windows_03",
+      "family": "murmur3_kmer_windows",
+      "record_length": 71,
+      "repetitions": 54,
+      "seed": 5790456535850594767,
+      "stride": 72
+    },
+    {
+      "algorithm": 0,
+      "buffer_bytes": 75497472,
+      "case_digest": "sha256:a1b26721d31be472cb04afc9844bb3ccc8225281b7fcb46aeb4d74aeb23a7676",
+      "case_id": "private_murmur3_kmer_windows_04",
+      "family": "murmur3_kmer_windows",
+      "record_length": 111,
+      "repetitions": 48,
+      "seed": 4119767731762739348,
+      "stride": 112
+    },
+    {
+      "algorithm": 1,
+      "buffer_bytes": 58720256,
+      "case_digest": "sha256:b20535abd09b1c88eb033835af2bfdc102cb9170c1b7e40daf39d4b8bff8d066",
+      "case_id": "private_murmur2_read_chunks_05",
+      "family": "murmur2_read_chunks",
+      "record_length": 183,
+      "repetitions": 54,
+      "seed": 2826682430915313191,
+      "stride": 184
+    },
+    {
+      "algorithm": 1,
+      "buffer_bytes": 67108864,
+      "case_digest": "sha256:01096c74f23ea7ee77164132dbfda15a7754d86dadd3078f844111225311c0ed",
+      "case_id": "private_murmur2_read_chunks_06",
+      "family": "murmur2_read_chunks",
+      "record_length": 319,
+      "repetitions": 48,
+      "seed": 3013348164157879924,
+      "stride": 320
+    },
+    {
+      "algorithm": 1,
+      "buffer_bytes": 75497472,
+      "case_digest": "sha256:95c99a206495590dee71992c79ed28d194f1e97e709110cfa96373cd22904684",
+      "case_id": "private_murmur2_read_chunks_07",
+      "family": "murmur2_read_chunks",
+      "record_length": 767,
+      "repetitions": 43,
+      "seed": 8908362176657938597,
+      "stride": 768
+    },
+    {
+      "algorithm": 1,
+      "buffer_bytes": 83886080,
+      "case_digest": "sha256:f116f63ada6ff87246eb8fa409783555bbd7fb3f258101877f96a07d2447f90a",
+      "case_id": "private_murmur2_read_chunks_08",
+      "family": "murmur2_read_chunks",
+      "record_length": 1535,
+      "repetitions": 36,
+      "seed": 1691709363304583126,
+      "stride": 1536
+    }
+  ],
+  "competition_material_used": false,
+  "fixture_kind": "host_generated_deterministic_byte_buffers",
+  "generator_seed_commitment": "sha256:4882d725158ca2eeda29edc9dcb536640837d8686754fd3c5535fe5372f8f58a",
+  "profile": "private",
+  "reference_backend": "independent_scalar_mhm2_hash",
+  "schema_version": "accelbench.mhm2-hash-private-fixture.v1",
+  "slug": "mhm2_cpu"
+}

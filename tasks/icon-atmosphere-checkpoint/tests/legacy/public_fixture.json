@@ -1,0 +1,204 @@
+{
+  "schema": "accelbench.icon-retained.no-identity-gate.v1",
+  "profile": "public",
+  "cases": [
+    {
+      "family": "uniform_advection",
+      "width": 3,
+      "height": 3,
+      "field": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "velocity": [
+        1,
+        0
+      ],
+      "diffusivity": 0.0,
+      "dt": 0.1,
+      "steps": 2
+    },
+    {
+      "family": "uniform_advection",
+      "width": 4,
+      "height": 3,
+      "field": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "velocity": [
+        0,
+        1
+      ],
+      "diffusivity": 0.0,
+      "dt": 0.2,
+      "steps": 3
+    },
+    {
+      "family": "uniform_advection",
+      "width": 4,
+      "height": 4,
+      "field": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "velocity": [
+        -1,
+        1
+      ],
+      "diffusivity": 0.0,
+      "dt": 0.05,
+      "steps": 4
+    },
+    {
+      "family": "diffusive_front",
+      "width": 3,
+      "height": 3,
+      "field": [
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "velocity": [
+        0,
+        0
+      ],
+      "diffusivity": 0.1,
+      "dt": 0.05,
+      "steps": 2
+    },
+    {
+      "family": "diffusive_front",
+      "width": 4,
+      "height": 3,
+      "field": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "velocity": [
+        1,
+        0
+      ],
+      "diffusivity": 0.08,
+      "dt": 0.04,
+      "steps": 3
+    },
+    {
+      "family": "diffusive_front",
+      "width": 4,
+      "height": 4,
+      "field": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "velocity": [
+        -1,
+        0
+      ],
+      "diffusivity": 0.05,
+      "dt": 0.03,
+      "steps": 4
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "accelbench.hpl-native-surface-lock.v1",
+  "slug": "hpl_cpu",
+  "formal_status": "certification_pending",
+  "stage": "native_local_d2_passed",
+  "editable_surface": {
+    "file_count": 1,
+    "path": "src/pauxil/HPL_dlaswp00N.c",
+    "starter_sha256": "sha256:4d52afe096c35feaaa1d6cca1b292a47fce3ed0212e59276b9226ada4c135779",
+    "upstream_identity": "HPL 2.3 official Netlib archive src/pauxil/HPL_dlaswp00N.c",
+    "candidate_package_materialized": true
+  },
+  "host_surface": {
+    "driver_sha256": "sha256:57226b0bbdd4394c6f651aa8b0881a22cebac0603fb7ecc9978da7117495ee79",
+    "header_sha256": "sha256:d81e3a21d5b0806ff479d7818159b0ef305e4b3a0ded705ce47c4e35d5bd89eb",
+    "source_archive_sha256": "sha256:32c5c17d22330e6f2337b681aded51637fb6008d3f0eb7c277b163fadd612830"
+  },
+  "build": {
+    "compiler": "cc",
+    "flags": ["-O3", "-std=c11", "-march=x86-64-v3", "-fno-ident", "-pipe"],
+    "participant_sources": ["submitted_src/src/pauxil/HPL_dlaswp00N.c"],
+    "reference_includes_participant_source": false,
+    "blas_runtime_used": false,
+    "mpi_runtime_used": false
+  },
+  "d2_contract": {
+    "public_case_count": 8,
+    "private_case_count": 9,
+    "case_family_count": 3,
+    "families": ["full_unroll_cycles", "remainder_mixed_pivots", "padded_random_pivots"],
+    "tests_leading_dimension_padding": true,
+    "tests_unroll_remainder_boundaries": true,
+    "tests_sequential_pivot_order": true,
+    "public_private_digest_overlap_count": 0
+  },
+  "claims": {
+    "application_derived_real_kernel": true,
+    "byte_exact_upstream_participant_file": true,
+    "full_hpl_build": false,
+    "asc25_input_reproduction": false,
+    "native_public_contract_replaces_python_proxy": true,
+    "formal_evidence_eligible": false
+  }
+}

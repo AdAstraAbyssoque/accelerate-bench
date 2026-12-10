@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "candidate_count": 16,
+      "case_digest": "sha256:42eea8d3666b0e15cfafb5d0d8af3b8c8a75996343b05b33f85feb3d8ad2e430",
+      "case_id": "public_local_01",
+      "family": "local_community_moves",
+      "local_count": 20,
+      "remote_count": 0,
+      "repetitions": 10001,
+      "scenario": "balanced",
+      "seed": 2026082801,
+      "state_commitment": "sha256:3ab94ef954e48616d33eb5c8a96c3cdc6c1982b4c9c287f0ae62ed23449d8ac1"
+    },
+    {
+      "candidate_count": 24,
+      "case_digest": "sha256:8e13e3f7f9543c80893d26da97352e5a6cded7ccf3e99218982751c64f807911",
+      "case_id": "public_local_02",
+      "family": "local_community_moves",
+      "local_count": 28,
+      "remote_count": 0,
+      "repetitions": 14001,
+      "scenario": "gain_ties",
+      "seed": 2026082802,
+      "state_commitment": "sha256:e34613380ddb60b99c8b8bf3cc03ddc250bf60833dcdaa5c449a3d5a3173c347"
+    },
+    {
+      "candidate_count": 32,
+      "case_digest": "sha256:90eeb8489cc3cd46b2041157ea15b6c37b23d287800551afdf9338815dd6f502",
+      "case_id": "public_local_03",
+      "family": "local_community_moves",
+      "local_count": 36,
+      "remote_count": 0,
+      "repetitions": 18001,
+      "scenario": "singleton_guard",
+      "seed": 2026082803,
+      "state_commitment": "sha256:08a8ac27cce584471ae92f5c54c2beddbe192f336216cb9782de18d689c13ffa"
+    },
+    {
+      "candidate_count": 40,
+      "case_digest": "sha256:744a97f9be2b2d8a3888c3be873b2d10ddc1f6298367957633be1a93f8dfae09",
+      "case_id": "public_local_04",
+      "family": "local_community_moves",
+      "local_count": 44,
+      "remote_count": 0,
+      "repetitions": 22001,
+      "scenario": "degree_skew",
+      "seed": 2026082804,
+      "state_commitment": "sha256:b4caa463d96d72df3928407da78afcf7ae99976623504626d6038bb75d069436"
+    },
+    {
+      "candidate_count": 16,
+      "case_digest": "sha256:c409391d9120d0b2b6008b88e151b7c516b22c47bc4bea82abb615d7b27297e4",
+      "case_id": "public_remote_01",
+      "family": "remote_community_moves",
+      "local_count": 20,
+      "remote_count": 24,
+      "repetitions": 10001,
+      "scenario": "balanced",
+      "seed": 2026082901,
+      "state_commitment": "sha256:545335bdc351f11b3b04529f214c9b3555ed6740dab597fa5aeb48b136c24ab2"
+    },
+    {
+      "candidate_count": 24,
+      "case_digest": "sha256:00bf3a94725b76d50b3d9229299f52b4eb584717246fe1746366d1a207c88aeb",
+      "case_id": "public_remote_02",
+      "family": "remote_community_moves",
+      "local_count": 28,
+      "remote_count": 32,
+      "repetitions": 14001,
+      "scenario": "gain_ties",
+      "seed": 2026082902,
+      "state_commitment": "sha256:96debf165122db300a64cd518ab81bb5877c95c4fc53a2f4c3e7fc727fb5a85e"
+    },
+    {
+      "candidate_count": 32,
+      "case_digest": "sha256:f2b162a8040363d1d5a3cb6bc406c0059fda7b7105771894af67ebb37f201028",
+      "case_id": "public_remote_03",
+      "family": "remote_community_moves",
+      "local_count": 36,
+      "remote_count": 40,
+      "repetitions": 18001,
+      "scenario": "singleton_guard",
+      "seed": 2026082903,
+      "state_commitment": "sha256:1f8b4bb7c056fb90072d904331143fb786990ce119348deda63c6eb53e3e2fb8"
+    },
+    {
+      "candidate_count": 40,
+      "case_digest": "sha256:ba0a6ee778ad5decbac148911a2ad90f3e990df2f34db9791646223c59e2c969",
+      "case_id": "public_remote_04",
+      "family": "remote_community_moves",
+      "local_count": 44,
+      "remote_count": 48,
+      "repetitions": 22001,
+      "scenario": "degree_skew",
+      "seed": 2026082904,
+      "state_commitment": "sha256:cde8b23f0d30d4bf0826337ec0636addd78e779ae98ad072fe211d100b843081"
+    }
+  ],
+  "competition_material_used": false,
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id)",
+  "formal_status": "certification_pending",
+  "generator": "tasks/competition_hpc/minivite_cpu_opt/environment/public_oj/generate_fixture.py",
+  "profile": "public",
+  "schema_version": "accelbench.minivite-native-fixture.v1"
+}

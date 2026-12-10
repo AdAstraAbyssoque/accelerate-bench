@@ -1,0 +1,94 @@
+{
+  "cases": [
+    {
+      "case_digest": "sha256:118850266431c819b39c7ca0561202e07b6c5c933195caa2d5cc2f0d2db64c0f",
+      "case_id": "private_01",
+      "family": "c_smo_binary",
+      "input_variant": 4613773928672215412,
+      "max_iter": 800,
+      "repetitions": 160,
+      "size": 1024,
+      "working_set": 1024
+    },
+    {
+      "case_digest": "sha256:41c60ef203102982da3806188fb52885959e9f3d0c5fdfbb74e48d5c3b7cc952",
+      "case_id": "private_02",
+      "family": "c_smo_binary",
+      "input_variant": 34257870472990009,
+      "max_iter": 800,
+      "repetitions": 180,
+      "size": 1280,
+      "working_set": 1280
+    },
+    {
+      "case_digest": "sha256:4782b325a8cb11b01caeac3c565ecefaa68af1690e6c27d502e31842ff15bfeb",
+      "case_id": "private_03",
+      "family": "c_smo_binary",
+      "input_variant": 4642534339529997993,
+      "max_iter": 800,
+      "repetitions": 200,
+      "size": 1536,
+      "working_set": 1536
+    },
+    {
+      "case_digest": "sha256:2da568106a6f474c04be90192270db4467bce14e0531a87e67b2c5eb66bb285e",
+      "case_id": "private_04",
+      "family": "nu_smo_binary",
+      "input_variant": 5999742104559235507,
+      "max_iter": 800,
+      "repetitions": 160,
+      "size": 1024,
+      "working_set": 1024
+    },
+    {
+      "case_digest": "sha256:7302a6be28392eb5aa858747d329e8a29665d3727499d688576c1c2981ec2f27",
+      "case_id": "private_05",
+      "family": "nu_smo_binary",
+      "input_variant": 4963839704301814601,
+      "max_iter": 800,
+      "repetitions": 180,
+      "size": 1280,
+      "working_set": 1280
+    },
+    {
+      "case_digest": "sha256:cac996efbb3e6b87c4f39c38ac453325d1d7d0f66ac87d3971530350c246241a",
+      "case_id": "private_06",
+      "family": "nu_smo_binary",
+      "input_variant": 6976300476343939013,
+      "max_iter": 800,
+      "repetitions": 200,
+      "size": 1536,
+      "working_set": 1536
+    },
+    {
+      "case_digest": "sha256:33ea8fb17817646a977b7b6c242ab35f589f65ab7c73b42414f69cf758c90359",
+      "case_id": "private_07",
+      "family": "gradient_update_sort",
+      "input_variant": 6188683476045592777,
+      "max_iter": 10,
+      "repetitions": 16,
+      "size": 80000,
+      "working_set": 128
+    },
+    {
+      "case_digest": "sha256:ece34a9c89914bac3d3a5a500ff9caaba73f4889cfc20c2a688eadec0af10b09",
+      "case_id": "private_08",
+      "family": "gradient_update_sort",
+      "input_variant": 1390153944007037538,
+      "max_iter": 10,
+      "repetitions": 18,
+      "size": 100000,
+      "working_set": 192
+    }
+  ],
+  "competition_input_used": false,
+  "duplicate_input_repetitions_used": false,
+  "fixture_kind": "host_generated_smo_parameters",
+  "gpu_runtime_used": false,
+  "pac2022_payload_used": false,
+  "participant_receives_seed": false,
+  "profile": "private",
+  "reference_backend": "independent_host_smo_reimplementation",
+  "schema_version": "accelbench.pac-thundersvm-native-private-fixture.v1",
+  "slug": "pac_thundersvm_cpu"
+}

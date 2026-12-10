@@ -1,0 +1,16 @@
+{
+  "schema_version": "accelbench.pac-thundersvm-private-d2-manifest.v1",
+  "slug": "pac_thundersvm_cpu",
+  "profile": "private",
+  "fixture_sha256": "sha256:26f543cd0de3f3494d675ecb31fbe0190ab7aad610ecbf075269941a3a13c1ed",
+  "case_count": 8,
+  "case_family_count": 3,
+  "source_revision": "e71013a88fb5027995a2f6dae1f1abaf13a0792e",
+  "source_sha256": "sha256:647c7a1a6dd0136dcd93142d2eefe682095ac2c38f2503ef412580218410b267",
+  "reference_backend": "independent_host_smo_reimplementation",
+  "participant_receives_seed": false,
+  "competition_input_used": false,
+  "pac2022_payload_used": false,
+  "gpu_runtime_used": false,
+  "formal_status": "certification_pending"
+}

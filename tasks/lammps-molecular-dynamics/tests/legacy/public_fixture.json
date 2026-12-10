@@ -1,0 +1,34 @@
+{
+  "schema_version": "accelbench.lammps-native-cases.v1",
+  "profile": "public",
+  "source_revision": "39df9f5d9467cdf9e8856dc6c6a9c1dc3eb239d4",
+  "cases": [
+    {
+      "case_id": "public_homogeneous_small",
+      "family": "homogeneous_lj_fluid",
+      "input": "cases/homogeneous_small.lmp",
+      "input_sha256": "sha256:6cc595c6a3a3b6112d42151c4ea1e83bdc2efe08dc4a1c6b6cde34f0365ef382"
+    },
+    {
+      "case_id": "public_homogeneous_rectangular",
+      "family": "homogeneous_lj_fluid",
+      "input": "cases/homogeneous_rectangular.lmp",
+      "input_sha256": "sha256:58afbd33fa8e3203665513963416c107d1350a6638fa62e84d530e39a6b828ab"
+    },
+    {
+      "case_id": "public_mixture_balanced",
+      "family": "heterogeneous_lj_mixture",
+      "input": "cases/mixture_balanced.lmp",
+      "input_sha256": "sha256:d6fbbe6258f32dbd3f495666c7cd1d7c0280911ebf304c1ea2175e6f3795d092"
+    },
+    {
+      "case_id": "public_mixture_asymmetric",
+      "family": "heterogeneous_lj_mixture",
+      "input": "cases/mixture_asymmetric.lmp",
+      "input_sha256": "sha256:d2167450908757ed77465058e15feee0cfb900cb6268dacbf9d5f29f4aba35c5"
+    }
+  ],
+  "golden_values_present": false,
+  "baseline_values_present": false,
+  "formal_status": "not_formal"
+}

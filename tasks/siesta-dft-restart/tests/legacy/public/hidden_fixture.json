@@ -1,0 +1,13 @@
+{
+  "schema_version": "accelbench.siesta-cpu-public-fixture.v1",
+  "profile": "public",
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id)",
+  "cases": [
+    {"case_id":"public_chain_01","family":"periodic_chain","matrix":[[2.0,-0.5],[-0.5,2.0]],"temperature":0.2,"sweeps":8},
+    {"case_id":"public_chain_02","family":"periodic_chain","matrix":[[2.0,-0.4,0.0],[-0.4,2.4,-0.6],[0.0,-0.6,1.8]],"temperature":0.3,"sweeps":10},
+    {"case_id":"public_chain_03","family":"periodic_chain","matrix":[[3.0,-0.7,0.0, -0.2],[-0.7,2.5,-0.5,0.0],[0.0,-0.5,2.2,-0.4],[-0.2,0.0,-0.4,2.8]],"temperature":0.4,"sweeps":12},
+    {"case_id":"public_cluster_01","family":"molecular_cluster","matrix":[[1.5,0.2],[0.2,2.1]],"temperature":0.15,"sweeps":8},
+    {"case_id":"public_cluster_02","family":"molecular_cluster","matrix":[[1.0,0.3,0.1],[0.3,1.8,-0.2],[0.1,-0.2,2.4]],"temperature":0.25,"sweeps":10},
+    {"case_id":"public_cluster_03","family":"molecular_cluster","matrix":[[1.2,0.4,0.0,0.1],[0.4,2.0,0.5,0.0],[0.0,0.5,1.6,-0.3],[0.1,0.0,-0.3,2.3]],"temperature":0.35,"sweeps":12}
+  ]
+}

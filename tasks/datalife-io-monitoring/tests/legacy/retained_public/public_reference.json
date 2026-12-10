@@ -1,0 +1,103 @@
+{
+  "outputs": {
+    "pub-bursty-05k": {
+      "checksum": "fnv64:b4589103364e57a0",
+      "event_count": 5000,
+      "family": "bursty_io",
+      "max_buckets": 28,
+      "query_absolute_sum": 323795.1236150052,
+      "query_count": 137,
+      "query_maximum": 4499,
+      "query_minimum": 59.08480749219565,
+      "query_sum": 323795.1236150052,
+      "schema": "accelbench.datalife-histogram-output.v1"
+    },
+    "pub-bursty-09k": {
+      "checksum": "fnv64:14930828231f4fdd",
+      "event_count": 9000,
+      "family": "bursty_io",
+      "max_buckets": 48,
+      "query_absolute_sum": 308288.5915295359,
+      "query_count": 163,
+      "query_maximum": 5042.136965244339,
+      "query_minimum": 1.8666394642377782,
+      "query_sum": 308288.5915295359,
+      "schema": "accelbench.datalife-histogram-output.v1"
+    },
+    "pub-bursty-14k": {
+      "checksum": "fnv64:6906e85130cf0dd9",
+      "event_count": 14000,
+      "family": "bursty_io",
+      "max_buckets": 72,
+      "query_absolute_sum": 238292.24917688218,
+      "query_count": 184,
+      "query_maximum": 3155.6387012911437,
+      "query_minimum": 16.749893445122325,
+      "query_sum": 238292.24917688218,
+      "schema": "accelbench.datalife-histogram-output.v1"
+    },
+    "pub-bursty-20k": {
+      "checksum": "fnv64:d8c0a76d4ed9843e",
+      "event_count": 20000,
+      "family": "bursty_io",
+      "max_buckets": 112,
+      "query_absolute_sum": 188430.6748474743,
+      "query_count": 214,
+      "query_maximum": 2045.0274597827904,
+      "query_minimum": 0.7116857685577997,
+      "query_sum": 188430.6748474743,
+      "schema": "accelbench.datalife-histogram-output.v1"
+    },
+    "pub-steady-04k": {
+      "checksum": "fnv64:875f0b635349fb54",
+      "event_count": 4096,
+      "family": "steady_latency",
+      "max_buckets": 24,
+      "query_absolute_sum": 36137.67641727337,
+      "query_count": 126,
+      "query_maximum": 554.3202689739915,
+      "query_minimum": 3.643246111370402,
+      "query_sum": 36137.67641727337,
+      "schema": "accelbench.datalife-histogram-output.v1"
+    },
+    "pub-steady-08k": {
+      "checksum": "fnv64:2170554a6a5fd49f",
+      "event_count": 8192,
+      "family": "steady_latency",
+      "max_buckets": 40,
+      "query_absolute_sum": 64714.156889633916,
+      "query_count": 170,
+      "query_maximum": 724.3885964274295,
+      "query_minimum": 2.0091916067313598,
+      "query_sum": 64714.156889633916,
+      "schema": "accelbench.datalife-histogram-output.v1"
+    },
+    "pub-steady-12k": {
+      "checksum": "fnv64:cf58d94ce0908c41",
+      "event_count": 12000,
+      "family": "steady_latency",
+      "max_buckets": 64,
+      "query_absolute_sum": 77669.78286090313,
+      "query_count": 185,
+      "query_maximum": 907.3779844686962,
+      "query_minimum": 0.955116451322283,
+      "query_sum": 77669.78286090313,
+      "schema": "accelbench.datalife-histogram-output.v1"
+    },
+    "pub-steady-18k": {
+      "checksum": "fnv64:c9cd99ea8ffa3e8f",
+      "event_count": 18000,
+      "family": "steady_latency",
+      "max_buckets": 96,
+      "query_absolute_sum": 106918.29847009538,
+      "query_count": 218,
+      "query_maximum": 1006.623322005682,
+      "query_minimum": 0.5767748737378611,
+      "query_sum": 106918.29847009538,
+      "schema": "accelbench.datalife-histogram-output.v1"
+    }
+  },
+  "profile": "public",
+  "schema_version": "accelbench.datalife-native-public-reference.v1",
+  "slug": "datalife_cpu"
+}

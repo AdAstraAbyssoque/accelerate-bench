@@ -1,0 +1,38 @@
+{
+  "cases": {
+    "private_local_01": {
+      "digest": "2cf64df2a32b6854",
+      "repetitions": 2500001
+    },
+    "private_local_02": {
+      "digest": "67ffa7bb8c550e63",
+      "repetitions": 2600001
+    },
+    "private_local_03": {
+      "digest": "8b7659825bffdb3f",
+      "repetitions": 2700001
+    },
+    "private_local_04": {
+      "digest": "ea3b077a9570e0a0",
+      "repetitions": 2800001
+    },
+    "private_remote_01": {
+      "digest": "5178df619ea3c992",
+      "repetitions": 2500001
+    },
+    "private_remote_02": {
+      "digest": "61cf67c2979be961",
+      "repetitions": 2600001
+    },
+    "private_remote_03": {
+      "digest": "86ce39897e243348",
+      "repetitions": 2700001
+    },
+    "private_remote_04": {
+      "digest": "f7dae5363f1fd6ae",
+      "repetitions": 2800001
+    }
+  },
+  "profile": "private_d2",
+  "schema_version": "accelbench.minivite-native-golden.v1"
+}

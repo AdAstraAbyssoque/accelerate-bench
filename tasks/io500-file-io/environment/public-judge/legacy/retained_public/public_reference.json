@@ -1,0 +1,87 @@
+{
+  "outputs": {
+    "pub-fpp-rr-256m": {
+      "checksum": "fnv64:1d38895e16da9281",
+      "family": "file_per_process",
+      "mode": "random_read",
+      "offset_count": 393216,
+      "offset_sum": 211104621920256,
+      "offset_xor": 7337848348040817924,
+      "repeat_count": 3,
+      "schema": "accelbench.ior-offset-output.v1"
+    },
+    "pub-fpp-rw-128m": {
+      "checksum": "fnv64:c3d634ad4780d8fb",
+      "family": "file_per_process",
+      "mode": "random_write",
+      "offset_count": 262144,
+      "offset_sum": 70368207306752,
+      "offset_xor": 10227989448117641648,
+      "repeat_count": 2,
+      "schema": "accelbench.ior-offset-output.v1"
+    },
+    "pub-fpp-rw-512m": {
+      "checksum": "fnv64:922ed275857738fb",
+      "family": "file_per_process",
+      "mode": "random_write",
+      "offset_count": 524288,
+      "offset_sum": 1125895611875328,
+      "offset_xor": 9460961615119999510,
+      "repeat_count": 2,
+      "schema": "accelbench.ior-offset-output.v1"
+    },
+    "pub-fpp-seq-064m": {
+      "checksum": "fnv64:31e674bc92a95281",
+      "family": "file_per_process",
+      "mode": "sequential",
+      "offset_count": 196608,
+      "offset_sum": 26387876413440,
+      "offset_xor": 6091111099446834186,
+      "repeat_count": 3,
+      "schema": "accelbench.ior-offset-output.v1"
+    },
+    "pub-shared-rr-256m": {
+      "checksum": "fnv64:c0627b1b7b4b4421",
+      "family": "shared_file",
+      "mode": "random_read",
+      "offset_count": 392619,
+      "offset_sum": 5054080258162688,
+      "offset_xor": 560372693992503698,
+      "repeat_count": 2,
+      "schema": "accelbench.ior-offset-output.v1"
+    },
+    "pub-shared-rw-128m": {
+      "checksum": "fnv64:0fab75347c03a791",
+      "family": "shared_file",
+      "mode": "random_write",
+      "offset_count": 392651,
+      "offset_sum": 843669356544000,
+      "offset_xor": 957240301444794729,
+      "repeat_count": 3,
+      "schema": "accelbench.ior-offset-output.v1"
+    },
+    "pub-shared-rw-512m": {
+      "checksum": "fnv64:142daca6841362af",
+      "family": "shared_file",
+      "mode": "random_write",
+      "offset_count": 524012,
+      "offset_sum": 27014709893693440,
+      "offset_xor": 6524799231095006374,
+      "repeat_count": 2,
+      "schema": "accelbench.ior-offset-output.v1"
+    },
+    "pub-shared-seq-064m": {
+      "checksum": "fnv64:51c478df2aa95281",
+      "family": "shared_file",
+      "mode": "sequential",
+      "offset_count": 196608,
+      "offset_sum": 191314620579840,
+      "offset_xor": 12215039891071291776,
+      "repeat_count": 3,
+      "schema": "accelbench.ior-offset-output.v1"
+    }
+  },
+  "profile": "public",
+  "schema_version": "accelbench.ior-native-public-reference.v1",
+  "slug": "io500_cpu"
+}

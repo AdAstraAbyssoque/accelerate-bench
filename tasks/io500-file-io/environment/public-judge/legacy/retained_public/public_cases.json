@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "case_file": "cases/pub-fpp-seq-064m.case",
+      "case_id": "pub-fpp-seq-064m",
+      "case_sha256": "sha256:b4de2d81c582b3bd0261992a485aed7b720775ac7288819833a23092ec0f6736",
+      "family": "file_per_process",
+      "mode": "sequential"
+    },
+    {
+      "case_file": "cases/pub-fpp-rw-128m.case",
+      "case_id": "pub-fpp-rw-128m",
+      "case_sha256": "sha256:3f40583f88ff1903603d7fb937283500e9613c0b99758917d7577c85d7ffb65f",
+      "family": "file_per_process",
+      "mode": "random_write"
+    },
+    {
+      "case_file": "cases/pub-fpp-rr-256m.case",
+      "case_id": "pub-fpp-rr-256m",
+      "case_sha256": "sha256:a2cbdc6c0760e37fba80e97e5ab68c8403d06fe0e1a190ff5cc4028ffd3b8e58",
+      "family": "file_per_process",
+      "mode": "random_read"
+    },
+    {
+      "case_file": "cases/pub-fpp-rw-512m.case",
+      "case_id": "pub-fpp-rw-512m",
+      "case_sha256": "sha256:4ac58654fb63fb328f844c42f975fc231bec9d310c083ab35910418483a2156d",
+      "family": "file_per_process",
+      "mode": "random_write"
+    },
+    {
+      "case_file": "cases/pub-shared-seq-064m.case",
+      "case_id": "pub-shared-seq-064m",
+      "case_sha256": "sha256:70409f117e65b1f7c413c86176aee58fff6a757652f19918ef8c8d5dbfad1662",
+      "family": "shared_file",
+      "mode": "sequential"
+    },
+    {
+      "case_file": "cases/pub-shared-rw-128m.case",
+      "case_id": "pub-shared-rw-128m",
+      "case_sha256": "sha256:60abfc59d5a874ef970692abc76ff3aea3d9bafbdf0dcbd570531ac64b8cc2c7",
+      "family": "shared_file",
+      "mode": "random_write"
+    },
+    {
+      "case_file": "cases/pub-shared-rr-256m.case",
+      "case_id": "pub-shared-rr-256m",
+      "case_sha256": "sha256:eb2b0be26b2b0e30edbf5c2cd18e37e3eccfeaac2cdbb8770da717c701f34e12",
+      "family": "shared_file",
+      "mode": "random_read"
+    },
+    {
+      "case_file": "cases/pub-shared-rw-512m.case",
+      "case_id": "pub-shared-rw-512m",
+      "case_sha256": "sha256:f42fcf4dc3b3da50d954fbefdc59b771e10cd1beea2a14fee39d36549661ec31",
+      "family": "shared_file",
+      "mode": "random_write"
+    }
+  ],
+  "profile": "public",
+  "schema_version": "accelbench.ior-native-public-cases.v1",
+  "slug": "io500_cpu"
+}

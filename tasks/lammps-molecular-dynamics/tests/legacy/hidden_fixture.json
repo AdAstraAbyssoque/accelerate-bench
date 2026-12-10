@@ -1,0 +1,127 @@
+{
+  "baseline_values_present": false,
+  "case_digest_algorithm": "sha256(native_lammps_input_bytes)",
+  "case_digests": [
+    "sha256:244e19bcd80fdeb4d2029cd03fde3fa7de3392eed57b1cec2b62bb622b423f25",
+    "sha256:b0a0036456ca6fb6528e062518ca0362f1500d1075a0b9f87bec094d0ea5fb84",
+    "sha256:d35363ca57572771d7ca1234bdafc8d119d389d262e6631c74ce831db764d304",
+    "sha256:166cc2ed0414f248ff47c9596d1a02a8434ee898e7898a3cd2f482dedd98f97c",
+    "sha256:5b20de733832d27c946b629e64917d9d622ed929d9ce75475ebd338d1becbf03",
+    "sha256:76ae00db02ba9e55149723b031980a3ee7b485be0df608772f7a564a0d6e4e45",
+    "sha256:19574d9ed34a573079209bbd8d30262d371fa09cdfc3ae09b1b5893bb07e1700",
+    "sha256:633c36d4b2c1a542a2ec07fbe95a9604c02a9f5d4f988a0d8fc0418b0630173b"
+  ],
+  "cases": [
+    {
+      "atom_count": 16128,
+      "atom_types": 1,
+      "case_id": "d2_00",
+      "cutoff": 2.287928,
+      "density": 0.76394,
+      "family": "homogeneous_lj_fluid",
+      "input": "fixture-cases/d2_00.lmp",
+      "input_sha256": "sha256:244e19bcd80fdeb4d2029cd03fde3fa7de3392eed57b1cec2b62bb622b423f25",
+      "neighbor_every": 5,
+      "steps": 200
+    },
+    {
+      "atom_count": 23040,
+      "atom_types": 1,
+      "case_id": "d2_01",
+      "cutoff": 2.415735,
+      "density": 0.80951,
+      "family": "homogeneous_lj_fluid",
+      "input": "fixture-cases/d2_01.lmp",
+      "input_sha256": "sha256:b0a0036456ca6fb6528e062518ca0362f1500d1075a0b9f87bec094d0ea5fb84",
+      "neighbor_every": 8,
+      "steps": 240
+    },
+    {
+      "atom_count": 27648,
+      "atom_types": 1,
+      "case_id": "d2_02",
+      "cutoff": 2.553041,
+      "density": 0.849449,
+      "family": "homogeneous_lj_fluid",
+      "input": "fixture-cases/d2_02.lmp",
+      "input_sha256": "sha256:d35363ca57572771d7ca1234bdafc8d119d389d262e6631c74ce831db764d304",
+      "neighbor_every": 11,
+      "steps": 280
+    },
+    {
+      "atom_count": 38016,
+      "atom_types": 1,
+      "case_id": "d2_03",
+      "cutoff": 2.356209,
+      "density": 0.883233,
+      "family": "homogeneous_lj_fluid",
+      "input": "fixture-cases/d2_03.lmp",
+      "input_sha256": "sha256:166cc2ed0414f248ff47c9596d1a02a8434ee898e7898a3cd2f482dedd98f97c",
+      "neighbor_every": 14,
+      "steps": 320
+    },
+    {
+      "atom_count": 20736,
+      "atom_types": 2,
+      "case_id": "d2_04",
+      "cutoff": 2.182727,
+      "density": 0.745857,
+      "family": "heterogeneous_lj_mixture",
+      "input": "fixture-cases/d2_04.lmp",
+      "input_sha256": "sha256:5b20de733832d27c946b629e64917d9d622ed929d9ce75475ebd338d1becbf03",
+      "neighbor_every": 6,
+      "steps": 220
+    },
+    {
+      "atom_count": 26928,
+      "atom_types": 2,
+      "case_id": "d2_05",
+      "cutoff": 2.474137,
+      "density": 0.793663,
+      "family": "heterogeneous_lj_mixture",
+      "input": "fixture-cases/d2_05.lmp",
+      "input_sha256": "sha256:76ae00db02ba9e55149723b031980a3ee7b485be0df608772f7a564a0d6e4e45",
+      "neighbor_every": 9,
+      "steps": 260
+    },
+    {
+      "atom_count": 34560,
+      "atom_types": 2,
+      "case_id": "d2_06",
+      "cutoff": 2.321714,
+      "density": 0.831922,
+      "family": "heterogeneous_lj_mixture",
+      "input": "fixture-cases/d2_06.lmp",
+      "input_sha256": "sha256:19574d9ed34a573079209bbd8d30262d371fa09cdfc3ae09b1b5893bb07e1700",
+      "neighbor_every": 12,
+      "steps": 300
+    },
+    {
+      "atom_count": 45760,
+      "atom_types": 2,
+      "case_id": "d2_07",
+      "cutoff": 2.573164,
+      "density": 0.870167,
+      "family": "heterogeneous_lj_mixture",
+      "input": "fixture-cases/d2_07.lmp",
+      "input_sha256": "sha256:633c36d4b2c1a542a2ec07fbe95a9604c02a9f5d4f988a0d8fc0418b0630173b",
+      "neighbor_every": 15,
+      "steps": 340
+    }
+  ],
+  "fixture_kind": "host_generated_native_lammps_inputs",
+  "formal_status": "not_formal",
+  "golden_values_present": false,
+  "profile": "hidden",
+  "scale_axes": [
+    "atom_count",
+    "density",
+    "atom_type_count",
+    "pair_cutoff",
+    "neighbor_rebuild_cadence",
+    "step_count"
+  ],
+  "schema_version": "accelbench.lammps-native-d2-fixture.v2",
+  "seed_commitment": "sha256:2c8c1c5f04f117fdde1da81eeff098ceb22f00e78b6bdb7146a9c7aca9742fcf",
+  "source_revision": "39df9f5d9467cdf9e8856dc6c6a9c1dc3eb239d4"
+}

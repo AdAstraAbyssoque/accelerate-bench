@@ -1,0 +1,47 @@
+services:
+  main:
+    user: 0:0
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: accelbench/pac_tensor_cpu-main:standalone-v3.1.4
+    depends_on:
+      public-judge:
+        condition: service_started
+    networks:
+    - judge_net
+    - public_net
+  public-judge:
+    build:
+      context: ./public-judge
+    image: accelbench/pac_tensor_cpu-public-judge:standalone-v3.1.4
+    expose:
+    - '8080'
+    read_only: true
+    tmpfs:
+    - /tmp:size=512m,mode=1777,exec
+    - /opt/judge/repo/workspace:size=1024m,mode=0700
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+    cap_add:
+    - CHOWN
+    - DAC_OVERRIDE
+    - FOWNER
+    - KILL
+    - SETUID
+    - SETGID
+    pids_limit: 256
+    cpus: 4.0
+    mem_limit: 2048m
+    networks:
+    - judge_net
+    volumes:
+    - public-submissions:/tmp/public-submissions
+networks:
+  judge_net:
+    internal: true
+  public_net: null
+volumes:
+  public-submissions: {}

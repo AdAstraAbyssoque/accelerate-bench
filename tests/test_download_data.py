@@ -19,7 +19,7 @@ class DownloadTest(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name)
-        (self.root / 'canonical').mkdir()
+        (self.root / 'release').mkdir()
         self.payload = b'#!/bin/sh\nexit 0\n'
         self.manifest = {'tasks': ['sample'], 'files': [
             {'path': 'sample/run.sh', 'included': True, 'mode': 0o755,
@@ -28,7 +28,7 @@ class DownloadTest(unittest.TestCase):
              'size_bytes': 99, 'sha256': 'f' * 64}],
             'directory_modes': {'sample': 0o755}, 'external_hydration_paths': ['sample/external.bin']}
         self.manifest_bytes = json.dumps(self.manifest).encode()
-        (self.root / 'canonical/manifest.json').write_bytes(self.manifest_bytes)
+        (self.root / 'release/manifest.json').write_bytes(self.manifest_bytes)
 
     def archive(self, *, payload=None, omit=False, extra=None, mode=0o755, embedded=None):
         archive = self.root / 'fixture.tar.gz'
@@ -59,7 +59,8 @@ class DownloadTest(unittest.TestCase):
         with self.assertRaises((ValueError, FileExistsError)):
             DOWNLOAD.verify_and_install(archive, self.root, release)
         self.assertFalse((self.root / 'canonical/tasks').exists())
-        self.assertEqual(list((self.root / 'canonical').glob('.download-*')), [])
+        if (self.root / 'canonical').exists():
+            self.assertEqual(list((self.root / 'canonical').glob('.download-*')), [])
 
     def test_install_exact_bytes_and_executable_mode(self):
         archive, release = self.archive()
@@ -77,7 +78,7 @@ class DownloadTest(unittest.TestCase):
 
     def test_existing_tree_is_preserved(self):
         archive, release = self.archive()
-        (self.root / 'canonical/tasks').mkdir()
+        (self.root / 'canonical/tasks').mkdir(parents=True)
         keep = self.root / 'canonical/tasks/user-work.txt'
         keep.write_text('preserve')
         with self.assertRaises(FileExistsError):

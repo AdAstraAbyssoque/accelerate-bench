@@ -1,0 +1,94 @@
+{
+  "case_digest_algorithm": "sha256(canonical_case_without_case_id_or_case_digest)",
+  "cases": [
+    {
+      "case_digest": "sha256:391dbc6552c18c23e0758ae24ba4d865180e89cd906679e86dff03716968c8b3",
+      "case_id": "private_general_reciprocal_vectors_01",
+      "family": "general_reciprocal_vectors",
+      "family_mode": 0,
+      "lmax": 8,
+      "repetitions": 20,
+      "seed": 263188185711868289,
+      "vector_count": 100000
+    },
+    {
+      "case_digest": "sha256:4868f72153b3b47d4c9487d40d6ad19519b853812273f4e0c84799008a3ee52a",
+      "case_id": "private_general_reciprocal_vectors_02",
+      "family": "general_reciprocal_vectors",
+      "family_mode": 0,
+      "lmax": 12,
+      "repetitions": 12,
+      "seed": 524093807117256171,
+      "vector_count": 100000
+    },
+    {
+      "case_digest": "sha256:22aad4e97c00149e00bd60d899e19adaef1be57de116b1091eec2f21b82b05eb",
+      "case_id": "private_general_reciprocal_vectors_03",
+      "family": "general_reciprocal_vectors",
+      "family_mode": 0,
+      "lmax": 16,
+      "repetitions": 8,
+      "seed": 8430045136123967340,
+      "vector_count": 80000
+    },
+    {
+      "case_digest": "sha256:d7b4de94c858fd534055aec12fa981f52f1b02acc877c64b2d188628cbc1eb48",
+      "case_id": "private_general_reciprocal_vectors_04",
+      "family": "general_reciprocal_vectors",
+      "family_mode": 0,
+      "lmax": 20,
+      "repetitions": 6,
+      "seed": 351252822871485344,
+      "vector_count": 60000
+    },
+    {
+      "case_digest": "sha256:34732a1476d6f2580ca2e173e32a8748cc7dad4b892dc6240dd46844080338bc",
+      "case_id": "private_axis_origin_stress_05",
+      "family": "axis_origin_stress",
+      "family_mode": 1,
+      "lmax": 8,
+      "repetitions": 20,
+      "seed": 7132256257080045923,
+      "vector_count": 100000
+    },
+    {
+      "case_digest": "sha256:88338385659307eb4cd9effd135641c0942e98c199d4595ec399418aec8e990e",
+      "case_id": "private_axis_origin_stress_06",
+      "family": "axis_origin_stress",
+      "family_mode": 1,
+      "lmax": 12,
+      "repetitions": 12,
+      "seed": 3158532887499062427,
+      "vector_count": 100000
+    },
+    {
+      "case_digest": "sha256:ec315529a8b6a01657cfc80090342f626a6ace3680499518dbadfb7dbb17fdc8",
+      "case_id": "private_axis_origin_stress_07",
+      "family": "axis_origin_stress",
+      "family_mode": 1,
+      "lmax": 16,
+      "repetitions": 8,
+      "seed": 2168919491853931160,
+      "vector_count": 80000
+    },
+    {
+      "case_digest": "sha256:f5ad63c557af4693262af323e9a90f9cbcfa6fd9a43c2f40ef78693e3e522a6f",
+      "case_id": "private_axis_origin_stress_08",
+      "family": "axis_origin_stress",
+      "family_mode": 1,
+      "lmax": 20,
+      "repetitions": 6,
+      "seed": 2293792816016798091,
+      "vector_count": 60000
+    }
+  ],
+  "competition_material_used": false,
+  "fixture_kind": "host_generated_reciprocal_vector_parameters",
+  "full_qe_runtime_used": false,
+  "generator_seed_commitment": "sha256:4dbc20fba5cd878dcaec824392a9e16cfebb6134973af6e1657b2caa492b27ec",
+  "profile": "private",
+  "pseudopotential_used": false,
+  "reference_backend": "independent_associated_legendre_recurrence",
+  "schema_version": "accelbench.qe-ylmr2-private-fixture.v1",
+  "slug": "qe_cpu"
+}

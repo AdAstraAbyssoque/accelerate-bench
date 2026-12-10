@@ -42,4 +42,4 @@ To keep git clones fast and well within GitHub file-size limits, `tasks/` commit
 
 To obtain the complete, SHA-256-verified runnable task packages:
 - **Harbor Hub (31 tasks, no access form)**: `harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 ...`
-- **Hugging Face (all 32 tasks, incl. ICON)**: run `python3 scripts/download_data.py` to hydrate into `canonical/tasks/`, then `python3 scripts/fetch_external_data.py --only icon-grid-0013 --cache ./asset-cache --hydrate ./canonical/tasks` (see [PACKAGING.md](PACKAGING.md) and [INSTALL-NATIVE.md](INSTALL-NATIVE.md)).
+- **Hugging Face (all 32 tasks, incl. ICON)**: run `python3 scripts/download_data.py` to hydrate into `canonical/tasks/`, then `python3 scripts/fetch_external_data.py --only icon-grid-0013 --cache ./asset-cache --hydrate ./canonical/tasks` (see [native-runner.md](native-runner.md) and [licensing-and-contamination.md](licensing-and-contamination.md)).

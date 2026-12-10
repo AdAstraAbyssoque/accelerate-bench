@@ -147,7 +147,7 @@ def prepare(a):
         "concurrency": 1,
         "max_retries": 0,
         "execution_started": False,
-        "native_host_and_reference_validation": "Not established by print-config. See docs/INSTALL-NATIVE.md.",
+        "native_host_and_reference_validation": "Not established by print-config. See docs/native-runner.md.",
     }
     save(workspace / "native-preparation.json", receipt)
     print(
@@ -221,7 +221,7 @@ def main():
     sub = p.add_subparsers(dest="action", required=True)
     q = sub.add_parser("prepare")
     q.add_argument("--task", type=Path, required=True)
-    q.add_argument("--manifest", type=Path, default=HERE.parent / "release/RELEASE-MANIFEST.json")
+    q.add_argument("--manifest", type=Path, default=HERE.parent / "release/manifest.json")
     q.add_argument("--work-dir", type=Path, required=True)
     q.add_argument("--model", required=True)
     q.add_argument("--main-cpus", required=True)

@@ -36,7 +36,7 @@ harbor run --path canonical/tasks/gromacs-molecular-dynamics \
   --agent-kwarg reasoning_effort=high --env docker
 ```
 
-For paper-style pinned physical-core evaluation, see [`docs/INSTALL-NATIVE.md`](../../docs/INSTALL-NATIVE.md).
+For paper-style pinned physical-core evaluation, see [`docs/native-runner.md`](../../docs/native-runner.md).
 
 ## Hydrated Payloads
 

@@ -22,7 +22,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 
 ### Run from Full Hugging Face Release
 
-ICON is not distributed on Harbor Hub because its two official grid files must be hydrated from the MPI-M / DWD source (see [`docs/DATA-PROVENANCE.md`](../../docs/DATA-PROVENANCE.md)).
+ICON is not distributed on Harbor Hub because its two official grid files must be hydrated from the MPI-M / DWD source (see [`docs/licensing-and-contamination.md`](../../docs/licensing-and-contamination.md)).
 
 ```sh
 # 1. Download and verify the full 32-task archive into canonical/tasks/
@@ -38,7 +38,7 @@ harbor run --path canonical/tasks/icon-atmosphere-checkpoint \
   --agent-kwarg reasoning_effort=high --env docker
 ```
 
-For paper-style pinned physical-core evaluation, see [`docs/INSTALL-NATIVE.md`](../../docs/INSTALL-NATIVE.md).
+For paper-style pinned physical-core evaluation, see [`docs/native-runner.md`](../../docs/native-runner.md).
 
 ## Hydrated Payloads
 

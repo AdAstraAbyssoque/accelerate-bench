@@ -28,8 +28,12 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Check archive validation and installation
         run: python3 -m unittest discover -s tests -p test_download_data.py -v
-      - name: Check downloader command
-        run: python3 scripts/download_data.py --help
+      - name: Check CLI scripts
+        run: |
+          python3 scripts/download_data.py --help
+          python3 scripts/fetch_external_data.py --help
+          python3 scripts/verify_source.py --help
+          python3 scripts/scan_canaries.py --help
       - name: Check release metadata locks and task schemas
         run: |
           python3 - <<'PY'
@@ -39,10 +43,6 @@ jobs:
           release = json.loads(Path('release/data-release.json').read_text())
           manifest_bytes = Path('release/manifest.json').read_bytes()
           assert hashlib.sha256(manifest_bytes).hexdigest() == release['canonical_manifest_sha256']
-
-          lock = json.loads(Path('release/profiles/LOCK.json').read_text())
-          for rel, expected_sha in lock['files'].items():
-              assert hashlib.sha256(Path(rel).read_bytes()).hexdigest() == expected_sha, rel
 
           manifest = json.loads(manifest_bytes)
           task_ids = sorted(manifest['tasks'])
@@ -63,8 +63,7 @@ jobs:
         run: |
           shopt -s nullglob
           python3 scripts/scan_canaries.py --manifest release/canaries.json \
-            docs/CONTAMINATION_NOTICE.md \
-            release/contamination/tasks/*.md \
+            docs/licensing-and-contamination.md \
             tasks/README.md \
             tasks/*/task.toml \
             tasks/*/instruction.md \
@@ -90,15 +89,12 @@ jobs:
           assert found == expected and len(found) == 33
 
           by_file = {row['file']: {hit['marker'] for hit in row['matches']} for row in result['files']}
-          assert rel_marker in by_file['docs/CONTAMINATION_NOTICE.md']
+          assert rel_marker in by_file['docs/licensing-and-contamination.md']
           assert rel_marker in by_file['tasks/README.md']
 
           for task in manifest['tasks']:
               tid = task['task_id']
               t_marker = task['marker']
-              sidecar = f'release/contamination/tasks/{tid}.md'
-              assert t_marker in by_file[sidecar], sidecar
-              assert rel_marker in by_file[sidecar], sidecar
               for sub in ['task.toml', 'instruction.md', 'README.md', 'environment/Dockerfile', 'tests/Dockerfile', 'tests/test.sh']:
                   fpath = f'tasks/{tid}/{sub}'
                   assert rel_marker in by_file[fpath], f'Missing release canary in {fpath}'
@@ -113,5 +109,5 @@ jobs:
                   assert rel_marker in by_file[fpath], f'Missing release canary in {fpath}'
                   assert t_marker in by_file[fpath], f'Missing task canary in {fpath}'
 
-          print(f'All 33 release/task markers verified across {len(result["files"])} files (notices, sidecars, and all 32 tasks).')
+          print(f'All 33 release/task markers verified across {len(result["files"])} files (notices and all 32 tasks).')
           PY

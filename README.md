@@ -54,13 +54,13 @@ harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 \
 **Full 32-task release via Hugging Face** (includes ICON and large binary payloads excluded from Git; submit the auto-approved form on [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench) first):
 
 ```sh
-pip install -r scripts/requirements-download.txt && hf auth login
+pip install huggingface_hub==1.8.0 && hf auth login
 python3 scripts/download_data.py
 python3 scripts/fetch_external_data.py --only icon-grid-0013 --cache ./asset-cache --hydrate ./canonical/tasks
 harbor run --path canonical/tasks/hpcg-multigrid-pcg -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high --env docker
 ```
 
-For paper-faithful **pinned physical-core scoring**, see [`docs/INSTALL-NATIVE.md`](docs/INSTALL-NATIVE.md). Each task scores correctness-gated runtime savings `r = C × max(0, 1 − T_candidate / T_baseline)`; **Score@1** averages `r × 100` over all 32 tasks.
+For paper-faithful **pinned physical-core scoring**, see [`docs/native-runner.md`](docs/native-runner.md). Each task scores correctness-gated runtime savings `r = C × max(0, 1 − T_candidate / T_baseline)`; **Score@1** averages `r × 100` over all 32 tasks.
 
 ## Leaderboard
 
@@ -89,11 +89,9 @@ Official Benchmark v1.1 results (paper Table 1, one run per agent and task, scor
 
 ## Documentation & Contamination
 
-- [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) — Reporting rules, hardware isolation, and audit artifacts
-- [`docs/PACKAGING.md`](docs/PACKAGING.md) — `v1.1` / `v1.1-rc1` packaging changes, archive verification, and component terms
-- [`docs/INSTALL-NATIVE.md`](docs/INSTALL-NATIVE.md) — Pinned physical-core Harbor runner for paper reproduction
-- [`docs/LICENSING.md`](docs/LICENSING.md) & [`docs/DATA-PROVENANCE.md`](docs/DATA-PROVENANCE.md) — Apache-2.0 scope, upstream component licenses, and data sources
-- [`docs/CONTAMINATION_NOTICE.md`](docs/CONTAMINATION_NOTICE.md) — Evaluation-only terms and the **33 canary markers** (1 release + 32 per-task markers embedded across `tasks/` and `release/`). Scan local corpora with `python3 scripts/scan_canaries.py --manifest release/canaries.json /path/to/corpus.jsonl`.
+- [`docs/reproducibility.md`](docs/reproducibility.md) — Reporting rules, hardware isolation, and audit artifacts
+- [`docs/native-runner.md`](docs/native-runner.md) — Pinned physical-core Harbor runner for paper reproduction
+- [`docs/licensing-and-contamination.md`](docs/licensing-and-contamination.md) — Apache-2.0 scope, third-party terms, external data provenance, and the **33 canary markers** (1 release + 32 per-task markers embedded across `tasks/`). Scan local corpora with `python3 scripts/scan_canaries.py --manifest release/canaries.json /path/to/corpus.jsonl`.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) & [`docs/task-guidelines.md`](docs/task-guidelines.md) — Bug reports, task authoring guidelines, and PR checklist
 
 ## Citation

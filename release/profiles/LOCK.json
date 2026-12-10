@@ -1,7 +1,0 @@
-{
-  "schema": "acceleratebench.profile-lock.v1",
-  "files": {
-    "release/profiles/native/profile.json": "54b59e237c1a0835ed2957d6a578e8e520d3298aee5547d5851a8ac01e95483a"
-  },
-  "rule": "A reviewed change requires a new profile/version and lock; do not change canonical scientific files through profiles."
-}

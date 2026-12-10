@@ -58,7 +58,7 @@ tasks/<task-id>/
 
 ## Submitting Leaderboard Results
 
-See [`leaderboard/SUBMIT.md`](leaderboard/SUBMIT.md) and [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the full evaluation protocol, pinned physical-core requirements, Harbor Hub schema (`leaderboard/leaderboard.yaml`), and reproducibility checklist.
+See [`leaderboard/SUBMIT.md`](leaderboard/SUBMIT.md) and [`docs/reproducibility.md`](docs/reproducibility.md) for the full evaluation protocol, pinned physical-core requirements, Harbor Hub schema (`leaderboard/leaderboard.yaml`), and reproducibility checklist.
 
 ## Pull Request Checklist & Local Checks
 
@@ -71,4 +71,4 @@ python3 -m unittest discover -s tests -p test_download_data.py -v
 python3 scripts/download_data.py --help
 ```
 
-Check [`.github/workflows/tooling.yml`](.github/workflows/tooling.yml) for the exact CI verification commands (including the `scripts/scan_canaries.py --manifest release/canaries.json` canary check), and confirm that all third-party components preserve their original upstream notices (see [`docs/LICENSING.md`](docs/LICENSING.md) and [`docs/DATA-PROVENANCE.md`](docs/DATA-PROVENANCE.md)). Original project code contributed to this repository is licensed under [Apache-2.0](LICENSE).
+Check [`.github/workflows/tooling.yml`](.github/workflows/tooling.yml) for the exact CI verification commands (including the `scripts/scan_canaries.py --manifest release/canaries.json` canary check), and confirm that all third-party components preserve their original upstream notices (see [`docs/licensing-and-contamination.md`](docs/licensing-and-contamination.md)). Original project code contributed to this repository is licensed under [Apache-2.0](LICENSE).

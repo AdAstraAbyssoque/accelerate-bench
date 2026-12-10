@@ -9,7 +9,7 @@ from pathlib import Path, PurePosixPath
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--source', required=True, type=Path)
-    p.add_argument('--manifest', type=Path, default=Path(__file__).resolve().parents[1] / 'release/RELEASE-MANIFEST.json')
+    p.add_argument('--manifest', type=Path, default=Path(__file__).resolve().parents[1] / 'release/manifest.json')
     a = p.parse_args()
     root = a.source.resolve(strict=True)
     records = json.loads(a.manifest.read_text())['files']

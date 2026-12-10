@@ -15,7 +15,7 @@ To be comparable with paper Table 1 (`v1.1`), every submission must satisfy:
   - **Harbor Hub 31-task subset:** Runs against `accelerate-bench/accelerate-bench@v1.1-rc1` omit ICON and must be explicitly labeled as the 31-task Harbor Hub subset; never mix 31-task and 32-task averages.
 - **Single scored attempt (`Score@1`):** Run each task once within the default 8-hour agent budget and original per-task verifier timeout. Do not re-run valid low-scoring attempts to cherry-pick a higher score.
 - **Infrastructure vs. agent failures:** Keep infrastructure and API outages separate from scored outcomes (and document any pre-declared replacement rule). Agent-caused build errors, timeouts, crashes, or incorrect outputs count as `reward = 0`.
-- **Hardware & CPU isolation:** Pin agent, public-test, and private-verifier containers to dedicated physical cores (never shared SMT siblings) and score all tasks on a uniform machine profile. Report results from different hardware cohorts separately. See [docs/REPRODUCIBILITY.md](../docs/REPRODUCIBILITY.md) and [docs/INSTALL-NATIVE.md](../docs/INSTALL-NATIVE.md).
+- **Hardware & CPU isolation:** Pin agent, public-test, and private-verifier containers to dedicated physical cores (never shared SMT siblings) and score all tasks on a uniform machine profile. Report results from different hardware cohorts separately. See [docs/reproducibility.md](../docs/reproducibility.md) and [docs/native-runner.md](../docs/native-runner.md).
 
 ## 2. Running the Benchmark
 
@@ -31,7 +31,7 @@ harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 \
 
 ### Option B: Full 32-task pinned-CPU native run (paper protocol)
 
-Download and verify all 32 tasks (plus the two official ICON grid files), then prepare and execute each task with explicit physical CPU sets via [`scripts/native_run.py`](../scripts/native_run.py) as described in [docs/INSTALL-NATIVE.md](../docs/INSTALL-NATIVE.md).
+Download and verify all 32 tasks (plus the two official ICON grid files), then prepare and execute each task with explicit physical CPU sets via [`scripts/native_run.py`](../scripts/native_run.py) as described in [docs/native-runner.md](../docs/native-runner.md).
 
 ## 3. Reproducibility Checklist
 

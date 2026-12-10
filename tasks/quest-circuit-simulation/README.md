@@ -8,7 +8,7 @@ QuEST v4.2.0 state-vector and density-matrix circuit simulation
 
 - **Area:** Quantum circuits
 - **Application:** QuEST 4.2.0 complete CPU source
-- **Task package version:** `3.1.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `3.1.0` (benchmark `v1.1-rc2`)
 - **Keywords:** `hpc` `cpu` `quantum` `simulation`
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 4 CPUs, 8 GiB RAM
@@ -24,7 +24,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i quest-circuit-simulation \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i quest-circuit-simulation \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

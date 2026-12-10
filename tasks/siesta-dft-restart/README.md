@@ -8,7 +8,7 @@ SIESTA self-consistent DFT with density-matrix restart
 
 - **Area:** Molecules & materials
 - **Application:** SIESTA
-- **Task package version:** `1.3.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `1.3.0` (benchmark `v1.1-rc2`)
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 4 CPUs, 6 GiB RAM
 - **Private verifier limit:** 233 min (`environment_mode = "separate"`, `network_mode = "no-network"`)
@@ -23,7 +23,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i siesta-dft-restart \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i siesta-dft-restart \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

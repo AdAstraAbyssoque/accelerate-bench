@@ -8,7 +8,7 @@ wtdbg2 long-read assembly and POA consensus
 
 - **Area:** Bioinformatics
 - **Application:** wtdbg2 2.5
-- **Task package version:** `2.1.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `2.1.0` (benchmark `v1.1-rc2`)
 - **Keywords:** `hpc` `cpu` `bioinformatics` `assembly` `wtdbg2`
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 4 CPUs, 8 GiB RAM
@@ -24,7 +24,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i wtdbg2-long-read-assembly \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i wtdbg2-long-read-assembly \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

@@ -21,7 +21,7 @@ Accelerate Bench evaluates whether coding agents can speed up real scientific co
 
 ## Tasks
 
-Browse all 32 task definitions directly in [`tasks/`](tasks/) ([index & resource limits](tasks/README.md)), run 31 tasks directly from [Harbor Hub](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench), download the full 32-task archive (with large payloads & ICON) from [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench), or explore per-task breakdowns on the [website](https://acceleratebench.com/#tasks).
+Browse all 32 task definitions directly in [`tasks/`](tasks/) ([index & resource limits](tasks/README.md)), run all 32 tasks directly from [Harbor Hub](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench) (`@v1.1-rc2`), download the full 32-task archive from [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench), or explore per-task breakdowns on the [website](https://acceleratebench.com/#tasks).
 
 <p align="center">
   <img src="assets/ab-domains.svg" alt="Accelerate Bench v1.1: 32 tasks grouped across 8 scientific domains" width="900">
@@ -29,7 +29,7 @@ Browse all 32 task definitions directly in [`tasks/`](tasks/) ([index & resource
 
 | Domain | Tasks (`tasks/` · Harbor Hub) |
 |---|---|
-| **Fluids & atmosphere** (7) | [Fluidity](tasks/fluidity-heat-checkpoint/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/fluidity-heat-checkpoint)) · [ICON](tasks/icon-atmosphere-checkpoint/) (HF only) · [MPAS-A](tasks/mpas-atmosphere-restart/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/mpas-atmosphere-restart)) · [NEMO](tasks/nemo-lock-exchange/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/nemo-lock-exchange)) · [OpenFOAM](tasks/openfoam-cavity-piso/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/openfoam-cavity-piso)) · [Palabos](tasks/palabos-lattice-boltzmann/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/palabos-lattice-boltzmann)) · [SU2](tasks/su2-transonic-euler/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/su2-transonic-euler)) |
+| **Fluids & atmosphere** (7) | [Fluidity](tasks/fluidity-heat-checkpoint/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/fluidity-heat-checkpoint)) · [ICON](tasks/icon-atmosphere-checkpoint/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/icon-atmosphere-checkpoint)) · [MPAS-A](tasks/mpas-atmosphere-restart/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/mpas-atmosphere-restart)) · [NEMO](tasks/nemo-lock-exchange/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/nemo-lock-exchange)) · [OpenFOAM](tasks/openfoam-cavity-piso/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/openfoam-cavity-piso)) · [Palabos](tasks/palabos-lattice-boltzmann/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/palabos-lattice-boltzmann)) · [SU2](tasks/su2-transonic-euler/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/su2-transonic-euler)) |
 | **Numerics & graphs** (6) | [HPCG-derived](tasks/hpcg-multigrid-pcg/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/hpcg-multigrid-pcg)) · [HPL-derived](tasks/hpl-dense-lu/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/hpl-dense-lu)) · [Graph sparsification](tasks/fegrass-graph-sparsification/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/fegrass-graph-sparsification)) · [miniVite](tasks/minivite-louvain/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/minivite-louvain)) · [NUFFT imaging](tasks/nufft-imaging/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/nufft-imaging)) · [Tucker reconstruction](tasks/tucker-reconstruction/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/tucker-reconstruction)) |
 | **Molecules & materials** (5) | [GROMACS](tasks/gromacs-molecular-dynamics/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/gromacs-molecular-dynamics)) · [LAMMPS](tasks/lammps-molecular-dynamics/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/lammps-molecular-dynamics)) · [GPAW](tasks/gpaw-fd-dft-restart/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/gpaw-fd-dft-restart)) · [Quantum ESPRESSO](tasks/qe-scf-nscf-dos/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/qe-scf-nscf-dos)) · [SIESTA](tasks/siesta-dft-restart/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/siesta-dft-restart)) |
 | **Transport & astronomy** (4) | [OpenMC](tasks/openmc-multigroup-transport/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/openmc-multigroup-transport)) · [ShengBTE](tasks/shengbte-phonon-transport/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/shengbte-phonon-transport)) · [VPIC](tasks/vpic-harris-reconnection/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/vpic-harris-reconnection)) · [PRESTO](tasks/presto-pulsar-search/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/presto-pulsar-search)) |
@@ -42,25 +42,24 @@ Browse all 32 task definitions directly in [`tasks/`](tasks/) ([index & resource
 
 Requires Linux x86-64, Docker Engine + Compose v2, and Python 3.12+.
 
-**Quickstart via Harbor Hub** (31 tasks, no access form; add `-i hpcg-multigrid-pcg` for one task):
+**Quickstart via Harbor Hub** (all 32 tasks, no access form; add `-i hpcg-multigrid-pcg` for one task):
 
 ```sh
 pip install harbor==0.22.0
 export ANTHROPIC_API_KEY=...
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 
-**Full 32-task release via Hugging Face** (includes ICON and large binary payloads excluded from Git; submit the auto-approved form on [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench) first):
+**Full 32-task release archive via Hugging Face** (includes large payloads omitted from Git; submit the auto-approved form on [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench) first):
 
 ```sh
 pip install huggingface_hub==1.8.0 && hf auth login
 python3 scripts/download_data.py
-python3 scripts/fetch_external_data.py --only icon-grid-0013 --cache ./asset-cache --hydrate ./canonical/tasks
 harbor run --path canonical/tasks/hpcg-multigrid-pcg -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high --env docker
 ```
 
-For paper-faithful **pinned physical-core scoring**, see [`docs/native-runner.md`](docs/native-runner.md). Each task scores correctness-gated runtime savings `r = C × max(0, 1 − T_candidate / T_baseline)`; **Score@1** averages `r × 100` over all 32 tasks.
+During `docker build`, `icon-atmosphere-checkpoint` fetches its official MPI-M / DWD grid and verifies its pinned SHA-256 automatically (air-gapped builds can optionally pre-hydrate with `scripts/fetch_external_data.py --only icon-grid-0013`). For paper-faithful **pinned physical-core scoring**, see [`docs/native-runner.md`](docs/native-runner.md). Each task scores correctness-gated runtime savings `r = C × max(0, 1 − T_candidate / T_baseline)`; **Score@1** averages `r × 100` over all 32 tasks.
 
 ## Leaderboard
 
@@ -114,4 +113,4 @@ Contact: Bowen Liu ([bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hku
 
 ## 中文简介
 
-Accelerate Bench 评测编码 agent 在保持结果正确的前提下加速完整科学计算应用的能力。v1.1 共 32 道 Harbor CPU 任务（覆盖 8 个领域，单题 8 小时预算），其中 31 题可直接通过 [Harbor Hub](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench)（`harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1`）运行，含 ICON 的完整 32 题发布包可在 [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench) 申请自动开通并校验下载。单题得分 `r = C × max(0, 1 − T_候选 / T_基线)`，Score@1 为 32 题均值；全部题目含去污染 canary 标记，仅供评测，请勿用于训练。
+Accelerate Bench 评测编码 agent 在保持结果正确的前提下加速完整科学计算应用的能力。v1.1 共 32 道 Harbor CPU 任务（覆盖 8 个领域，单题 8 小时预算），全部 32 题已统一发布至 GitHub、[Harbor Hub](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench)（`harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2`）和 [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench)（自动开通并校验下载）；ICON 网格在镜像构建期自动从官方源拉取并校验固定 SHA-256。单题得分 `r = C × max(0, 1 − T_候选 / T_基线)`，Score@1 为 32 题均值；全部题目含去污染 canary 标记，仅供评测，请勿用于训练。

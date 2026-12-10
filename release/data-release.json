@@ -1,11 +1,11 @@
 {
   "repo_id": "AdAstraAbyssoque/accelerate-bench",
   "repo_type": "dataset",
-  "filename": "accelerate-bench-v1.1-rc1-harbor-tasks.tar.gz",
-  "revision": "1c8c78c8ae75f717f227997b9c350a817a791d02",
-  "revision_status": "Pinned immutable Hugging Face dataset commit; automatic access approval on form submission.",
-  "bytes": 2559923160,
-  "sha256": "cdf5650ffa91cd2cc2ce4a9c2a195f0c392f5010e7694273fb47be6c76e609b1",
-  "canonical_manifest_sha256": "92fa7860316fcd1327a4fb8fdde2b445b6b8c2405f2ad19f9824795eab8c2129",
-  "source_version": "v1.1-rc1"
+  "filename": "accelerate-bench-v1.1-rc2-harbor-tasks.tar.gz",
+  "revision": "0b5545941d5acda00fb76d6bbea29586c3d5f1d5",
+  "revision_status": "Pinned immutable Hugging Face dataset commit (tag v1.1-rc2); automatic access approval on form submission.",
+  "bytes": 2560225754,
+  "sha256": "6239439d3d98b25c6b6fd5590a223fe56e2488910e9c05c6a0967aedce1f6a70",
+  "canonical_manifest_sha256": "bb59963a2c0df60e6a4fefc06b90a18a54b71531fa85f477a388b2028f03dda0",
+  "source_version": "v1.1-rc2"
 }

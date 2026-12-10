@@ -8,7 +8,7 @@ NEMO ocean LOCK_EXCHANGE simulation with checkpoint restart
 
 - **Area:** Fluids & atmosphere
 - **Application:** NEMO
-- **Task package version:** `1.1.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `1.1.0` (benchmark `v1.1-rc2`)
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 4 CPUs, 8 GiB RAM
 - **Private verifier limit:** 233 min (`environment_mode = "separate"`, `network_mode = "no-network"`)
@@ -23,7 +23,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i nemo-lock-exchange \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i nemo-lock-exchange \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

@@ -1,6 +1,6 @@
 # Submitting to the Accelerate Bench Leaderboard
 
-This guide describes how to evaluate a coding agent on **Accelerate Bench v1.1** (`v1.1-rc1`) and submit verified results for inclusion on the [website leaderboard](https://acceleratebench.com/#leaderboard) and the [Harbor Hub leaderboard](https://hub.harborframework.com/orgs/accelerate-bench/datasets/accelerate-bench?tab=leaderboard&leaderboard=main).
+This guide describes how to evaluate a coding agent on **Accelerate Bench v1.1** (`v1.1-rc2`) and submit verified results for inclusion on the [website leaderboard](https://acceleratebench.com/#leaderboard) and the [Harbor Hub leaderboard](https://hub.harborframework.com/orgs/accelerate-bench/datasets/accelerate-bench?tab=leaderboard&leaderboard=main).
 
 > [!NOTE]
 > Official v1.1 rankings are curated by the Accelerate Bench maintainers to guarantee hardware parity, unmodified task digests, and clean timing isolation. Open a GitHub issue or pull request with your verification bundle following the checklist below, or contact the maintainers listed in [CITATION.cff](../CITATION.cff).
@@ -9,36 +9,36 @@ This guide describes how to evaluate a coding agent on **Accelerate Bench v1.1**
 
 To be comparable with paper Table 1 (`v1.1`), every submission must satisfy:
 
-- **Unmodified canonical tasks:** Run exact `v1.1` / `v1.1-rc1` task packages verified against [`release/manifest.json`](../release/manifest.json) (no edits to task prompts, source code, workloads, correctness gates, or private verifiers).
+- **Unmodified canonical tasks:** Run exact `v1.1` / `v1.1-rc2` task packages verified against [`release/manifest.json`](../release/manifest.json) (no edits to task prompts, source code, workloads, correctness gates, or private verifiers).
 - **Task coverage:**
-  - **Full 32-task suite (recommended for official Table 1 comparison):** Hydrate all 32 tasks (including `icon-atmosphere-checkpoint`) from the [Hugging Face release](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench) and verify with [`scripts/verify_source.py`](../scripts/verify_source.py).
-  - **Harbor Hub 31-task subset:** Runs against `accelerate-bench/accelerate-bench@v1.1-rc1` omit ICON and must be explicitly labeled as the 31-task Harbor Hub subset; never mix 31-task and 32-task averages.
+  - **Full 32-task suite (required for official Table 1 comparison):** Run all 32 tasks via Harbor Hub (`accelerate-bench/accelerate-bench@v1.1-rc2`) or the [Hugging Face release](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench) verified with [`scripts/verify_source.py`](../scripts/verify_source.py).
+  - **Historical 31-task snapshots:** Runs against historical Harbor Hub `v1.1` / `v1.1-rc1` tags omitted ICON and must be labeled explicitly; never mix 31-task and 32-task averages.
 - **Single scored attempt (`Score@1`):** Run each task once within the default 8-hour agent budget and original per-task verifier timeout. Do not re-run valid low-scoring attempts to cherry-pick a higher score.
 - **Infrastructure vs. agent failures:** Keep infrastructure and API outages separate from scored outcomes (and document any pre-declared replacement rule). Agent-caused build errors, timeouts, crashes, or incorrect outputs count as `reward = 0`.
 - **Hardware & CPU isolation:** Pin agent, public-test, and private-verifier containers to dedicated physical cores (never shared SMT siblings) and score all tasks on a uniform machine profile. Report results from different hardware cohorts separately. See [docs/reproducibility.md](../docs/reproducibility.md) and [docs/native-runner.md](../docs/native-runner.md).
 
 ## 2. Running the Benchmark
 
-### Option A: Harbor Hub (31 tasks, with optional Hub upload)
+### Option A: Harbor Hub (all 32 tasks, with optional Hub upload)
 
 ```sh
 pip install harbor==0.22.0
 export ANTHROPIC_API_KEY=...
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 \
   -a claude-code -m anthropic/MODEL_ID \
   --ak reasoning_effort=high -n 1 --upload
 ```
 
 ### Option B: Full 32-task pinned-CPU native run (paper protocol)
 
-Download and verify all 32 tasks (plus the two official ICON grid files), then prepare and execute each task with explicit physical CPU sets via [`scripts/native_run.py`](../scripts/native_run.py) as described in [docs/native-runner.md](../docs/native-runner.md).
+Download and verify all 32 tasks from Hugging Face via `scripts/download_data.py`, then prepare and execute each task with explicit physical CPU sets via [`scripts/native_run.py`](../scripts/native_run.py) as described in [docs/native-runner.md](../docs/native-runner.md).
 
 ## 3. Reproducibility Checklist
 
 Include the following records with every submission:
 
 - [ ] **Exact model & harness identifiers:** Provider, wire model ID (not display name alone), reasoning effort, agent harness name and exact version.
-- [ ] **Benchmark digest & integrity proof:** Release version (`v1.1` or `v1.1-rc1`), verified file manifest check output, and built container image IDs.
+- [ ] **Benchmark digest & integrity proof:** Release version (`v1.1` or `v1.1-rc2`), verified file manifest check output, and built container image IDs.
 - [ ] **Host & isolation profile:** CPU model, core count, memory, OS/kernel, Docker version, and exact `cpuset` assignments for main, public-test, and verifier containers.
 - [ ] **Complete per-task artifacts:** Input configs, agent traces/trajectories, final candidate digests matching the verified bytes, raw private-verifier logs, and alternating candidate/baseline wall-clock timings.
 - [ ] **Recomputed aggregates:** `Score@1`, `GM`, `A1.25`, and `A2` recomputed directly from raw verifier measurements, plus an explicit log of any infrastructure retries or provider-stopped runs.

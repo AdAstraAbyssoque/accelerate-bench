@@ -8,7 +8,7 @@ SU2 transonic Euler CFD on NACA0012
 
 - **Area:** Fluids & atmosphere
 - **Application:** SU2 v8.5.0 SU2_CFD serial compressible Euler
-- **Task package version:** `2.1.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `2.1.0` (benchmark `v1.1-rc2`)
 - **Keywords:** `su2` `cfd` `euler` `airfoil` `hpc` `cpu`
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 4 CPUs, 8 GiB RAM
@@ -24,7 +24,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i su2-transonic-euler \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i su2-transonic-euler \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

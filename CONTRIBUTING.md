@@ -22,7 +22,7 @@ Use the issue title format `<task-id>: <category>` (for example, `fluidity-heat-
 
 ## Improving Existing Tasks & Versioning
 
-Released benchmark snapshots (`v1.1` / `v1.1-rc1`) have frozen file manifests so published `Score@1` results remain strictly comparable. Keep task fixes minimal and follow semantic task versioning in `task.toml`:
+Released benchmark snapshots (`v1.1` / `v1.1-rc1` / `v1.1-rc2`) have frozen file manifests so published `Score@1` results remain strictly comparable. Keep task fixes minimal and follow semantic task versioning in `task.toml`:
 
 | Bump | Scope | Examples | Leaderboard impact |
 |---|---|---|---|

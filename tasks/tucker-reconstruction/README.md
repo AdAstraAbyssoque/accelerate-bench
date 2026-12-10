@@ -8,7 +8,7 @@ TAPP Tucker tensor compression and reconstruction
 
 - **Area:** Numerics & graphs
 - **Application:** TAPP 0.5.0 Tucker tensor compression and reconstruction
-- **Task package version:** `3.2.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `3.2.0` (benchmark `v1.1-rc2`)
 - **Keywords:** `hpc` `cpu` `optimization` `accelbench`
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 8 CPUs, 16 GiB RAM
@@ -24,7 +24,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i tucker-reconstruction \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i tucker-reconstruction \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

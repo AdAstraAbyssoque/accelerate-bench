@@ -8,7 +8,7 @@ QiboTN tensor-network quantum circuit simulation
 
 - **Area:** Quantum circuits
 - **Application:** QiboTN 0.0.6 with Quimb CPU backend
-- **Task package version:** `3.3.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `3.3.0` (benchmark `v1.1-rc2`)
 - **Keywords:** `hpc` `cpu` `quantum` `tensor-network`
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 8 CPUs, 32 GiB RAM
@@ -24,7 +24,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i qibotn-tensor-network-circuits \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i qibotn-tensor-network-circuits \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

@@ -40,6 +40,6 @@ tasks/<task-id>/
 
 To keep git clones fast and well within GitHub file-size limits, `tasks/` commits all human-readable task definitions, Dockerfiles, scripts, configs, and source wrappers while omitting binary blobs, model weights, `.deb` packages, NetCDF/HDF5 grids, compressed upstream tarballs, and duplicated verbatim third-party vendor trees (`> 1 MB` or binary archives).
 
-To obtain the complete, SHA-256-verified runnable task packages:
-- **Harbor Hub (31 tasks, no access form)**: `harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 ...`
-- **Hugging Face (all 32 tasks, incl. ICON)**: run `python3 scripts/download_data.py` to hydrate into `canonical/tasks/`, then `python3 scripts/fetch_external_data.py --only icon-grid-0013 --cache ./asset-cache --hydrate ./canonical/tasks` (see [native-runner.md](native-runner.md) and [licensing-and-contamination.md](licensing-and-contamination.md)).
+To obtain the complete, SHA-256-verified runnable task packages (all 32 tasks):
+- **Harbor Hub (all 32 tasks, no access form)**: `harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 ...`
+- **Hugging Face (all 32 tasks)**: run `python3 scripts/download_data.py` to install into `canonical/tasks/` (ICON fetches and SHA-256 verifies its official grid automatically during `docker build`; see [native-runner.md](native-runner.md) and [licensing-and-contamination.md](licensing-and-contamination.md)).

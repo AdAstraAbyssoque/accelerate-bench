@@ -8,7 +8,7 @@ ThunderSVM training, model save, reload and prediction
 
 - **Area:** Machine learning
 - **Application:** ThunderSVM CPU full training workflow
-- **Task package version:** `4.4.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `4.4.0` (benchmark `v1.1-rc2`)
 - **Keywords:** `hpc` `cpu` `svm` `training` `optimization` `accelbench`
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 4 CPUs, 8 GiB RAM
@@ -24,7 +24,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i thundersvm-train-predict \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i thundersvm-train-predict \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

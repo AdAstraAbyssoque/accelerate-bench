@@ -1,7 +1,7 @@
 {
   "schema": "acceleratebench.canonical-source.v1",
-  "source_version": "v1.1-rc1",
-  "release_lineage": "native-v5 with v1.1 task revisions and v1.1-rc1 packaging fixes",
+  "source_version": "v1.1-rc2",
+  "release_lineage": "native-v5 with v1.1 task revisions, v1.1-rc1 packaging fixes, and v1.1-rc2 ICON build-time grid hydration",
   "tasks": [
     "abyss-genome-assembly",
     "datalife-io-monitoring",
@@ -10833,8 +10833,8 @@
     },
     {
       "path": "icon-atmosphere-checkpoint/environment/public-judge/Dockerfile",
-      "sha256": "9d4a6cf2d11de1c2f10cff65f565cea3aaa863d92eafa8a626c1601678b91f71",
-      "size_bytes": 1251,
+      "sha256": "c37be36c2b3fbfaa46ebeb150afb7a5acef0bfea8b7d58874793cda41e298175",
+      "size_bytes": 1856,
       "mode": 420,
       "included": true
     },
@@ -10851,13 +10851,6 @@
       "size_bytes": 8924,
       "mode": 420,
       "included": true
-    },
-    {
-      "path": "icon-atmosphere-checkpoint/environment/public-judge/grid.nc",
-      "sha256": "31821695d5d98c1c5a1d77c4d07deccf579f92e9127c89cdd300a2343e57db51",
-      "size_bytes": 17889372,
-      "mode": 420,
-      "included": false
     },
     {
       "path": "icon-atmosphere-checkpoint/environment/public-judge/icon-source.tar.gz",
@@ -10987,15 +10980,15 @@
     },
     {
       "path": "icon-atmosphere-checkpoint/task.toml",
-      "sha256": "d4c2815879f5d19c4216ba6644b966aef9a9f0b1828e03b99b393edc995ebc2d",
+      "sha256": "08c722b89c69e5228a1d672bdd7d621bf282c7e2d5f728efedb1ce14ad82f44d",
       "size_bytes": 844,
       "mode": 420,
       "included": true
     },
     {
       "path": "icon-atmosphere-checkpoint/tests/Dockerfile",
-      "sha256": "eb81d676087e134b0ce279179624ab7e7b4c9e18a44b380bea52bea4e1cccb05",
-      "size_bytes": 1125,
+      "sha256": "175e37f845d16fa0370a68b89e60288835ab115a0fec607def6b924b8c153b12",
+      "size_bytes": 1706,
       "mode": 420,
       "included": true
     },
@@ -11012,13 +11005,6 @@
       "size_bytes": 8924,
       "mode": 420,
       "included": true
-    },
-    {
-      "path": "icon-atmosphere-checkpoint/tests/grid.nc",
-      "sha256": "31821695d5d98c1c5a1d77c4d07deccf579f92e9127c89cdd300a2343e57db51",
-      "size_bytes": 17889372,
-      "mode": 420,
-      "included": false
     },
     {
       "path": "icon-atmosphere-checkpoint/tests/icon-source.tar.gz",
@@ -11245,13 +11231,6 @@
       "included": true
     },
     {
-      "path": "io500-file-io/environment/public-judge/legacy-ior.c",
-      "sha256": "735ed6a5e20ed8114058dfb5502f3f1c08f37bf2df309b6630eed5cd4c4e0c39",
-      "size_bytes": 81793,
-      "mode": 420,
-      "included": true
-    },
-    {
       "path": "io500-file-io/environment/public-judge/legacy/baseline/ior.c",
       "sha256": "735ed6a5e20ed8114058dfb5502f3f1c08f37bf2df309b6630eed5cd4c4e0c39",
       "size_bytes": 81793,
@@ -11427,6 +11406,13 @@
       "included": true
     },
     {
+      "path": "io500-file-io/environment/public-judge/legacy-ior.c",
+      "sha256": "735ed6a5e20ed8114058dfb5502f3f1c08f37bf2df309b6630eed5cd4c4e0c39",
+      "size_bytes": 81793,
+      "mode": 420,
+      "included": true
+    },
+    {
       "path": "io500-file-io/environment/public-judge/pfind-source.tar.gz",
       "sha256": "504882a73e0eaa6f193e3dd393c577872aa71288d1edfabe8fc27ec25767e94d",
       "size_bytes": 13519,
@@ -11556,13 +11542,6 @@
       "path": "io500-file-io/tests/ior-source.tar.gz",
       "sha256": "e304aefa7504f204f15307cc5e327fe2852c4f604e3193811de1122dd35ac3fe",
       "size_bytes": 510238,
-      "mode": 420,
-      "included": true
-    },
-    {
-      "path": "io500-file-io/tests/legacy-ior.c",
-      "sha256": "735ed6a5e20ed8114058dfb5502f3f1c08f37bf2df309b6630eed5cd4c4e0c39",
-      "size_bytes": 81793,
       "mode": 420,
       "included": true
     },
@@ -11801,6 +11780,13 @@
       "path": "io500-file-io/tests/legacy/stock_contract.json",
       "sha256": "f8142f124636f9639b7c7f2db947b0227824307c2a7f9d0ac1bd7d51a4225569",
       "size_bytes": 257,
+      "mode": 420,
+      "included": true
+    },
+    {
+      "path": "io500-file-io/tests/legacy-ior.c",
+      "sha256": "735ed6a5e20ed8114058dfb5502f3f1c08f37bf2df309b6630eed5cd4c4e0c39",
+      "size_bytes": 81793,
       "mode": 420,
       "included": true
     },
@@ -17804,13 +17790,6 @@
       "included": true
     },
     {
-      "path": "qibotn-tensor-network-circuits/tests/reference.py",
-      "sha256": "61d10df4332193447aafc6da97253e160540f924e830da571cafcee69da922c4",
-      "size_bytes": 4688,
-      "mode": 420,
-      "included": true
-    },
-    {
       "path": "qibotn-tensor-network-circuits/tests/reference/qibotn/.envrc",
       "sha256": "2c89460d086f23189a8f95c4f725a8ee254d590e849efb3b31cb26033e6b3bbd",
       "size_bytes": 437,
@@ -18136,6 +18115,13 @@
       "path": "qibotn-tensor-network-circuits/tests/reference/qibotn/tests/test_quimb_backend.py",
       "sha256": "5cc02059009ca396ac7086f974c14f7cae001ec77d8dca3a49e0b85a1cd7ab4c",
       "size_bytes": 1996,
+      "mode": 420,
+      "included": true
+    },
+    {
+      "path": "qibotn-tensor-network-circuits/tests/reference.py",
+      "sha256": "61d10df4332193447aafc6da97253e160540f924e830da571cafcee69da922c4",
+      "size_bytes": 4688,
       "mode": 420,
       "included": true
     },
@@ -23789,13 +23775,6 @@
       "included": true
     },
     {
-      "path": "tucker-reconstruction/environment/public-judge/repo/tasks/candidates/pac_tensor_cpu/environment/public_oj/reference_application/tapp/api/include/tapp.h",
-      "sha256": "a47a8bd0388b0d6fbd56c76be9d4896143818af669ffdc9350ebda5a647a5b41",
-      "size_bytes": 347,
-      "mode": 420,
-      "included": true
-    },
-    {
       "path": "tucker-reconstruction/environment/public-judge/repo/tasks/candidates/pac_tensor_cpu/environment/public_oj/reference_application/tapp/api/include/tapp/attributes.h",
       "sha256": "ee938f260cbfc4fe61b9e76625d94d4712943324978a88ab42e63bceeac6e67c",
       "size_bytes": 483,
@@ -23855,6 +23834,13 @@
       "path": "tucker-reconstruction/environment/public-judge/repo/tasks/candidates/pac_tensor_cpu/environment/public_oj/reference_application/tapp/api/include/tapp/util.h",
       "sha256": "b54f995b42dbe568d5a8423a471b034710cad2e3f5b7a893bd6f1bb4e1ab5ddd",
       "size_bytes": 265,
+      "mode": 420,
+      "included": true
+    },
+    {
+      "path": "tucker-reconstruction/environment/public-judge/repo/tasks/candidates/pac_tensor_cpu/environment/public_oj/reference_application/tapp/api/include/tapp.h",
+      "sha256": "a47a8bd0388b0d6fbd56c76be9d4896143818af669ffdc9350ebda5a647a5b41",
+      "size_bytes": 347,
       "mode": 420,
       "included": true
     },
@@ -24356,13 +24342,6 @@
       "included": true
     },
     {
-      "path": "tucker-reconstruction/environment/workspace/tapp/api/include/tapp.h",
-      "sha256": "a47a8bd0388b0d6fbd56c76be9d4896143818af669ffdc9350ebda5a647a5b41",
-      "size_bytes": 347,
-      "mode": 420,
-      "included": true
-    },
-    {
       "path": "tucker-reconstruction/environment/workspace/tapp/api/include/tapp/attributes.h",
       "sha256": "ee938f260cbfc4fe61b9e76625d94d4712943324978a88ab42e63bceeac6e67c",
       "size_bytes": 483,
@@ -24422,6 +24401,13 @@
       "path": "tucker-reconstruction/environment/workspace/tapp/api/include/tapp/util.h",
       "sha256": "b54f995b42dbe568d5a8423a471b034710cad2e3f5b7a893bd6f1bb4e1ab5ddd",
       "size_bytes": 265,
+      "mode": 420,
+      "included": true
+    },
+    {
+      "path": "tucker-reconstruction/environment/workspace/tapp/api/include/tapp.h",
+      "sha256": "a47a8bd0388b0d6fbd56c76be9d4896143818af669ffdc9350ebda5a647a5b41",
+      "size_bytes": 347,
       "mode": 420,
       "included": true
     },
@@ -24818,13 +24804,6 @@
       "included": true
     },
     {
-      "path": "tucker-reconstruction/tests/reference_application/tapp/api/include/tapp.h",
-      "sha256": "a47a8bd0388b0d6fbd56c76be9d4896143818af669ffdc9350ebda5a647a5b41",
-      "size_bytes": 347,
-      "mode": 420,
-      "included": true
-    },
-    {
       "path": "tucker-reconstruction/tests/reference_application/tapp/api/include/tapp/attributes.h",
       "sha256": "ee938f260cbfc4fe61b9e76625d94d4712943324978a88ab42e63bceeac6e67c",
       "size_bytes": 483,
@@ -24884,6 +24863,13 @@
       "path": "tucker-reconstruction/tests/reference_application/tapp/api/include/tapp/util.h",
       "sha256": "b54f995b42dbe568d5a8423a471b034710cad2e3f5b7a893bd6f1bb4e1ab5ddd",
       "size_bytes": 265,
+      "mode": 420,
+      "included": true
+    },
+    {
+      "path": "tucker-reconstruction/tests/reference_application/tapp/api/include/tapp.h",
+      "sha256": "a47a8bd0388b0d6fbd56c76be9d4896143818af669ffdc9350ebda5a647a5b41",
+      "size_bytes": 347,
       "mode": 420,
       "included": true
     },
@@ -26449,10 +26435,7 @@
       "included": true
     }
   ],
-  "external_hydration_paths": [
-    "icon-atmosphere-checkpoint/environment/public-judge/grid.nc",
-    "icon-atmosphere-checkpoint/tests/grid.nc"
-  ],
+  "external_hydration_paths": [],
   "hash_scope": "Exact task file bytes and original file modes. No backend overrides or run evidence.",
   "directory_modes": {
     "abyss-genome-assembly": 493,
@@ -27196,5 +27179,8 @@
     "fluidity-heat-checkpoint": "Output parser accepts all valid VTK appended encodings (UInt32/UInt64 headers, byte order, uncompressed); dependencies are installed from Ubuntu packages bundled in .fluidity-ppa/ instead of the online PPA.",
     "su2-transonic-euler": "Verifier time limit 14000 s instead of 3600 s; command timeouts are reported as evaluation errors.",
     "io500-file-io": "System-call trace parser accepts restarted wait4 records; strace runs with --seccomp-bpf."
+  },
+  "v1_1_rc2_changes": {
+    "icon-atmosphere-checkpoint": "Task version 1.1.1: environment/public-judge/Dockerfile and tests/Dockerfile fetch official MPI-M/DWD grid icon_grid_0013_R02B04_G.nc at docker build time with pinned SHA-256 verification (skipping download when pre-hydrated locally)."
   }
 }

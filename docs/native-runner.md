@@ -7,11 +7,11 @@ Run these commands from the repository root after downloading the task assets. U
 ```sh
 pip install huggingface_hub==1.8.0 && hf auth login
 python3 scripts/download_data.py
-python3 scripts/fetch_external_data.py --only icon-grid-0013 \
-  --cache ./asset-cache --hydrate ./canonical/tasks
 python3 scripts/verify_source.py --source ./canonical/tasks
 PYTHON_BIN=python3.12 bash scripts/install-native.sh .venv-native
 ```
+
+`icon-atmosphere-checkpoint` fetches and SHA-256 verifies its official MPI-M / DWD grid automatically during `docker build` (air-gapped hosts can optionally pre-hydrate it beforehand via `python3 scripts/fetch_external_data.py --only icon-grid-0013 --cache ./asset-cache --hydrate ./canonical/tasks`).
 
 The installer creates a fresh virtual environment and refuses to overwrite an existing one. Direct dependencies pin `harbor==0.22.0` and `PyYAML==6.0.3`; transitive dependencies resolve from public PyPI. Harbor installs Claude Code 2.1.265 inside the task container. Dockerfile and CLI installation require network access; an installation failure is an infrastructure failure.
 

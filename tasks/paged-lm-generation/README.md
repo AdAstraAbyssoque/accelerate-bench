@@ -8,7 +8,7 @@ Pretrained language-model generation with a paged KV cache and checkpoint
 
 - **Area:** Machine learning
 - **Application:** Paged LM generation
-- **Task package version:** `1.1.0` (benchmark `v1.1-rc1`)
+- **Task package version:** `1.1.0` (benchmark `v1.1-rc2`)
 - **Agent budget:** 8 hours (`28800 s`)
 - **Resources:** 4 CPUs, 6 GiB RAM
 - **Private verifier limit:** 200 min (`environment_mode = "separate"`, `network_mode = "no-network"`)
@@ -23,7 +23,7 @@ See [instruction.md](instruction.md) for the full agent prompt and [task.toml](t
 ### Run from Harbor Hub
 
 ```sh
-harbor run -d accelerate-bench/accelerate-bench@v1.1-rc1 -i paged-lm-generation \
+harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2 -i paged-lm-generation \
   -a claude-code -m anthropic/MODEL_ID --ak reasoning_effort=high -n 1
 ```
 

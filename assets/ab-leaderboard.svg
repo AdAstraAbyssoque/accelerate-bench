@@ -1,70 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 874" width="1200" height="874" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Accelerate Bench v1.1 Leaderboard: 20 coding agents across 32 scientific optimization tasks">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 544" width="1200" height="544" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Accelerate Bench v1.1 Leaderboard: Score@1 across 20 coding agents">
 <style>
-  /* Hy Design theme-default tokens: --surface/#FAFAFA, --card/#FFFFFF, --secondary/#F5F5F5, --border/#EBEBEB, --foreground/#0F0F0F, --muted-foreground/#606060, --foreground-tertiary/#909090, vendor --chart-* and -block */
+  /* Hy Design theme-default tokens: --card/#FFFFFF, --border/#EBEBEB, --foreground/#0F0F0F, --muted-foreground/#606060, --foreground-tertiary/#909090, vendor --chart-*-block */
   .sans { font-family: "Inter", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "DejaVu Sans", sans-serif; }
-  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; font-variant-numeric: tabular-nums; }
-  .canvas-bg { fill: #FAFAFA; stroke: #EBEBEB; stroke-width: 1; }
+  .num { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
   .card { fill: #FFFFFF; stroke: #EBEBEB; stroke-width: 1; }
   .badge { fill: #F5F5F5; }
+  .badge-text { fill: #606060; font-size: 11.5px; font-weight: 500; }
   .title { fill: #0F0F0F; font-size: 18px; font-weight: 600; }
   .subtitle { fill: #606060; font-size: 12px; font-weight: 400; }
-  .badge-text { fill: #606060; font-size: 12px; font-weight: 500; }
-  .legend-text { fill: #606060; font-size: 11.5px; font-weight: 400; }
-  .takeaway { fill: #606060; font-size: 11.5px; font-weight: 500; }
-  .th { fill: #606060; font-size: 11.5px; font-weight: 500; }
-  .rule { stroke: #EBEBEB; stroke-width: 1; }
-  .row-rule { stroke: #F5F5F5; stroke-width: 1; }
-  .grid-line { stroke: #EBEBEB; stroke-width: 1; stroke-dasharray: 3 3; }
-  .axis-line { stroke: #E5E5E5; stroke-width: 1; }
-  .axis-tick { fill: #909090; font-size: 10.5px; font-weight: 400; }
-  .rank { fill: #909090; font-size: 11.5px; font-weight: 400; }
-  .rank-top { fill: #0F0F0F; font-size: 11.5px; font-weight: 600; }
-  .model { fill: #0F0F0F; font-size: 12.5px; font-weight: 400; }
-  .model-top { fill: #0F0F0F; font-size: 12.5px; font-weight: 500; }
-  .mark { fill: #606060; font-size: 9.5px; font-weight: 500; }
-  .harness { fill: #606060; font-size: 11.5px; font-weight: 400; }
-  .score-val { fill: #0F0F0F; font-size: 12px; font-weight: 600; }
-  .metric { fill: #606060; font-size: 12px; font-weight: 400; }
-  .metric-best { fill: #0F0F0F; font-size: 12px; font-weight: 600; }
-  .footer-text { fill: #909090; font-size: 11px; font-weight: 400; }
-  .dot-claude-1 { fill: #CC5229; } .bar-claude-1 { fill: #DB8669; }
-  .dot-claude-2 { fill: #CC785C; } .bar-claude-2 { fill: #DBA18D; }
-  .dot-claude-3 { fill: #CCAEA3; } .bar-claude-3 { fill: #DBC6BF; }
-  .dot-gemini-1 { fill: #52D357; } .bar-gemini-1 { fill: #86E089; }
-  .dot-gemini-2 { fill: #7AD37E; } .bar-gemini-2 { fill: #A2E0A5; }
-  .dot-gemini-3 { fill: #B3D3B4; } .bar-gemini-3 { fill: #CAE0CB; }
-  .dot-minimax-1 { fill: #AF5F60; } .bar-minimax-1 { fill: #C78F90; }
-  .dot-minimax-2 { fill: #AF7879; } .bar-minimax-2 { fill: #C7A1A1; }
-  .dot-minimax-3 { fill: #AF9B9B; } .bar-minimax-3 { fill: #C7B9B9; }
-  .dot-openai-1 { fill: #F47B8D; } .bar-openai-1 { fill: #F7A3AF; }
-  .dot-openai-2 { fill: #F4A1AD; } .bar-openai-2 { fill: #F7BDC6; }
-  .dot-openai-3 { fill: #F4D6DA; } .bar-openai-3 { fill: #F7E2E5; }
-  .dot-glm-1 { fill: #625CF3; } .bar-glm-1 { fill: #918DF7; }
-  .dot-glm-2 { fill: #8F8BF3; } .bar-glm-2 { fill: #B1AEF7; }
-  .dot-glm-3 { fill: #CFCDF3; } .bar-glm-3 { fill: #DDDCF7; }
-  .dot-hy-1 { fill: #2E81E5; } .bar-hy-1 { fill: #6DA7ED; }
-  .dot-hy-2 { fill: #67A0E5; } .bar-hy-2 { fill: #95BDED; }
-  .dot-hy-3 { fill: #B7CCE5; } .bar-hy-3 { fill: #CDDBED; }
-  .dot-kimi-1 { fill: #58A2D2; } .bar-kimi-1 { fill: #8ABEE0; }
-  .dot-kimi-2 { fill: #7EB1D2; } .bar-kimi-2 { fill: #A5C8E0; }
-  .dot-kimi-3 { fill: #B3C6D2; } .bar-kimi-3 { fill: #CAD7E0; }
-  .dot-deepseek-1 { fill: #EBC55E; } .bar-deepseek-1 { fill: #F1D68E; }
-  .dot-deepseek-2 { fill: #EBD18A; } .bar-deepseek-2 { fill: #F1DFAD; }
-  .dot-deepseek-3 { fill: #EBE2C8; } .bar-deepseek-3 { fill: #F1EBD9; }
-  .dot-xai-1 { fill: #9FA091; } .bar-xai-1 { fill: #BCBDB2; }
-  .dot-xai-2 { fill: #9FA096; } .bar-xai-2 { fill: #BCBDB6; }
-  .dot-xai-3 { fill: #A0A09C; } .bar-xai-3 { fill: #BDBDBA; }
+  .brand { fill: #606060; font-size: 12px; font-weight: 500; }
+  .brand-stroke { fill: none; stroke: #606060; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .baseline { stroke: #EBEBEB; stroke-width: 1; }
+  .divider { stroke: #F0F0F0; stroke-width: 1; }
+  .bar-val { fill: #1F1F1F; font-size: 12px; font-weight: 600; }
+  .label { fill: #262626; font-size: 11.5px; font-weight: 400; }
+  .label-top { fill: #0F0F0F; font-size: 11.5px; font-weight: 500; }
+  .mark { fill: #606060; font-size: 9px; font-weight: 500; }
+  .mono-logo { color: #0F0F0F; }
+  .footer { fill: #909090; font-size: 11px; font-weight: 400; }
+  .bar-claude-1 { fill: #DB8669; }
+  .bar-claude-2 { fill: #DBA18D; }
+  .bar-claude-3 { fill: #DBC6BF; }
+  .bar-gemini-1 { fill: #86E089; }
+  .bar-gemini-2 { fill: #A2E0A5; }
+  .bar-gemini-3 { fill: #CAE0CB; }
+  .bar-minimax-1 { fill: #C78F90; }
+  .bar-minimax-2 { fill: #C7A1A1; }
+  .bar-minimax-3 { fill: #C7B9B9; }
+  .bar-openai-1 { fill: #F7A3AF; }
+  .bar-openai-2 { fill: #F7BDC6; }
+  .bar-openai-3 { fill: #F7E2E5; }
+  .bar-glm-1 { fill: #918DF7; }
+  .bar-glm-2 { fill: #B1AEF7; }
+  .bar-glm-3 { fill: #DDDCF7; }
+  .bar-hy-1 { fill: #6DA7ED; }
+  .bar-hy-2 { fill: #95BDED; }
+  .bar-hy-3 { fill: #CDDBED; }
+  .bar-kimi-1 { fill: #8ABEE0; }
+  .bar-kimi-2 { fill: #A5C8E0; }
+  .bar-kimi-3 { fill: #CAD7E0; }
+  .bar-deepseek-1 { fill: #F1D68E; }
+  .bar-deepseek-2 { fill: #F1DFAD; }
+  .bar-deepseek-3 { fill: #F1EBD9; }
+  .bar-xai-1 { fill: #BCBDB2; }
+  .bar-xai-2 { fill: #BCBDB6; }
+  .bar-xai-3 { fill: #BDBDBA; }
   @media (prefers-color-scheme: dark) {
-    .canvas-bg { fill: #0F0F0F; stroke: #303030; }
-    .card { fill: #1C1C1C; stroke: #303030; }
-    .badge { fill: #2A2A2A; }
-    .title, .rank-top, .model, .model-top, .score-val, .metric-best { fill: #F2F2F2; }
-    .subtitle, .badge-text, .legend-text, .takeaway, .th, .mark, .harness, .metric { fill: #AAAAAA; }
-    .rank, .axis-tick, .footer-text { fill: #707070; }
-    .rule { stroke: #303030; }
-    .row-rule { stroke: #242424; }
-    .grid-line { stroke: #2C2C2C; }
-    .axis-line { stroke: #333333; }
+    .card { fill: #161616; stroke: #2E2E2E; }
+    .badge { fill: #262626; }
+    .title, .label-top { fill: #F2F2F2; }
+    .subtitle, .badge-text, .brand, .mark { fill: #AAAAAA; }
+    .brand-stroke { stroke: #AAAAAA; }
+    .baseline { stroke: #2E2E2E; }
+    .divider { stroke: #262626; }
+    .bar-val { fill: #F5F5F5; }
+    .label { fill: #D4D4D4; }
+    .mono-logo { color: #F2F2F2; }
+    .footer { fill: #707070; }
     .bar-claude-1 { fill: #974225; }
     .bar-claude-2 { fill: #975C49; }
     .bar-claude-3 { fill: #97827B; }
@@ -94,253 +86,99 @@
     .bar-xai-3 { fill: #787876; }
   }
 </style>
-<rect class="canvas-bg" x="0.5" y="0.5" width="1199" height="873" rx="8"/>
-<text class="sans title" x="24" y="42">Accelerate Bench v1.1 Leaderboard</text>
-<text class="sans subtitle" x="24" y="62">Correctness-gated runtime savings (Score@1) across 32 scientific applications · pinned physical-core verification</text>
-<rect class="badge" x="1130" y="26" width="46" height="22" rx="4"/>
-<text class="sans badge-text" x="1153.0" y="41" text-anchor="middle">v1.1</text>
-<rect class="badge" x="1056" y="26" width="66" height="22" rx="4"/>
-<text class="sans badge-text" x="1089.0" y="41" text-anchor="middle">32 tasks</text>
-<rect class="badge" x="972" y="26" width="76" height="22" rx="4"/>
-<text class="sans badge-text" x="1010.0" y="41" text-anchor="middle">20 agents</text>
-<circle class="dot-claude-1" cx="28" cy="87" r="3.5"/>
-<text class="sans legend-text" x="36" y="91">Claude</text>
-<circle class="dot-gemini-1" cx="92.8" cy="87" r="3.5"/>
-<text class="sans legend-text" x="100.8" y="91">Gemini</text>
-<circle class="dot-minimax-1" cx="157.6" cy="87" r="3.5"/>
-<text class="sans legend-text" x="165.6" y="91">MiniMax</text>
-<circle class="dot-openai-1" cx="229.2" cy="87" r="3.5"/>
-<text class="sans legend-text" x="237.2" y="91">OpenAI</text>
-<circle class="dot-glm-1" cx="294.0" cy="87" r="3.5"/>
-<text class="sans legend-text" x="302.0" y="91">GLM</text>
-<circle class="dot-hy-1" cx="338.4" cy="87" r="3.5"/>
-<text class="sans legend-text" x="346.4" y="91">Hy</text>
-<circle class="dot-kimi-1" cx="376.0" cy="87" r="3.5"/>
-<text class="sans legend-text" x="384.0" y="91">Kimi</text>
-<circle class="dot-deepseek-1" cx="427.2" cy="87" r="3.5"/>
-<text class="sans legend-text" x="435.2" y="91">DeepSeek</text>
-<circle class="dot-xai-1" cx="505.6" cy="87" r="3.5"/>
-<text class="sans legend-text" x="513.6" y="91">xAI</text>
-<text class="sans takeaway" x="1176" y="91" text-anchor="end">Lead: 67.4% (Claude Sonnet 5.5) · Peak GM: 5.43× (Gemini-4-Neon)</text>
-<rect class="card" x="24" y="108" width="1152" height="712" rx="8"/>
-<text class="sans th" x="46" y="132">#</text>
-<text class="sans th" x="74" y="132">Agent</text>
-<text class="sans th" x="312" y="132">Harness</text>
-<text class="sans th" x="416" y="132">Score@1 (%)</text>
-<text class="sans th" x="1018" y="132" text-anchor="end">GM</text>
-<text class="sans th" x="1088" y="132" text-anchor="end">A₁.₂₅</text>
-<text class="sans th" x="1156" y="132" text-anchor="end">A₂</text>
-<line class="rule" x1="24" y1="146" x2="1176" y2="146"/>
-<line class="axis-line" x1="416.0" y1="148" x2="416.0" y2="792"/>
-<line class="grid-line" x1="528.5" y1="148" x2="528.5" y2="792"/>
-<line class="grid-line" x1="641.0" y1="148" x2="641.0" y2="792"/>
-<line class="grid-line" x1="753.5" y1="148" x2="753.5" y2="792"/>
-<line class="grid-line" x1="866.0" y1="148" x2="866.0" y2="792"/>
-<text class="mono rank-top" x="46" y="170.5">01</text>
-<circle class="dot-claude-1" cx="78" cy="166.0" r="3.5"/>
-<text class="sans model-top" x="90" y="170.5">Claude Sonnet 5.5</text>
-<text class="sans harness" x="312" y="170.5">Claude Code</text>
-<rect class="bar-claude-1" x="416" y="159.0" width="303.30" height="14" rx="3"/>
-<text class="mono score-val" x="727.30" y="170.5">67.4%</text>
-<text class="mono metric" x="1018" y="170.5" text-anchor="end">3.83×</text>
-<text class="mono metric-best" x="1088" y="170.5" text-anchor="end">100.0%</text>
-<text class="mono metric-best" x="1156" y="170.5" text-anchor="end">71.9%</text>
-<line class="row-rule" x1="40" y1="182" x2="1160" y2="182"/>
-<text class="mono rank-top" x="46" y="202.5">02</text>
-<circle class="dot-gemini-1" cx="78" cy="198.0" r="3.5"/>
-<text class="sans model-top" x="90" y="202.5">Gemini-4-Neon<tspan class="mark" dy="-4">‡</tspan><tspan dy="4"></tspan></text>
-<text class="sans harness" x="312" y="202.5">Claude Code</text>
-<rect class="bar-gemini-1" x="416" y="191.0" width="289.35" height="14" rx="3"/>
-<text class="mono score-val" x="713.35" y="202.5">64.3%</text>
-<text class="mono metric-best" x="1018" y="202.5" text-anchor="end">5.43×</text>
-<text class="mono metric" x="1088" y="202.5" text-anchor="end">82.3%</text>
-<text class="mono metric" x="1156" y="202.5" text-anchor="end">67.7%</text>
-<line class="row-rule" x1="40" y1="214" x2="1160" y2="214"/>
-<text class="mono rank-top" x="46" y="234.5">03</text>
-<circle class="dot-claude-2" cx="78" cy="230.0" r="3.5"/>
-<text class="sans model-top" x="90" y="234.5">Claude Opus 5.5<tspan class="mark" dy="-4">†</tspan><tspan dy="4"></tspan></text>
-<text class="sans harness" x="312" y="234.5">Claude Code</text>
-<rect class="bar-claude-2" x="416" y="223.0" width="267.30" height="14" rx="3"/>
-<text class="mono score-val" x="691.30" y="234.5">59.4%</text>
-<text class="mono metric" x="1018" y="234.5" text-anchor="end">3.94×</text>
-<text class="mono metric" x="1088" y="234.5" text-anchor="end">84.4%</text>
-<text class="mono metric" x="1156" y="234.5" text-anchor="end">68.8%</text>
-<line class="row-rule" x1="40" y1="246" x2="1160" y2="246"/>
-<text class="mono rank" x="46" y="266.5">04</text>
-<circle class="dot-minimax-1" cx="78" cy="262.0" r="3.5"/>
-<text class="sans model" x="90" y="266.5">MiniMax-M4<tspan class="mark" dy="-4">‡</tspan><tspan dy="4"></tspan></text>
-<text class="sans harness" x="312" y="266.5">Claude Code</text>
-<rect class="bar-minimax-1" x="416" y="255.0" width="224.10" height="14" rx="3"/>
-<text class="mono score-val" x="648.10" y="266.5">49.8%</text>
-<text class="mono metric" x="1018" y="266.5" text-anchor="end">3.17×</text>
-<text class="mono metric" x="1088" y="266.5" text-anchor="end">74.0%</text>
-<text class="mono metric" x="1156" y="266.5" text-anchor="end">53.1%</text>
-<line class="row-rule" x1="40" y1="278" x2="1160" y2="278"/>
-<text class="mono rank" x="46" y="298.5">05</text>
-<circle class="dot-openai-1" cx="78" cy="294.0" r="3.5"/>
-<text class="sans model" x="90" y="298.5">GPT-6.1 Sol</text>
-<text class="sans harness" x="312" y="298.5">Codex</text>
-<rect class="bar-openai-1" x="416" y="287.0" width="221.40" height="14" rx="3"/>
-<text class="mono score-val" x="645.40" y="298.5">49.2%</text>
-<text class="mono metric" x="1018" y="298.5" text-anchor="end">2.42×</text>
-<text class="mono metric" x="1088" y="298.5" text-anchor="end">78.1%</text>
-<text class="mono metric" x="1156" y="298.5" text-anchor="end">50.0%</text>
-<line class="row-rule" x1="40" y1="310" x2="1160" y2="310"/>
-<text class="mono rank" x="46" y="330.5">06</text>
-<circle class="dot-glm-1" cx="78" cy="326.0" r="3.5"/>
-<text class="sans model" x="90" y="330.5">GLM-5.4<tspan class="mark" dy="-4">‡</tspan><tspan dy="4"></tspan></text>
-<text class="sans harness" x="312" y="330.5">Claude Code</text>
-<rect class="bar-glm-1" x="416" y="319.0" width="214.65" height="14" rx="3"/>
-<text class="mono score-val" x="638.65" y="330.5">47.7%</text>
-<text class="mono metric" x="1018" y="330.5" text-anchor="end">2.90×</text>
-<text class="mono metric" x="1088" y="330.5" text-anchor="end">76.0%</text>
-<text class="mono metric" x="1156" y="330.5" text-anchor="end">46.9%</text>
-<line class="row-rule" x1="40" y1="342" x2="1160" y2="342"/>
-<text class="mono rank" x="46" y="362.5">07</text>
-<circle class="dot-openai-2" cx="78" cy="358.0" r="3.5"/>
-<text class="sans model" x="90" y="362.5">GPT-6 Astra</text>
-<text class="sans harness" x="312" y="362.5">Codex</text>
-<rect class="bar-openai-2" x="416" y="351.0" width="212.40" height="14" rx="3"/>
-<text class="mono score-val" x="636.40" y="362.5">47.2%</text>
-<text class="mono metric" x="1018" y="362.5" text-anchor="end">2.40×</text>
-<text class="mono metric" x="1088" y="362.5" text-anchor="end">75.0%</text>
-<text class="mono metric" x="1156" y="362.5" text-anchor="end">53.1%</text>
-<line class="row-rule" x1="40" y1="374" x2="1160" y2="374"/>
-<text class="mono rank" x="46" y="394.5">08</text>
-<circle class="dot-hy-1" cx="78" cy="390.0" r="3.5"/>
-<text class="sans model" x="90" y="394.5">Hy4-Preview</text>
-<text class="sans harness" x="312" y="394.5">Claude Code</text>
-<rect class="bar-hy-1" x="416" y="383.0" width="203.40" height="14" rx="3"/>
-<text class="mono score-val" x="627.40" y="394.5">45.2%</text>
-<text class="mono metric" x="1018" y="394.5" text-anchor="end">2.31×</text>
-<text class="mono metric" x="1088" y="394.5" text-anchor="end">71.9%</text>
-<text class="mono metric" x="1156" y="394.5" text-anchor="end">50.0%</text>
-<line class="row-rule" x1="40" y1="406" x2="1160" y2="406"/>
-<text class="mono rank" x="46" y="426.5">09</text>
-<circle class="dot-hy-2" cx="78" cy="422.0" r="3.5"/>
-<text class="sans model" x="90" y="426.5">Hy4</text>
-<text class="sans harness" x="312" y="426.5">Claude Code</text>
-<rect class="bar-hy-2" x="416" y="415.0" width="202.50" height="14" rx="3"/>
-<text class="mono score-val" x="626.50" y="426.5">45.0%</text>
-<text class="mono metric" x="1018" y="426.5" text-anchor="end">2.41×</text>
-<text class="mono metric" x="1088" y="426.5" text-anchor="end">75.0%</text>
-<text class="mono metric" x="1156" y="426.5" text-anchor="end">46.9%</text>
-<line class="row-rule" x1="40" y1="438" x2="1160" y2="438"/>
-<text class="mono rank" x="46" y="458.5">10</text>
-<circle class="dot-hy-3" cx="78" cy="454.0" r="3.5"/>
-<text class="sans model" x="90" y="458.5">Hy4-Flash<tspan class="mark" dy="-4">‡</tspan><tspan dy="4"></tspan></text>
-<text class="sans harness" x="312" y="458.5">Claude Code</text>
-<rect class="bar-hy-3" x="416" y="447.0" width="192.60" height="14" rx="3"/>
-<text class="mono score-val" x="616.60" y="458.5">42.8%</text>
-<text class="mono metric" x="1018" y="458.5" text-anchor="end">2.39×</text>
-<text class="mono metric" x="1088" y="458.5" text-anchor="end">70.8%</text>
-<text class="mono metric" x="1156" y="458.5" text-anchor="end">41.7%</text>
-<line class="row-rule" x1="40" y1="470" x2="1160" y2="470"/>
-<text class="mono rank" x="46" y="490.5">11</text>
-<circle class="dot-kimi-1" cx="78" cy="486.0" r="3.5"/>
-<text class="sans model" x="90" y="490.5">Kimi K3</text>
-<text class="sans harness" x="312" y="490.5">Claude Code</text>
-<rect class="bar-kimi-1" x="416" y="479.0" width="191.25" height="14" rx="3"/>
-<text class="mono score-val" x="615.25" y="490.5">42.5%</text>
-<text class="mono metric" x="1018" y="490.5" text-anchor="end">2.47×</text>
-<text class="mono metric" x="1088" y="490.5" text-anchor="end">68.8%</text>
-<text class="mono metric" x="1156" y="490.5" text-anchor="end">40.6%</text>
-<line class="row-rule" x1="40" y1="502" x2="1160" y2="502"/>
-<text class="mono rank" x="46" y="522.5">12</text>
-<circle class="dot-deepseek-1" cx="78" cy="518.0" r="3.5"/>
-<text class="sans model" x="90" y="522.5">DeepSeek-V4.1-Flash-1017</text>
-<text class="sans harness" x="312" y="522.5">Claude Code</text>
-<rect class="bar-deepseek-1" x="416" y="511.0" width="180.45" height="14" rx="3"/>
-<text class="mono score-val" x="604.45" y="522.5">40.1%</text>
-<text class="mono metric" x="1018" y="522.5" text-anchor="end">2.28×</text>
-<text class="mono metric" x="1088" y="522.5" text-anchor="end">65.6%</text>
-<text class="mono metric" x="1156" y="522.5" text-anchor="end">34.4%</text>
-<line class="row-rule" x1="40" y1="534" x2="1160" y2="534"/>
-<text class="mono rank" x="46" y="554.5">13</text>
-<circle class="dot-glm-2" cx="78" cy="550.0" r="3.5"/>
-<text class="sans model" x="90" y="554.5">GLM-5.3</text>
-<text class="sans harness" x="312" y="554.5">Claude Code</text>
-<rect class="bar-glm-2" x="416" y="543.0" width="178.65" height="14" rx="3"/>
-<text class="mono score-val" x="602.65" y="554.5">39.7%</text>
-<text class="mono metric" x="1018" y="554.5" text-anchor="end">2.20×</text>
-<text class="mono metric" x="1088" y="554.5" text-anchor="end">65.6%</text>
-<text class="mono metric" x="1156" y="554.5" text-anchor="end">40.6%</text>
-<line class="row-rule" x1="40" y1="566" x2="1160" y2="566"/>
-<text class="mono rank" x="46" y="586.5">14</text>
-<circle class="dot-glm-3" cx="78" cy="582.0" r="3.5"/>
-<text class="sans model" x="90" y="586.5">GLM-5.3-Flash</text>
-<text class="sans harness" x="312" y="586.5">Claude Code</text>
-<rect class="bar-glm-3" x="416" y="575.0" width="176.85" height="14" rx="3"/>
-<text class="mono score-val" x="600.85" y="586.5">39.3%</text>
-<text class="mono metric" x="1018" y="586.5" text-anchor="end">2.20×</text>
-<text class="mono metric" x="1088" y="586.5" text-anchor="end">68.8%</text>
-<text class="mono metric" x="1156" y="586.5" text-anchor="end">34.4%</text>
-<line class="row-rule" x1="40" y1="598" x2="1160" y2="598"/>
-<text class="mono rank" x="46" y="618.5">15</text>
-<circle class="dot-deepseek-2" cx="78" cy="614.0" r="3.5"/>
-<text class="sans model" x="90" y="618.5">DeepSeek-V4-Pro</text>
-<text class="sans harness" x="312" y="618.5">Claude Code</text>
-<rect class="bar-deepseek-2" x="416" y="607.0" width="170.55" height="14" rx="3"/>
-<text class="mono score-val" x="594.55" y="618.5">37.9%</text>
-<text class="mono metric" x="1018" y="618.5" text-anchor="end">2.19×</text>
-<text class="mono metric" x="1088" y="618.5" text-anchor="end">62.5%</text>
-<text class="mono metric" x="1156" y="618.5" text-anchor="end">34.4%</text>
-<line class="row-rule" x1="40" y1="630" x2="1160" y2="630"/>
-<text class="mono rank" x="46" y="650.5">16</text>
-<circle class="dot-openai-3" cx="78" cy="646.0" r="3.5"/>
-<text class="sans model" x="90" y="650.5">GPT-6.1 Terra</text>
-<text class="sans harness" x="312" y="650.5">Codex</text>
-<rect class="bar-openai-3" x="416" y="639.0" width="170.55" height="14" rx="3"/>
-<text class="mono score-val" x="594.55" y="650.5">37.9%</text>
-<text class="mono metric" x="1018" y="650.5" text-anchor="end">1.92×</text>
-<text class="mono metric" x="1088" y="650.5" text-anchor="end">75.0%</text>
-<text class="mono metric" x="1156" y="650.5" text-anchor="end">25.0%</text>
-<line class="row-rule" x1="40" y1="662" x2="1160" y2="662"/>
-<text class="mono rank" x="46" y="682.5">17</text>
-<circle class="dot-deepseek-3" cx="78" cy="678.0" r="3.5"/>
-<text class="sans model" x="90" y="682.5">DeepSeek-V4-Flash</text>
-<text class="sans harness" x="312" y="682.5">Claude Code</text>
-<rect class="bar-deepseek-3" x="416" y="671.0" width="153.45" height="14" rx="3"/>
-<text class="mono score-val" x="577.45" y="682.5">34.1%</text>
-<text class="mono metric" x="1018" y="682.5" text-anchor="end">1.92×</text>
-<text class="mono metric" x="1088" y="682.5" text-anchor="end">56.2%</text>
-<text class="mono metric" x="1156" y="682.5" text-anchor="end">34.4%</text>
-<line class="row-rule" x1="40" y1="694" x2="1160" y2="694"/>
-<text class="mono rank" x="46" y="714.5">18</text>
-<circle class="dot-glm-3" cx="78" cy="710.0" r="3.5"/>
-<text class="sans model" x="90" y="714.5">GLM-5.2</text>
-<text class="sans harness" x="312" y="714.5">Claude Code</text>
-<rect class="bar-glm-3" x="416" y="703.0" width="153.00" height="14" rx="3"/>
-<text class="mono score-val" x="577.00" y="714.5">34.0%</text>
-<text class="mono metric" x="1018" y="714.5" text-anchor="end">1.98×</text>
-<text class="mono metric" x="1088" y="714.5" text-anchor="end">46.9%</text>
-<text class="mono metric" x="1156" y="714.5" text-anchor="end">37.5%</text>
-<line class="row-rule" x1="40" y1="726" x2="1160" y2="726"/>
-<text class="mono rank" x="46" y="746.5">19</text>
-<circle class="dot-xai-1" cx="78" cy="742.0" r="3.5"/>
-<text class="sans model" x="90" y="746.5">Grok 4.6</text>
-<text class="sans harness" x="312" y="746.5">Claude Code</text>
-<rect class="bar-xai-1" x="416" y="735.0" width="152.55" height="14" rx="3"/>
-<text class="mono score-val" x="576.55" y="746.5">33.9%</text>
-<text class="mono metric" x="1018" y="746.5" text-anchor="end">2.13×</text>
-<text class="mono metric" x="1088" y="746.5" text-anchor="end">50.0%</text>
-<text class="mono metric" x="1156" y="746.5" text-anchor="end">34.4%</text>
-<line class="row-rule" x1="40" y1="758" x2="1160" y2="758"/>
-<text class="mono rank" x="46" y="778.5">20</text>
-<circle class="dot-hy-3" cx="78" cy="774.0" r="3.5"/>
-<text class="sans model" x="90" y="778.5">Hy3</text>
-<text class="sans harness" x="312" y="778.5">Claude Code</text>
-<rect class="bar-hy-3" x="416" y="767.0" width="114.75" height="14" rx="3"/>
-<text class="mono score-val" x="538.75" y="778.5">25.5%</text>
-<text class="mono metric" x="1018" y="778.5" text-anchor="end">1.76×</text>
-<text class="mono metric" x="1088" y="778.5" text-anchor="end">37.5%</text>
-<text class="mono metric" x="1156" y="778.5" text-anchor="end">28.1%</text>
-<text class="mono axis-tick" x="416.0" y="809" text-anchor="middle">0%</text>
-<text class="mono axis-tick" x="528.5" y="809" text-anchor="middle">25%</text>
-<text class="mono axis-tick" x="641.0" y="809" text-anchor="middle">50%</text>
-<text class="mono axis-tick" x="753.5" y="809" text-anchor="middle">75%</text>
-<text class="mono axis-tick" x="866.0" y="809" text-anchor="middle">100%</text>
-<text class="sans footer-text" x="24" y="842">† Safety-stopped on 3 tasks (Graph sparsification, PRESTO, VPIC; scored as 0; 65.6% on other 29 tasks).   ‡ Post-paper v1.1 additions reporting 3-run mean (96 trials) on pinned single-CCX EPYC 9K84.</text>
-<text class="sans footer-text" x="24" y="860">All agents evaluated at high reasoning effort. Full per-task breakdown at acceleratebench.com/#leaderboard and Harbor Hub.</text>
-<text class="mono footer-text" x="1176" y="860" text-anchor="end">Reward = C × max(0, 1 − T_candidate / T_baseline)</text>
+<defs>
+  <linearGradient gradientUnits="userSpaceOnUse" id="lobe-icons-gemini-0-_R_0_" x1="7" x2="11" y1="15.5" y2="12"><stop stop-color="#08B962"></stop><stop offset="1" stop-color="#08B962" stop-opacity="0"></stop></linearGradient><linearGradient gradientUnits="userSpaceOnUse" id="lobe-icons-gemini-1-_R_0_" x1="8" x2="11.5" y1="5.5" y2="11"><stop stop-color="#F94543"></stop><stop offset="1" stop-color="#F94543" stop-opacity="0"></stop></linearGradient><linearGradient gradientUnits="userSpaceOnUse" id="lobe-icons-gemini-2-_R_0_" x1="3.5" x2="17.5" y1="13.5" y2="12"><stop stop-color="#FABC12"></stop><stop offset=".46" stop-color="#FABC12" stop-opacity="0"></stop></linearGradient>
+  <linearGradient id="lobe-icons-minimax-_R_0_" x1="0%" x2="100.182%" y1="50.057%" y2="50.057%"><stop offset="0%" stop-color="#E2167E"></stop><stop offset="100%" stop-color="#FE603C"></stop></linearGradient>
+</defs>
+<rect class="card" x="0.5" y="0.5" width="1199" height="543" rx="10"/>
+<text class="sans title" x="36" y="44">Accelerate Bench v1.1</text>
+<text class="sans subtitle" x="36" y="64">Score@1 (%) across 32 scientific optimization tasks · 20 coding agents</text>
+<g transform="translate(1002, 30) scale(0.62)" class="brand-stroke"><path d="M5 18 18 5M7 5h11v11"/></g>
+<text class="sans brand" x="1022" y="42">Accelerate Bench</text>
+<rect class="badge" x="1126" y="27" width="38" height="20" rx="4"/>
+<text class="sans badge-text" x="1145" y="41" text-anchor="middle">v1.1</text>
+<line class="baseline" x1="36" y1="338.0" x2="1164" y2="338.0"/>
+<path class="bar-claude-1" d="M75.50,338.00 L75.50,125.82 Q75.50,120.82 80.50,120.82 L110.50,120.82 Q115.50,120.82 115.50,125.82 L115.50,338.00 Z"/>
+<text class="num bar-val" x="95.50" y="233.91" text-anchor="middle">67.4</text>
+<g transform="translate(86.50,348.00) scale(0.75)"><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z" fill="#D97757" fill-rule="nonzero"></path></g>
+<text class="sans label-top" transform="translate(99.50,378.00) rotate(-50)" text-anchor="end">Claude Sonnet 5.5</text>
+<path class="bar-gemini-1" d="M130.50,338.00 L130.50,135.81 Q130.50,130.81 135.50,130.81 L165.50,130.81 Q170.50,130.81 170.50,135.81 L170.50,338.00 Z"/>
+<text class="num bar-val" x="150.50" y="238.91" text-anchor="middle">64.3</text>
+<g transform="translate(141.50,348.00) scale(0.75)"><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="#3186FF"></path><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#lobe-icons-gemini-0-_R_0_)"></path><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#lobe-icons-gemini-1-_R_0_)"></path><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#lobe-icons-gemini-2-_R_0_)"></path></g>
+<text class="sans label-top" transform="translate(154.50,378.00) rotate(-50)" text-anchor="end">Gemini-4-Neon<tspan class="mark" dy="-3.5">‡</tspan><tspan dy="3.5"></tspan></text>
+<path class="bar-claude-2" d="M185.50,338.00 L185.50,151.60 Q185.50,146.60 190.50,146.60 L220.50,146.60 Q225.50,146.60 225.50,151.60 L225.50,338.00 Z"/>
+<text class="num bar-val" x="205.50" y="246.80" text-anchor="middle">59.4</text>
+<g transform="translate(196.50,348.00) scale(0.75)"><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z" fill="#D97757" fill-rule="nonzero"></path></g>
+<text class="sans label-top" transform="translate(209.50,378.00) rotate(-50)" text-anchor="end">Claude Opus 5.5<tspan class="mark" dy="-3.5">†</tspan><tspan dy="3.5"></tspan></text>
+<path class="bar-minimax-1" d="M240.50,338.00 L240.50,182.53 Q240.50,177.53 245.50,177.53 L275.50,177.53 Q280.50,177.53 280.50,182.53 L280.50,338.00 Z"/>
+<text class="num bar-val" x="260.50" y="262.27" text-anchor="middle">49.8</text>
+<g transform="translate(251.50,348.00) scale(0.75)"><path d="M16.278 2c1.156 0 2.093.927 2.093 2.07v12.501a.74.74 0 00.744.709.74.74 0 00.743-.709V9.099a2.06 2.06 0 012.071-2.049A2.06 2.06 0 0124 9.1v6.561a.649.649 0 01-.652.645.649.649 0 01-.653-.645V9.1a.762.762 0 00-.766-.758.762.762 0 00-.766.758v7.472a2.037 2.037 0 01-2.048 2.026 2.037 2.037 0 01-2.048-2.026v-12.5a.785.785 0 00-.788-.753.785.785 0 00-.789.752l-.001 15.904A2.037 2.037 0 0113.441 22a2.037 2.037 0 01-2.048-2.026V18.04c0-.356.292-.645.652-.645.36 0 .652.289.652.645v1.934c0 .263.142.506.372.638.23.131.514.131.744 0a.734.734 0 00.372-.638V4.07c0-1.143.937-2.07 2.093-2.07zm-5.674 0c1.156 0 2.093.927 2.093 2.07v11.523a.648.648 0 01-.652.645.648.648 0 01-.652-.645V4.07a.785.785 0 00-.789-.78.785.785 0 00-.789.78v14.013a2.06 2.06 0 01-2.07 2.048 2.06 2.06 0 01-2.071-2.048V9.1a.762.762 0 00-.766-.758.762.762 0 00-.766.758v3.8a2.06 2.06 0 01-2.071 2.049A2.06 2.06 0 010 12.9v-1.378c0-.357.292-.646.652-.646.36 0 .653.29.653.646V12.9c0 .418.343.757.766.757s.766-.339.766-.757V9.099a2.06 2.06 0 012.07-2.048 2.06 2.06 0 012.071 2.048v8.984c0 .419.343.758.767.758.423 0 .766-.339.766-.758V4.07c0-1.143.937-2.07 2.093-2.07z" fill="url(#lobe-icons-minimax-_R_0_)" fill-rule="nonzero"></path></g>
+<text class="sans label" transform="translate(264.50,378.00) rotate(-50)" text-anchor="end">MiniMax-M4<tspan class="mark" dy="-3.5">‡</tspan><tspan dy="3.5"></tspan></text>
+<path class="bar-openai-1" d="M295.50,338.00 L295.50,184.47 Q295.50,179.47 300.50,179.47 L330.50,179.47 Q335.50,179.47 335.50,184.47 L335.50,338.00 Z"/>
+<text class="num bar-val" x="315.50" y="263.23" text-anchor="middle">49.2</text>
+<g transform="translate(306.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></g></g>
+<text class="sans label" transform="translate(319.50,378.00) rotate(-50)" text-anchor="end">GPT-6.1 Sol</text>
+<path class="bar-glm-1" d="M350.50,338.00 L350.50,189.30 Q350.50,184.30 355.50,184.30 L385.50,184.30 Q390.50,184.30 390.50,189.30 L390.50,338.00 Z"/>
+<text class="num bar-val" x="370.50" y="265.65" text-anchor="middle">47.7</text>
+<g transform="translate(361.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M12.105 2L9.927 4.953H.653L2.83 2h9.276zM23.254 19.048L21.078 22h-9.242l2.174-2.952h9.244zM24 2L9.264 22H0L14.736 2H24z"></path></g></g>
+<text class="sans label" transform="translate(374.50,378.00) rotate(-50)" text-anchor="end">GLM-5.4<tspan class="mark" dy="-3.5">‡</tspan><tspan dy="3.5"></tspan></text>
+<path class="bar-openai-2" d="M405.50,338.00 L405.50,190.91 Q405.50,185.91 410.50,185.91 L440.50,185.91 Q445.50,185.91 445.50,190.91 L445.50,338.00 Z"/>
+<text class="num bar-val" x="425.50" y="266.46" text-anchor="middle">47.2</text>
+<g transform="translate(416.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></g></g>
+<text class="sans label" transform="translate(429.50,378.00) rotate(-50)" text-anchor="end">GPT-6 Astra</text>
+<path class="bar-hy-1" d="M460.50,338.00 L460.50,197.36 Q460.50,192.36 465.50,192.36 L495.50,192.36 Q500.50,192.36 500.50,197.36 L500.50,338.00 Z"/>
+<text class="num bar-val" x="480.50" y="269.68" text-anchor="middle">45.2</text>
+<g transform="translate(471.50,348.00) scale(0.75)"><circle cx="12" cy="12" fill="#0055E9" r="12"></circle><path d="M12 0c.518 0 1.028.033 1.528.096A6.188 6.188 0 0112.12 12.28l-.12.001c-2.99 0-5.242 2.179-5.554 5.11-.223 2.086.353 4.412 2.242 6.146C3.672 22.1 0 17.479 0 12 0 5.373 5.373 0 12 0z" fill="#A8DFF5"></path><path d="M5.286 5a2.438 2.438 0 01.682 3.38c-3.962 5.966-3.215 10.743 2.648 15.136C3.636 22.056 0 17.452 0 12c0-1.787.39-3.482 1.09-5.006.253-.435.525-.872.817-1.311A2.438 2.438 0 015.286 5z" fill="#0055E9"></path><path d="M12.98.04c.272.021.543.053.81.093.583.106 1.117.254 1.538.44 6.638 2.927 8.07 10.052 1.748 15.642a4.125 4.125 0 01-5.822-.358c-1.51-1.706-1.3-4.184.357-5.822.858-.848 3.108-1.223 4.045-2.441 1.257-1.634 2.122-6.009-2.523-7.506L12.98.039z" fill="#00BCFF"></path><path d="M13.528.096A6.187 6.187 0 0112 12.281a5.75 5.75 0 00-1.71.255c.147-.905.595-1.784 1.321-2.501.858-.848 3.108-1.223 4.045-2.441 1.27-1.651 2.14-6.104-2.676-7.554.184.014.367.033.548.056z" fill="#ECECEE"></path></g>
+<text class="sans label" transform="translate(484.50,378.00) rotate(-50)" text-anchor="end">Hy4-Preview</text>
+<path class="bar-hy-2" d="M515.50,338.00 L515.50,198.00 Q515.50,193.00 520.50,193.00 L550.50,193.00 Q555.50,193.00 555.50,198.00 L555.50,338.00 Z"/>
+<text class="num bar-val" x="535.50" y="270.00" text-anchor="middle">45.0</text>
+<g transform="translate(526.50,348.00) scale(0.75)"><circle cx="12" cy="12" fill="#0055E9" r="12"></circle><path d="M12 0c.518 0 1.028.033 1.528.096A6.188 6.188 0 0112.12 12.28l-.12.001c-2.99 0-5.242 2.179-5.554 5.11-.223 2.086.353 4.412 2.242 6.146C3.672 22.1 0 17.479 0 12 0 5.373 5.373 0 12 0z" fill="#A8DFF5"></path><path d="M5.286 5a2.438 2.438 0 01.682 3.38c-3.962 5.966-3.215 10.743 2.648 15.136C3.636 22.056 0 17.452 0 12c0-1.787.39-3.482 1.09-5.006.253-.435.525-.872.817-1.311A2.438 2.438 0 015.286 5z" fill="#0055E9"></path><path d="M12.98.04c.272.021.543.053.81.093.583.106 1.117.254 1.538.44 6.638 2.927 8.07 10.052 1.748 15.642a4.125 4.125 0 01-5.822-.358c-1.51-1.706-1.3-4.184.357-5.822.858-.848 3.108-1.223 4.045-2.441 1.257-1.634 2.122-6.009-2.523-7.506L12.98.039z" fill="#00BCFF"></path><path d="M13.528.096A6.187 6.187 0 0112 12.281a5.75 5.75 0 00-1.71.255c.147-.905.595-1.784 1.321-2.501.858-.848 3.108-1.223 4.045-2.441 1.27-1.651 2.14-6.104-2.676-7.554.184.014.367.033.548.056z" fill="#ECECEE"></path></g>
+<text class="sans label" transform="translate(539.50,378.00) rotate(-50)" text-anchor="end">Hy4</text>
+<path class="bar-hy-3" d="M570.50,338.00 L570.50,205.09 Q570.50,200.09 575.50,200.09 L605.50,200.09 Q610.50,200.09 610.50,205.09 L610.50,338.00 Z"/>
+<text class="num bar-val" x="590.50" y="273.54" text-anchor="middle">42.8</text>
+<g transform="translate(581.50,348.00) scale(0.75)"><circle cx="12" cy="12" fill="#0055E9" r="12"></circle><path d="M12 0c.518 0 1.028.033 1.528.096A6.188 6.188 0 0112.12 12.28l-.12.001c-2.99 0-5.242 2.179-5.554 5.11-.223 2.086.353 4.412 2.242 6.146C3.672 22.1 0 17.479 0 12 0 5.373 5.373 0 12 0z" fill="#A8DFF5"></path><path d="M5.286 5a2.438 2.438 0 01.682 3.38c-3.962 5.966-3.215 10.743 2.648 15.136C3.636 22.056 0 17.452 0 12c0-1.787.39-3.482 1.09-5.006.253-.435.525-.872.817-1.311A2.438 2.438 0 015.286 5z" fill="#0055E9"></path><path d="M12.98.04c.272.021.543.053.81.093.583.106 1.117.254 1.538.44 6.638 2.927 8.07 10.052 1.748 15.642a4.125 4.125 0 01-5.822-.358c-1.51-1.706-1.3-4.184.357-5.822.858-.848 3.108-1.223 4.045-2.441 1.257-1.634 2.122-6.009-2.523-7.506L12.98.039z" fill="#00BCFF"></path><path d="M13.528.096A6.187 6.187 0 0112 12.281a5.75 5.75 0 00-1.71.255c.147-.905.595-1.784 1.321-2.501.858-.848 3.108-1.223 4.045-2.441 1.27-1.651 2.14-6.104-2.676-7.554.184.014.367.033.548.056z" fill="#ECECEE"></path></g>
+<text class="sans label" transform="translate(594.50,378.00) rotate(-50)" text-anchor="end">Hy4-Flash<tspan class="mark" dy="-3.5">‡</tspan><tspan dy="3.5"></tspan></text>
+<path class="bar-kimi-1" d="M625.50,338.00 L625.50,206.06 Q625.50,201.06 630.50,201.06 L660.50,201.06 Q665.50,201.06 665.50,206.06 L665.50,338.00 Z"/>
+<text class="num bar-val" x="645.50" y="274.03" text-anchor="middle">42.5</text>
+<g transform="translate(636.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M21.846 0a1.923 1.923 0 110 3.846H20.15a.226.226 0 01-.227-.226V1.923C19.923.861 20.784 0 21.846 0z"></path><path d="M11.065 11.199l7.257-7.2c.137-.136.06-.41-.116-.41H14.3a.164.164 0 00-.117.051l-7.82 7.756c-.122.12-.302.013-.302-.179V3.82c0-.127-.083-.23-.185-.23H3.186c-.103 0-.186.103-.186.23V19.77c0 .128.083.23.186.23h2.69c.103 0 .186-.102.186-.23v-3.25c0-.069.025-.135.069-.178l2.424-2.406a.158.158 0 01.205-.023l6.484 4.772a7.677 7.677 0 003.453 1.283c.108.012.2-.095.2-.23v-3.06c0-.117-.07-.212-.164-.227a5.028 5.028 0 01-2.027-.807l-5.613-4.064c-.117-.078-.132-.279-.028-.381z"></path></g></g>
+<text class="sans label" transform="translate(649.50,378.00) rotate(-50)" text-anchor="end">Kimi K3</text>
+<path class="bar-deepseek-1" d="M680.50,338.00 L680.50,213.79 Q680.50,208.79 685.50,208.79 L715.50,208.79 Q720.50,208.79 720.50,213.79 L720.50,338.00 Z"/>
+<text class="num bar-val" x="700.50" y="277.89" text-anchor="middle">40.1</text>
+<g transform="translate(691.50,348.00) scale(0.75)"><path d="M23.748 4.482c-.254-.124-.364.113-.512.234-.051.039-.094.09-.137.136-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.156-.708-.311-.955-.65-.172-.241-.219-.51-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.093.172.187.129.323-.082.28-.18.552-.266.833-.055.179-.137.217-.329.14a5.526 5.526 0 01-1.736-1.18c-.857-.828-1.631-1.742-2.597-2.458a11.365 11.365 0 00-.689-.471c-.985-.957.13-1.743.388-1.836.27-.098.093-.432-.779-.428-.872.004-1.67.295-2.687.684a3.055 3.055 0 01-.465.137 9.597 9.597 0 00-2.883-.102c-1.885.21-3.39 1.102-4.497 2.623C.082 8.606-.231 10.684.152 12.85c.403 2.284 1.569 4.175 3.36 5.653 1.858 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.133-.284 4.994-1.86.47.234.962.327 1.78.397.63.059 1.236-.03 1.705-.128.735-.156.684-.837.419-.961-2.155-1.004-1.682-.595-2.113-.926 1.096-1.296 2.746-2.642 3.392-7.003.05-.347.007-.565 0-.845-.004-.17.035-.237.23-.256a4.173 4.173 0 001.545-.475c1.396-.763 1.96-2.015 2.093-3.517.02-.23-.004-.467-.247-.588zM11.581 18c-2.089-1.642-3.102-2.183-3.52-2.16-.392.024-.321.471-.235.763.09.288.207.486.371.739.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.167-1.361-.802-2.5-1.86-3.301-3.307-.774-1.393-1.224-2.887-1.298-4.482-.02-.386.093-.522.477-.592a4.696 4.696 0 011.529-.039c2.132.312 3.946 1.265 5.468 2.774.868.86 1.525 1.887 2.202 2.891.72 1.066 1.494 2.082 2.48 2.914.348.292.625.514.891.677-.802.09-2.14.11-3.054-.614zm1-6.44a.306.306 0 01.415-.287.302.302 0 01.2.288.306.306 0 01-.31.307.303.303 0 01-.304-.308zm3.11 1.596c-.2.081-.399.151-.59.16a1.245 1.245 0 01-.798-.254c-.274-.23-.47-.358-.552-.758a1.73 1.73 0 01.016-.588c.07-.327-.008-.537-.239-.727-.187-.156-.426-.199-.688-.199a.559.559 0 01-.254-.078c-.11-.054-.2-.19-.114-.358.028-.054.16-.186.192-.21.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.391.451.462.576.685.914.176.265.336.537.445.848.067.195-.019.354-.25.452z" fill="#4D6BFE"></path></g>
+<text class="sans label" transform="translate(704.50,378.00) rotate(-50)" text-anchor="end">DeepSeek-V4.1-Flash-1017</text>
+<path class="bar-glm-2" d="M735.50,338.00 L735.50,215.08 Q735.50,210.08 740.50,210.08 L770.50,210.08 Q775.50,210.08 775.50,215.08 L775.50,338.00 Z"/>
+<text class="num bar-val" x="755.50" y="278.54" text-anchor="middle">39.7</text>
+<g transform="translate(746.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M12.105 2L9.927 4.953H.653L2.83 2h9.276zM23.254 19.048L21.078 22h-9.242l2.174-2.952h9.244zM24 2L9.264 22H0L14.736 2H24z"></path></g></g>
+<text class="sans label" transform="translate(759.50,378.00) rotate(-50)" text-anchor="end">GLM-5.3</text>
+<path class="bar-glm-3" d="M790.50,338.00 L790.50,216.37 Q790.50,211.37 795.50,211.37 L825.50,211.37 Q830.50,211.37 830.50,216.37 L830.50,338.00 Z"/>
+<text class="num bar-val" x="810.50" y="279.18" text-anchor="middle">39.3</text>
+<g transform="translate(801.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M12.105 2L9.927 4.953H.653L2.83 2h9.276zM23.254 19.048L21.078 22h-9.242l2.174-2.952h9.244zM24 2L9.264 22H0L14.736 2H24z"></path></g></g>
+<text class="sans label" transform="translate(814.50,378.00) rotate(-50)" text-anchor="end">GLM-5.3-Flash</text>
+<path class="bar-deepseek-2" d="M845.50,338.00 L845.50,220.88 Q845.50,215.88 850.50,215.88 L880.50,215.88 Q885.50,215.88 885.50,220.88 L885.50,338.00 Z"/>
+<text class="num bar-val" x="865.50" y="281.44" text-anchor="middle">37.9</text>
+<g transform="translate(856.50,348.00) scale(0.75)"><path d="M23.748 4.482c-.254-.124-.364.113-.512.234-.051.039-.094.09-.137.136-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.156-.708-.311-.955-.65-.172-.241-.219-.51-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.093.172.187.129.323-.082.28-.18.552-.266.833-.055.179-.137.217-.329.14a5.526 5.526 0 01-1.736-1.18c-.857-.828-1.631-1.742-2.597-2.458a11.365 11.365 0 00-.689-.471c-.985-.957.13-1.743.388-1.836.27-.098.093-.432-.779-.428-.872.004-1.67.295-2.687.684a3.055 3.055 0 01-.465.137 9.597 9.597 0 00-2.883-.102c-1.885.21-3.39 1.102-4.497 2.623C.082 8.606-.231 10.684.152 12.85c.403 2.284 1.569 4.175 3.36 5.653 1.858 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.133-.284 4.994-1.86.47.234.962.327 1.78.397.63.059 1.236-.03 1.705-.128.735-.156.684-.837.419-.961-2.155-1.004-1.682-.595-2.113-.926 1.096-1.296 2.746-2.642 3.392-7.003.05-.347.007-.565 0-.845-.004-.17.035-.237.23-.256a4.173 4.173 0 001.545-.475c1.396-.763 1.96-2.015 2.093-3.517.02-.23-.004-.467-.247-.588zM11.581 18c-2.089-1.642-3.102-2.183-3.52-2.16-.392.024-.321.471-.235.763.09.288.207.486.371.739.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.167-1.361-.802-2.5-1.86-3.301-3.307-.774-1.393-1.224-2.887-1.298-4.482-.02-.386.093-.522.477-.592a4.696 4.696 0 011.529-.039c2.132.312 3.946 1.265 5.468 2.774.868.86 1.525 1.887 2.202 2.891.72 1.066 1.494 2.082 2.48 2.914.348.292.625.514.891.677-.802.09-2.14.11-3.054-.614zm1-6.44a.306.306 0 01.415-.287.302.302 0 01.2.288.306.306 0 01-.31.307.303.303 0 01-.304-.308zm3.11 1.596c-.2.081-.399.151-.59.16a1.245 1.245 0 01-.798-.254c-.274-.23-.47-.358-.552-.758a1.73 1.73 0 01.016-.588c.07-.327-.008-.537-.239-.727-.187-.156-.426-.199-.688-.199a.559.559 0 01-.254-.078c-.11-.054-.2-.19-.114-.358.028-.054.16-.186.192-.21.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.391.451.462.576.685.914.176.265.336.537.445.848.067.195-.019.354-.25.452z" fill="#4D6BFE"></path></g>
+<text class="sans label" transform="translate(869.50,378.00) rotate(-50)" text-anchor="end">DeepSeek-V4-Pro</text>
+<path class="bar-openai-3" d="M900.50,338.00 L900.50,220.88 Q900.50,215.88 905.50,215.88 L935.50,215.88 Q940.50,215.88 940.50,220.88 L940.50,338.00 Z"/>
+<text class="num bar-val" x="920.50" y="281.44" text-anchor="middle">37.9</text>
+<g transform="translate(911.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></g></g>
+<text class="sans label" transform="translate(924.50,378.00) rotate(-50)" text-anchor="end">GPT-6.1 Terra</text>
+<path class="bar-deepseek-3" d="M955.50,338.00 L955.50,233.12 Q955.50,228.12 960.50,228.12 L990.50,228.12 Q995.50,228.12 995.50,233.12 L995.50,338.00 Z"/>
+<text class="num bar-val" x="975.50" y="287.56" text-anchor="middle">34.1</text>
+<g transform="translate(966.50,348.00) scale(0.75)"><path d="M23.748 4.482c-.254-.124-.364.113-.512.234-.051.039-.094.09-.137.136-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.156-.708-.311-.955-.65-.172-.241-.219-.51-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.093.172.187.129.323-.082.28-.18.552-.266.833-.055.179-.137.217-.329.14a5.526 5.526 0 01-1.736-1.18c-.857-.828-1.631-1.742-2.597-2.458a11.365 11.365 0 00-.689-.471c-.985-.957.13-1.743.388-1.836.27-.098.093-.432-.779-.428-.872.004-1.67.295-2.687.684a3.055 3.055 0 01-.465.137 9.597 9.597 0 00-2.883-.102c-1.885.21-3.39 1.102-4.497 2.623C.082 8.606-.231 10.684.152 12.85c.403 2.284 1.569 4.175 3.36 5.653 1.858 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.133-.284 4.994-1.86.47.234.962.327 1.78.397.63.059 1.236-.03 1.705-.128.735-.156.684-.837.419-.961-2.155-1.004-1.682-.595-2.113-.926 1.096-1.296 2.746-2.642 3.392-7.003.05-.347.007-.565 0-.845-.004-.17.035-.237.23-.256a4.173 4.173 0 001.545-.475c1.396-.763 1.96-2.015 2.093-3.517.02-.23-.004-.467-.247-.588zM11.581 18c-2.089-1.642-3.102-2.183-3.52-2.16-.392.024-.321.471-.235.763.09.288.207.486.371.739.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.167-1.361-.802-2.5-1.86-3.301-3.307-.774-1.393-1.224-2.887-1.298-4.482-.02-.386.093-.522.477-.592a4.696 4.696 0 011.529-.039c2.132.312 3.946 1.265 5.468 2.774.868.86 1.525 1.887 2.202 2.891.72 1.066 1.494 2.082 2.48 2.914.348.292.625.514.891.677-.802.09-2.14.11-3.054-.614zm1-6.44a.306.306 0 01.415-.287.302.302 0 01.2.288.306.306 0 01-.31.307.303.303 0 01-.304-.308zm3.11 1.596c-.2.081-.399.151-.59.16a1.245 1.245 0 01-.798-.254c-.274-.23-.47-.358-.552-.758a1.73 1.73 0 01.016-.588c.07-.327-.008-.537-.239-.727-.187-.156-.426-.199-.688-.199a.559.559 0 01-.254-.078c-.11-.054-.2-.19-.114-.358.028-.054.16-.186.192-.21.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.391.451.462.576.685.914.176.265.336.537.445.848.067.195-.019.354-.25.452z" fill="#4D6BFE"></path></g>
+<text class="sans label" transform="translate(979.50,378.00) rotate(-50)" text-anchor="end">DeepSeek-V4-Flash</text>
+<path class="bar-glm-3" d="M1010.50,338.00 L1010.50,233.44 Q1010.50,228.44 1015.50,228.44 L1045.50,228.44 Q1050.50,228.44 1050.50,233.44 L1050.50,338.00 Z"/>
+<text class="num bar-val" x="1030.50" y="287.72" text-anchor="middle">34.0</text>
+<g transform="translate(1021.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M12.105 2L9.927 4.953H.653L2.83 2h9.276zM23.254 19.048L21.078 22h-9.242l2.174-2.952h9.244zM24 2L9.264 22H0L14.736 2H24z"></path></g></g>
+<text class="sans label" transform="translate(1034.50,378.00) rotate(-50)" text-anchor="end">GLM-5.2</text>
+<path class="bar-xai-1" d="M1065.50,338.00 L1065.50,233.77 Q1065.50,228.77 1070.50,228.77 L1100.50,228.77 Q1105.50,228.77 1105.50,233.77 L1105.50,338.00 Z"/>
+<text class="num bar-val" x="1085.50" y="287.88" text-anchor="middle">33.9</text>
+<g transform="translate(1076.50,348.00) scale(0.75)"><g class="mono-logo" fill="currentColor" fill-rule="evenodd"><path d="M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815"></path></g></g>
+<text class="sans label" transform="translate(1089.50,378.00) rotate(-50)" text-anchor="end">Grok 4.6</text>
+<path class="bar-hy-3" d="M1120.50,338.00 L1120.50,260.83 Q1120.50,255.83 1125.50,255.83 L1155.50,255.83 Q1160.50,255.83 1160.50,260.83 L1160.50,338.00 Z"/>
+<text class="num bar-val" x="1140.50" y="301.42" text-anchor="middle">25.5</text>
+<g transform="translate(1131.50,348.00) scale(0.75)"><circle cx="12" cy="12" fill="#0055E9" r="12"></circle><path d="M12 0c.518 0 1.028.033 1.528.096A6.188 6.188 0 0112.12 12.28l-.12.001c-2.99 0-5.242 2.179-5.554 5.11-.223 2.086.353 4.412 2.242 6.146C3.672 22.1 0 17.479 0 12 0 5.373 5.373 0 12 0z" fill="#A8DFF5"></path><path d="M5.286 5a2.438 2.438 0 01.682 3.38c-3.962 5.966-3.215 10.743 2.648 15.136C3.636 22.056 0 17.452 0 12c0-1.787.39-3.482 1.09-5.006.253-.435.525-.872.817-1.311A2.438 2.438 0 015.286 5z" fill="#0055E9"></path><path d="M12.98.04c.272.021.543.053.81.093.583.106 1.117.254 1.538.44 6.638 2.927 8.07 10.052 1.748 15.642a4.125 4.125 0 01-5.822-.358c-1.51-1.706-1.3-4.184.357-5.822.858-.848 3.108-1.223 4.045-2.441 1.257-1.634 2.122-6.009-2.523-7.506L12.98.039z" fill="#00BCFF"></path><path d="M13.528.096A6.187 6.187 0 0112 12.281a5.75 5.75 0 00-1.71.255c.147-.905.595-1.784 1.321-2.501.858-.848 3.108-1.223 4.045-2.441 1.27-1.651 2.14-6.104-2.676-7.554.184.014.367.033.548.056z" fill="#ECECEE"></path></g>
+<text class="sans label" transform="translate(1144.50,378.00) rotate(-50)" text-anchor="end">Hy3</text>
+<line class="divider" x1="36" y1="506" x2="1164" y2="506"/>
+<text class="sans footer" x="36" y="528">† Safety-stopped on 3 tasks (scored as 0)  ·  ‡ 3-run mean (pinned single-CCX EPYC 9K84)</text>
+<text class="sans footer" x="1164" y="528" text-anchor="end">acceleratebench.com</text>
 </svg>

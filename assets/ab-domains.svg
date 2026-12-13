@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 624" width="1200" height="624" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Accelerate Bench v1.1: 32 tasks across 8 scientific domains">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Accelerate Bench v1.1: 32 scientific optimization tasks across 8 domains">
 <style>
-  /* Hy Design theme-default tokens: --surface/#FAFAFA, --card/#FFFFFF, --secondary/#F5F5F5, --border/#EBEBEB, --foreground/#0F0F0F, --muted-foreground/#606060, --foreground-tertiary/#909090, --chart-1..8 and -block */
+  /* Hy Design theme-default tokens */
   .sans { font-family: "Inter", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "DejaVu Sans", sans-serif; }
-  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; }
-  .canvas-bg { fill: #FAFAFA; stroke: #EBEBEB; stroke-width: 1; }
+  .num { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
   .card { fill: #FFFFFF; stroke: #EBEBEB; stroke-width: 1; }
-  .chip { fill: #FAFAFA; stroke: #EBEBEB; stroke-width: 1; }
   .badge { fill: #F5F5F5; }
+  .badge-text { fill: #606060; font-size: 11.5px; font-weight: 500; }
   .title { fill: #0F0F0F; font-size: 18px; font-weight: 600; }
   .subtitle { fill: #606060; font-size: 12px; font-weight: 400; }
-  .badge-text { fill: #606060; font-size: 12px; font-weight: 500; }
-  .card-title { fill: #0F0F0F; font-size: 14px; font-weight: 600; }
-  .count-text { fill: #606060; font-size: 12px; font-weight: 500; }
-  .task-name { fill: #0F0F0F; font-size: 13px; font-weight: 400; }
-  .task-spec { fill: #909090; font-size: 11px; font-weight: 400; }
-  .footer-text { fill: #909090; font-size: 11.5px; font-weight: 400; }
+  .donut-num { fill: #0F0F0F; font-size: 38px; font-weight: 600; }
+  .donut-sub { fill: #606060; font-size: 12px; font-weight: 400; }
+  .domain { fill: #0F0F0F; font-size: 13px; font-weight: 500; }
+  .track { fill: #F5F5F5; }
+  .cnt { fill: #0F0F0F; font-size: 13px; font-weight: 600; }
+  .pct { fill: #909090; font-size: 11.5px; font-weight: 400; }
+  .divider { stroke: #EBEBEB; stroke-width: 1; }
   .icon-stroke { fill: none; stroke: #606060; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
   .icon-fill { fill: #FFFFFF; stroke: #606060; stroke-width: 1.75; }
   .c1-dot { fill: #2D68FF; } .c1-bar { fill: #6C95FF; }
@@ -26,15 +26,14 @@
   .c7-dot { fill: #FA938E; } .c7-bar { fill: #FCB3B0; }
   .c8-dot { fill: #87D8C4; } .c8-bar { fill: #ABE4D6; }
   @media (prefers-color-scheme: dark) {
-    .canvas-bg { fill: #0F0F0F; stroke: #303030; }
-    .card { fill: #1C1C1C; stroke: #303030; }
-    .chip { fill: #141414; stroke: #303030; }
-    .badge { fill: #2A2A2A; }
-    .title, .card-title, .task-name { fill: #F2F2F2; }
-    .subtitle, .badge-text, .count-text { fill: #AAAAAA; }
-    .task-spec, .footer-text { fill: #707070; }
+    .card { fill: #161616; stroke: #2E2E2E; }
+    .badge, .track { fill: #262626; }
+    .title, .donut-num, .domain, .cnt { fill: #F2F2F2; }
+    .subtitle, .badge-text, .donut-sub { fill: #AAAAAA; }
+    .pct { fill: #707070; }
+    .divider { stroke: #2E2E2E; }
     .icon-stroke { stroke: #AAAAAA; }
-    .icon-fill { fill: #1C1C1C; stroke: #AAAAAA; }
+    .icon-fill { fill: #161616; stroke: #AAAAAA; }
     .c1-bar { fill: #2851BB; }
     .c2-bar { fill: #088BBB; }
     .c3-bar { fill: #859BB1; }
@@ -45,186 +44,78 @@
     .c8-bar { fill: #67A092; }
   }
 </style>
-<rect class="canvas-bg" x="0.5" y="0.5" width="1199" height="623" rx="8"/>
-<text class="sans title" x="24" y="42">Accelerate Bench v1.1</text>
-<text class="sans subtitle" x="24" y="62">32 whole-application scientific computing optimization tasks across 8 domains · 8h budget · separate private verifier</text>
-<rect class="badge" x="1110" y="26" width="66" height="22" rx="4"/>
-<text class="sans badge-text" x="1143.0" y="41" text-anchor="middle">v1.1-rc2</text>
-<rect class="badge" x="1026" y="26" width="76" height="22" rx="4"/>
-<text class="sans badge-text" x="1064.0" y="41" text-anchor="middle">8 domains</text>
-<rect class="badge" x="954" y="26" width="64" height="22" rx="4"/>
-<text class="sans badge-text" x="986.0" y="41" text-anchor="middle">32 tasks</text>
-<defs><clipPath id="dist-bar-clip"><rect x="24" y="80" width="1152" height="8" rx="4"/></clipPath></defs>
-<g clip-path="url(#dist-bar-clip)">
-  <rect class="c1-bar" x="24.00" y="80" width="247.41" height="8"/>
-  <rect class="c2-bar" x="274.41" y="80" width="212.06" height="8"/>
-  <rect class="c3-bar" x="489.47" y="80" width="176.72" height="8"/>
-  <rect class="c4-bar" x="669.19" y="80" width="141.38" height="8"/>
-  <rect class="c5-bar" x="813.56" y="80" width="141.38" height="8"/>
-  <rect class="c6-bar" x="957.94" y="80" width="70.69" height="8"/>
-  <rect class="c7-bar" x="1031.62" y="80" width="70.69" height="8"/>
-  <rect class="c8-bar" x="1105.31" y="80" width="70.69" height="8"/>
-</g>
-<g data-domain="Fluids &amp; atmosphere" data-count="7">
-  <rect class="card" x="24" y="106" width="570" height="200" rx="8"/>
-  <g transform="translate(40,120) scale(0.6667)" class="icon-stroke"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></g>
-  <circle class="c1-dot" cx="63" cy="128" r="3.5"/>
-  <text class="sans card-title" x="73" y="133">Fluids &amp; atmosphere</text>
-  <rect class="badge" x="554" y="118" width="24" height="20" rx="4"/>
-  <text class="mono count-text" x="566.0" y="132" text-anchor="middle">7</text>
-  <rect class="chip" x="40.0" y="152" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="50.0" y="171.5">Fluidity</text>
-  <text class="mono task-spec" x="295.0" y="171" text-anchor="end">4c · 8G</text>
-  <rect class="chip" x="313.0" y="152" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="323.0" y="171.5">ICON</text>
-  <text class="mono task-spec" x="568.0" y="171" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="40.0" y="188" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="50.0" y="207.5">MPAS-A</text>
-  <text class="mono task-spec" x="295.0" y="207" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="313.0" y="188" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="323.0" y="207.5">NEMO</text>
-  <text class="mono task-spec" x="568.0" y="207" text-anchor="end">4c · 8G</text>
-  <rect class="chip" x="40.0" y="224" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="50.0" y="243.5">OpenFOAM</text>
-  <text class="mono task-spec" x="295.0" y="243" text-anchor="end">4c · 8G</text>
-  <rect class="chip" x="313.0" y="224" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="323.0" y="243.5">Palabos</text>
-  <text class="mono task-spec" x="568.0" y="243" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="40.0" y="260" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="50.0" y="279.5">SU2</text>
-  <text class="mono task-spec" x="295.0" y="279" text-anchor="end">4c · 8G</text>
-</g>
-<g data-domain="Bioinformatics" data-count="4">
-  <rect class="card" x="24" y="318" width="570" height="128" rx="8"/>
-  <g transform="translate(40,332) scale(0.6667)" class="icon-stroke"><path d="M4 3c0 4.5 16 4.5 16 9s-16 4.5-16 9"/><path d="M20 3c0 4.5-16 4.5-16 9s16 4.5 16 9"/><line x1="7" y1="6.5" x2="17" y2="6.5"/><line x1="7" y1="17.5" x2="17" y2="17.5"/></g>
-  <circle class="c5-dot" cx="63" cy="340" r="3.5"/>
-  <text class="sans card-title" x="73" y="345">Bioinformatics</text>
-  <rect class="badge" x="554" y="330" width="24" height="20" rx="4"/>
-  <text class="mono count-text" x="566.0" y="344" text-anchor="middle">4</text>
-  <rect class="chip" x="40.0" y="364" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="50.0" y="383.5">ABySS</text>
-  <text class="mono task-spec" x="295.0" y="383" text-anchor="end">4c · 8G</text>
-  <rect class="chip" x="313.0" y="364" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="323.0" y="383.5">MHM2</text>
-  <text class="mono task-spec" x="568.0" y="383" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="40.0" y="400" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="50.0" y="419.5">MrBayes</text>
-  <text class="mono task-spec" x="295.0" y="419" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="313.0" y="400" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="323.0" y="419.5">wtdbg2</text>
-  <text class="mono task-spec" x="568.0" y="419" text-anchor="end">4c · 8G</text>
-</g>
-<g data-domain="Numerics &amp; graphs" data-count="6">
-  <rect class="card" x="606" y="106" width="570" height="164" rx="8"/>
-  <g transform="translate(622,120) scale(0.6667)" class="icon-stroke"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><line x1="8.2" y1="10.8" x2="15.8" y2="6.2"/><line x1="8.2" y1="13.2" x2="15.8" y2="17.8"/></g>
-  <circle class="c2-dot" cx="645" cy="128" r="3.5"/>
-  <text class="sans card-title" x="655" y="133">Numerics &amp; graphs</text>
-  <rect class="badge" x="1136" y="118" width="24" height="20" rx="4"/>
-  <text class="mono count-text" x="1148.0" y="132" text-anchor="middle">6</text>
-  <rect class="chip" x="622.0" y="152" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="632.0" y="171.5">HPCG-derived</text>
-  <text class="mono task-spec" x="877.0" y="171" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="895.0" y="152" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="905.0" y="171.5">HPL-derived</text>
-  <text class="mono task-spec" x="1150.0" y="171" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="622.0" y="188" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="632.0" y="207.5">Graph sparsification</text>
-  <text class="mono task-spec" x="877.0" y="207" text-anchor="end">4c · 4G</text>
-  <rect class="chip" x="895.0" y="188" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="905.0" y="207.5">miniVite</text>
-  <text class="mono task-spec" x="1150.0" y="207" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="622.0" y="224" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="632.0" y="243.5">NUFFT imaging</text>
-  <text class="mono task-spec" x="877.0" y="243" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="895.0" y="224" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="905.0" y="243.5">Tucker reconstruction</text>
-  <text class="mono task-spec" x="1150.0" y="243" text-anchor="end">8c · 16G</text>
-</g>
-<g data-domain="Molecules &amp; materials" data-count="5">
-  <rect class="card" x="606" y="282" width="570" height="164" rx="8"/>
-  <g transform="translate(622,296) scale(0.6667)" class="icon-stroke"><circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-30 12 12)"/></g>
-  <circle class="c3-dot" cx="645" cy="304" r="3.5"/>
-  <text class="sans card-title" x="655" y="309">Molecules &amp; materials</text>
-  <rect class="badge" x="1136" y="294" width="24" height="20" rx="4"/>
-  <text class="mono count-text" x="1148.0" y="308" text-anchor="middle">5</text>
-  <rect class="chip" x="622.0" y="328" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="632.0" y="347.5">GROMACS</text>
-  <text class="mono task-spec" x="877.0" y="347" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="895.0" y="328" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="905.0" y="347.5">LAMMPS</text>
-  <text class="mono task-spec" x="1150.0" y="347" text-anchor="end">4c · 8G</text>
-  <rect class="chip" x="622.0" y="364" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="632.0" y="383.5">GPAW</text>
-  <text class="mono task-spec" x="877.0" y="383" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="895.0" y="364" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="905.0" y="383.5">Quantum ESPRESSO</text>
-  <text class="mono task-spec" x="1150.0" y="383" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="622.0" y="400" width="265.0" height="30" rx="4"/>
-  <text class="sans task-name" x="632.0" y="419.5">SIESTA</text>
-  <text class="mono task-spec" x="877.0" y="419" text-anchor="end">4c · 6G</text>
-</g>
-<g data-domain="Transport &amp; astronomy" data-count="4">
-  <rect class="card" x="24" y="458" width="354" height="128" rx="8"/>
-  <g transform="translate(38,472) scale(0.6667)" class="icon-stroke"><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M10.4 21.9a10 10 0 0 0 9.94-15.4"/><path d="M13.6 2.1a10 10 0 0 0-9.94 15.4"/></g>
-  <circle class="c4-dot" cx="61" cy="480" r="3.5"/>
-  <text class="sans card-title" x="71" y="485">Transport &amp; astronomy</text>
-  <rect class="badge" x="340" y="470" width="24" height="20" rx="4"/>
-  <text class="mono count-text" x="352.0" y="484" text-anchor="middle">4</text>
-  <rect class="chip" x="38.0" y="504" width="159.0" height="30" rx="4"/>
-  <text class="sans task-name" x="48.0" y="523.5">OpenMC</text>
-  <text class="mono task-spec" x="187.0" y="523" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="205.0" y="504" width="159.0" height="30" rx="4"/>
-  <text class="sans task-name" x="215.0" y="523.5">ShengBTE</text>
-  <text class="mono task-spec" x="354.0" y="523" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="38.0" y="540" width="159.0" height="30" rx="4"/>
-  <text class="sans task-name" x="48.0" y="559.5">VPIC</text>
-  <text class="mono task-spec" x="187.0" y="559" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="205.0" y="540" width="159.0" height="30" rx="4"/>
-  <text class="sans task-name" x="215.0" y="559.5">PRESTO</text>
-  <text class="mono task-spec" x="354.0" y="559" text-anchor="end">4c · 6G</text>
-</g>
-<g data-domain="Quantum circuits" data-count="2">
-  <rect class="card" x="390" y="458" width="254" height="128" rx="8"/>
-  <g transform="translate(404,472) scale(0.6667)" class="icon-stroke"><line x1="2" y1="7" x2="22" y2="7"/><line x1="2" y1="17" x2="22" y2="17"/><rect x="6" y="4" width="6" height="6" rx="1.2" class="icon-fill"/><circle cx="17" cy="7" r="1.5"/><line x1="17" y1="8.5" x2="17" y2="19.5"/><circle cx="17" cy="17" r="2.5"/></g>
-  <circle class="c6-dot" cx="427" cy="480" r="3.5"/>
-  <text class="sans card-title" x="437" y="485">Quantum circuits</text>
-  <rect class="badge" x="606" y="470" width="24" height="20" rx="4"/>
-  <text class="mono count-text" x="618.0" y="484" text-anchor="middle">2</text>
-  <rect class="chip" x="404.0" y="504" width="226.0" height="30" rx="4"/>
-  <text class="sans task-name" x="414.0" y="523.5">QuEST</text>
-  <text class="mono task-spec" x="620.0" y="523" text-anchor="end">4c · 8G</text>
-  <rect class="chip" x="404.0" y="540" width="226.0" height="30" rx="4"/>
-  <text class="sans task-name" x="414.0" y="559.5">QiboTN</text>
-  <text class="mono task-spec" x="620.0" y="559" text-anchor="end">8c · 32G</text>
-</g>
-<g data-domain="Machine learning" data-count="2">
-  <rect class="card" x="656" y="458" width="254" height="128" rx="8"/>
-  <g transform="translate(670,472) scale(0.6667)" class="icon-stroke"><polygon points="12 3 3 7.5 12 12 21 7.5 12 3"/><polyline points="3 12 12 16.5 21 12"/><polyline points="3 16.5 12 21 21 16.5"/></g>
-  <circle class="c7-dot" cx="693" cy="480" r="3.5"/>
-  <text class="sans card-title" x="703" y="485">Machine learning</text>
-  <rect class="badge" x="872" y="470" width="24" height="20" rx="4"/>
-  <text class="mono count-text" x="884.0" y="484" text-anchor="middle">2</text>
-  <rect class="chip" x="670.0" y="504" width="226.0" height="30" rx="4"/>
-  <text class="sans task-name" x="680.0" y="523.5">Paged LM generation</text>
-  <text class="mono task-spec" x="886.0" y="523" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="670.0" y="540" width="226.0" height="30" rx="4"/>
-  <text class="sans task-name" x="680.0" y="559.5">ThunderSVM</text>
-  <text class="mono task-spec" x="886.0" y="559" text-anchor="end">4c · 8G</text>
-</g>
-<g data-domain="Scientific I/O" data-count="2">
-  <rect class="card" x="922" y="458" width="254" height="128" rx="8"/>
-  <g transform="translate(936,472) scale(0.6667)" class="icon-stroke"><ellipse cx="12" cy="5.5" rx="8" ry="2.8"/><path d="M4 5.5v13c0 1.55 3.58 2.8 8 2.8s8-1.25 8-2.8v-13"/><path d="M4 12c0 1.55 3.58 2.8 8 2.8s8-1.25 8-2.8"/></g>
-  <circle class="c8-dot" cx="959" cy="480" r="3.5"/>
-  <text class="sans card-title" x="969" y="485">Scientific I/O</text>
-  <rect class="badge" x="1138" y="470" width="24" height="20" rx="4"/>
-  <text class="mono count-text" x="1150.0" y="484" text-anchor="middle">2</text>
-  <rect class="chip" x="936.0" y="504" width="226.0" height="30" rx="4"/>
-  <text class="sans task-name" x="946.0" y="523.5">DataLife</text>
-  <text class="mono task-spec" x="1152.0" y="523" text-anchor="end">4c · 6G</text>
-  <rect class="chip" x="936.0" y="540" width="226.0" height="30" rx="4"/>
-  <text class="sans task-name" x="946.0" y="559.5">IO500-derived</text>
-  <text class="mono task-spec" x="1152.0" y="559" text-anchor="end">4c · 6G</text>
-</g>
-<text class="sans footer-text" x="24" y="608">Agent allocations shown per task (CPUs · RAM). All 32 tasks available on GitHub, Hugging Face, and Harbor Hub (@v1.1-rc2).</text>
-<text class="mono footer-text" x="1176" y="608" text-anchor="end">Reward = C × max(0, 1 − T_candidate / T_baseline)</text>
+<rect class="card" x="0.5" y="0.5" width="1199" height="355" rx="10"/>
+<text class="sans title" x="36" y="42">Task Distribution</text>
+<text class="sans subtitle" x="36" y="62">32 whole-application CPU optimization tasks across 8 scientific domains</text>
+<rect class="badge" x="1096" y="26" width="68" height="22" rx="4"/>
+<text class="sans badge-text" x="1130" y="41" text-anchor="middle">v1.1-rc2</text>
+<rect class="badge" x="1012" y="26" width="76" height="22" rx="4"/>
+<text class="sans badge-text" x="1050" y="41" text-anchor="middle">8h budget</text>
+<path class="c1-bar" d="M214.00,102.02 A104.00,104.00 0 0 1 313.59,183.76 L274.52,192.31 A64.00,64.00 0 0 0 213.23,142.01 Z"/>
+<path class="c2-bar" d="M314.37,187.67 A104.00,104.00 0 0 1 271.43,291.35 L248.57,258.52 A64.00,64.00 0 0 0 275.00,194.72 Z"/>
+<path class="c3-bar" d="M268.11,293.57 A104.00,104.00 0 0 1 174.05,302.83 L188.65,265.59 A64.00,64.00 0 0 0 246.53,259.89 Z"/>
+<path class="c4-bar" d="M170.36,301.30 A104.00,104.00 0 0 1 116.70,247.64 L153.35,231.62 A64.00,64.00 0 0 0 186.38,264.65 Z"/>
+<path class="c5-bar" d="M115.17,243.95 A104.00,104.00 0 0 1 115.17,168.05 L152.41,182.65 A64.00,64.00 0 0 0 152.41,229.35 Z"/>
+<path class="c6-bar" d="M116.70,164.36 A104.00,104.00 0 0 1 137.06,133.89 L165.88,161.62 A64.00,64.00 0 0 0 153.35,180.38 Z"/>
+<path class="c7-bar" d="M139.89,131.06 A104.00,104.00 0 0 1 170.36,110.70 L186.38,147.35 A64.00,64.00 0 0 0 167.62,159.88 Z"/>
+<path class="c8-bar" d="M174.05,109.17 A104.00,104.00 0 0 1 210.00,102.02 L210.77,142.01 A64.00,64.00 0 0 0 188.65,146.41 Z"/>
+<text class="num donut-num" x="212.0" y="213.0" text-anchor="middle">32</text>
+<text class="sans donut-sub" x="212.0" y="233.0" text-anchor="middle">tasks · 8 domains</text>
+<line class="divider" x1="380" y1="98" x2="380" y2="320"/>
+<g transform="translate(414,101.5) scale(0.625)" class="icon-stroke"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></g>
+<circle class="c1-dot" cx="442" cy="109" r="3.5"/>
+<text class="sans domain" x="454" y="113.5">Fluids &amp; atmosphere</text>
+<rect class="track" x="668" y="103" width="396" height="12" rx="4"/>
+<rect class="c1-bar" x="668" y="103" width="396.00" height="12" rx="4"/>
+<text class="num cnt" x="1102" y="113.5" text-anchor="end">7</text>
+<text class="num pct" x="1164" y="113.5" text-anchor="end">22%</text>
+<g transform="translate(414,130.5) scale(0.625)" class="icon-stroke"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><line x1="8.2" y1="10.8" x2="15.8" y2="6.2"/><line x1="8.2" y1="13.2" x2="15.8" y2="17.8"/></g>
+<circle class="c2-dot" cx="442" cy="138" r="3.5"/>
+<text class="sans domain" x="454" y="142.5">Numerics &amp; graphs</text>
+<rect class="track" x="668" y="132" width="396" height="12" rx="4"/>
+<rect class="c2-bar" x="668" y="132" width="339.43" height="12" rx="4"/>
+<text class="num cnt" x="1102" y="142.5" text-anchor="end">6</text>
+<text class="num pct" x="1164" y="142.5" text-anchor="end">19%</text>
+<g transform="translate(414,159.5) scale(0.625)" class="icon-stroke"><circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-30 12 12)"/></g>
+<circle class="c3-dot" cx="442" cy="167" r="3.5"/>
+<text class="sans domain" x="454" y="171.5">Molecules &amp; materials</text>
+<rect class="track" x="668" y="161" width="396" height="12" rx="4"/>
+<rect class="c3-bar" x="668" y="161" width="282.86" height="12" rx="4"/>
+<text class="num cnt" x="1102" y="171.5" text-anchor="end">5</text>
+<text class="num pct" x="1164" y="171.5" text-anchor="end">16%</text>
+<g transform="translate(414,188.5) scale(0.625)" class="icon-stroke"><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M10.4 21.9a10 10 0 0 0 9.94-15.4"/><path d="M13.6 2.1a10 10 0 0 0-9.94 15.4"/></g>
+<circle class="c4-dot" cx="442" cy="196" r="3.5"/>
+<text class="sans domain" x="454" y="200.5">Transport &amp; astronomy</text>
+<rect class="track" x="668" y="190" width="396" height="12" rx="4"/>
+<rect class="c4-bar" x="668" y="190" width="226.29" height="12" rx="4"/>
+<text class="num cnt" x="1102" y="200.5" text-anchor="end">4</text>
+<text class="num pct" x="1164" y="200.5" text-anchor="end">12%</text>
+<g transform="translate(414,217.5) scale(0.625)" class="icon-stroke"><path d="M4 3c0 4.5 16 4.5 16 9s-16 4.5-16 9"/><path d="M20 3c0 4.5-16 4.5-16 9s16 4.5 16 9"/><line x1="7" y1="6.5" x2="17" y2="6.5"/><line x1="7" y1="17.5" x2="17" y2="17.5"/></g>
+<circle class="c5-dot" cx="442" cy="225" r="3.5"/>
+<text class="sans domain" x="454" y="229.5">Bioinformatics</text>
+<rect class="track" x="668" y="219" width="396" height="12" rx="4"/>
+<rect class="c5-bar" x="668" y="219" width="226.29" height="12" rx="4"/>
+<text class="num cnt" x="1102" y="229.5" text-anchor="end">4</text>
+<text class="num pct" x="1164" y="229.5" text-anchor="end">12%</text>
+<g transform="translate(414,246.5) scale(0.625)" class="icon-stroke"><line x1="2" y1="7" x2="22" y2="7"/><line x1="2" y1="17" x2="22" y2="17"/><rect x="6" y="4" width="6" height="6" rx="1.2" class="icon-fill"/><circle cx="17" cy="7" r="1.5"/><line x1="17" y1="8.5" x2="17" y2="19.5"/><circle cx="17" cy="17" r="2.5"/></g>
+<circle class="c6-dot" cx="442" cy="254" r="3.5"/>
+<text class="sans domain" x="454" y="258.5">Quantum circuits</text>
+<rect class="track" x="668" y="248" width="396" height="12" rx="4"/>
+<rect class="c6-bar" x="668" y="248" width="113.14" height="12" rx="4"/>
+<text class="num cnt" x="1102" y="258.5" text-anchor="end">2</text>
+<text class="num pct" x="1164" y="258.5" text-anchor="end">6%</text>
+<g transform="translate(414,275.5) scale(0.625)" class="icon-stroke"><polygon points="12 3 3 7.5 12 12 21 7.5 12 3"/><polyline points="3 12 12 16.5 21 12"/><polyline points="3 16.5 12 21 21 16.5"/></g>
+<circle class="c7-dot" cx="442" cy="283" r="3.5"/>
+<text class="sans domain" x="454" y="287.5">Machine learning</text>
+<rect class="track" x="668" y="277" width="396" height="12" rx="4"/>
+<rect class="c7-bar" x="668" y="277" width="113.14" height="12" rx="4"/>
+<text class="num cnt" x="1102" y="287.5" text-anchor="end">2</text>
+<text class="num pct" x="1164" y="287.5" text-anchor="end">6%</text>
+<g transform="translate(414,304.5) scale(0.625)" class="icon-stroke"><ellipse cx="12" cy="5.5" rx="8" ry="2.8"/><path d="M4 5.5v13c0 1.55 3.58 2.8 8 2.8s8-1.25 8-2.8v-13"/><path d="M4 12c0 1.55 3.58 2.8 8 2.8s8-1.25 8-2.8"/></g>
+<circle class="c8-dot" cx="442" cy="312" r="3.5"/>
+<text class="sans domain" x="454" y="316.5">Scientific I/O</text>
+<rect class="track" x="668" y="306" width="396" height="12" rx="4"/>
+<rect class="c8-bar" x="668" y="306" width="113.14" height="12" rx="4"/>
+<text class="num cnt" x="1102" y="316.5" text-anchor="end">2</text>
+<text class="num pct" x="1164" y="316.5" text-anchor="end">6%</text>
 </svg>

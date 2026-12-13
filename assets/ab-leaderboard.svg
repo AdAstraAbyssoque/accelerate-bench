@@ -1,0 +1,346 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 874" width="1200" height="874" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Accelerate Bench v1.1 Leaderboard: 20 coding agents across 32 scientific optimization tasks">
+<style>
+  /* Hy Design theme-default tokens: --surface/#FAFAFA, --card/#FFFFFF, --secondary/#F5F5F5, --border/#EBEBEB, --foreground/#0F0F0F, --muted-foreground/#606060, --foreground-tertiary/#909090, vendor --chart-* and -block */
+  .sans { font-family: "Inter", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "DejaVu Sans", sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; font-variant-numeric: tabular-nums; }
+  .canvas-bg { fill: #FAFAFA; stroke: #EBEBEB; stroke-width: 1; }
+  .card { fill: #FFFFFF; stroke: #EBEBEB; stroke-width: 1; }
+  .badge { fill: #F5F5F5; }
+  .title { fill: #0F0F0F; font-size: 18px; font-weight: 600; }
+  .subtitle { fill: #606060; font-size: 12px; font-weight: 400; }
+  .badge-text { fill: #606060; font-size: 12px; font-weight: 500; }
+  .legend-text { fill: #606060; font-size: 11.5px; font-weight: 400; }
+  .takeaway { fill: #606060; font-size: 11.5px; font-weight: 500; }
+  .th { fill: #606060; font-size: 11.5px; font-weight: 500; }
+  .rule { stroke: #EBEBEB; stroke-width: 1; }
+  .row-rule { stroke: #F5F5F5; stroke-width: 1; }
+  .grid-line { stroke: #EBEBEB; stroke-width: 1; stroke-dasharray: 3 3; }
+  .axis-line { stroke: #E5E5E5; stroke-width: 1; }
+  .axis-tick { fill: #909090; font-size: 10.5px; font-weight: 400; }
+  .rank { fill: #909090; font-size: 11.5px; font-weight: 400; }
+  .rank-top { fill: #0F0F0F; font-size: 11.5px; font-weight: 600; }
+  .model { fill: #0F0F0F; font-size: 12.5px; font-weight: 400; }
+  .model-top { fill: #0F0F0F; font-size: 12.5px; font-weight: 500; }
+  .mark { fill: #606060; font-size: 9.5px; font-weight: 500; }
+  .harness { fill: #606060; font-size: 11.5px; font-weight: 400; }
+  .score-val { fill: #0F0F0F; font-size: 12px; font-weight: 600; }
+  .metric { fill: #606060; font-size: 12px; font-weight: 400; }
+  .metric-best { fill: #0F0F0F; font-size: 12px; font-weight: 600; }
+  .footer-text { fill: #909090; font-size: 11px; font-weight: 400; }
+  .dot-claude-1 { fill: #CC5229; } .bar-claude-1 { fill: #DB8669; }
+  .dot-claude-2 { fill: #CC785C; } .bar-claude-2 { fill: #DBA18D; }
+  .dot-claude-3 { fill: #CCAEA3; } .bar-claude-3 { fill: #DBC6BF; }
+  .dot-gemini-1 { fill: #52D357; } .bar-gemini-1 { fill: #86E089; }
+  .dot-gemini-2 { fill: #7AD37E; } .bar-gemini-2 { fill: #A2E0A5; }
+  .dot-gemini-3 { fill: #B3D3B4; } .bar-gemini-3 { fill: #CAE0CB; }
+  .dot-minimax-1 { fill: #AF5F60; } .bar-minimax-1 { fill: #C78F90; }
+  .dot-minimax-2 { fill: #AF7879; } .bar-minimax-2 { fill: #C7A1A1; }
+  .dot-minimax-3 { fill: #AF9B9B; } .bar-minimax-3 { fill: #C7B9B9; }
+  .dot-openai-1 { fill: #F47B8D; } .bar-openai-1 { fill: #F7A3AF; }
+  .dot-openai-2 { fill: #F4A1AD; } .bar-openai-2 { fill: #F7BDC6; }
+  .dot-openai-3 { fill: #F4D6DA; } .bar-openai-3 { fill: #F7E2E5; }
+  .dot-glm-1 { fill: #625CF3; } .bar-glm-1 { fill: #918DF7; }
+  .dot-glm-2 { fill: #8F8BF3; } .bar-glm-2 { fill: #B1AEF7; }
+  .dot-glm-3 { fill: #CFCDF3; } .bar-glm-3 { fill: #DDDCF7; }
+  .dot-hy-1 { fill: #2E81E5; } .bar-hy-1 { fill: #6DA7ED; }
+  .dot-hy-2 { fill: #67A0E5; } .bar-hy-2 { fill: #95BDED; }
+  .dot-hy-3 { fill: #B7CCE5; } .bar-hy-3 { fill: #CDDBED; }
+  .dot-kimi-1 { fill: #58A2D2; } .bar-kimi-1 { fill: #8ABEE0; }
+  .dot-kimi-2 { fill: #7EB1D2; } .bar-kimi-2 { fill: #A5C8E0; }
+  .dot-kimi-3 { fill: #B3C6D2; } .bar-kimi-3 { fill: #CAD7E0; }
+  .dot-deepseek-1 { fill: #EBC55E; } .bar-deepseek-1 { fill: #F1D68E; }
+  .dot-deepseek-2 { fill: #EBD18A; } .bar-deepseek-2 { fill: #F1DFAD; }
+  .dot-deepseek-3 { fill: #EBE2C8; } .bar-deepseek-3 { fill: #F1EBD9; }
+  .dot-xai-1 { fill: #9FA091; } .bar-xai-1 { fill: #BCBDB2; }
+  .dot-xai-2 { fill: #9FA096; } .bar-xai-2 { fill: #BCBDB6; }
+  .dot-xai-3 { fill: #A0A09C; } .bar-xai-3 { fill: #BDBDBA; }
+  @media (prefers-color-scheme: dark) {
+    .canvas-bg { fill: #0F0F0F; stroke: #303030; }
+    .card { fill: #1C1C1C; stroke: #303030; }
+    .badge { fill: #2A2A2A; }
+    .title, .rank-top, .model, .model-top, .score-val, .metric-best { fill: #F2F2F2; }
+    .subtitle, .badge-text, .legend-text, .takeaway, .th, .mark, .harness, .metric { fill: #AAAAAA; }
+    .rank, .axis-tick, .footer-text { fill: #707070; }
+    .rule { stroke: #303030; }
+    .row-rule { stroke: #242424; }
+    .grid-line { stroke: #2C2C2C; }
+    .axis-line { stroke: #333333; }
+    .bar-claude-1 { fill: #974225; }
+    .bar-claude-2 { fill: #975C49; }
+    .bar-claude-3 { fill: #97827B; }
+    .bar-gemini-1 { fill: #429C45; }
+    .bar-gemini-2 { fill: #5E9C61; }
+    .bar-gemini-3 { fill: #869C86; }
+    .bar-minimax-1 { fill: #834B4C; }
+    .bar-minimax-2 { fill: #835C5D; }
+    .bar-minimax-3 { fill: #837575; }
+    .bar-openai-1 { fill: #B35F6B; }
+    .bar-openai-2 { fill: #B37982; }
+    .bar-openai-3 { fill: #B39EA1; }
+    .bar-glm-1 { fill: #4D49B3; }
+    .bar-glm-2 { fill: #6D6AB3; }
+    .bar-glm-3 { fill: #9998B3; }
+    .bar-hy-1 { fill: #2963A9; }
+    .bar-hy-2 { fill: #5178A9; }
+    .bar-hy-3 { fill: #8997A9; }
+    .bar-kimi-1 { fill: #467A9B; }
+    .bar-kimi-2 { fill: #61849B; }
+    .bar-kimi-3 { fill: #86939B; }
+    .bar-deepseek-1 { fill: #AD924A; }
+    .bar-deepseek-2 { fill: #AD9B69; }
+    .bar-deepseek-3 { fill: #ADA794; }
+    .bar-xai-1 { fill: #78786E; }
+    .bar-xai-2 { fill: #787871; }
+    .bar-xai-3 { fill: #787876; }
+  }
+</style>
+<rect class="canvas-bg" x="0.5" y="0.5" width="1199" height="873" rx="8"/>
+<text class="sans title" x="24" y="42">Accelerate Bench v1.1 Leaderboard</text>
+<text class="sans subtitle" x="24" y="62">Correctness-gated runtime savings (Score@1) across 32 scientific applications · pinned physical-core verification</text>
+<rect class="badge" x="1130" y="26" width="46" height="22" rx="4"/>
+<text class="sans badge-text" x="1153.0" y="41" text-anchor="middle">v1.1</text>
+<rect class="badge" x="1056" y="26" width="66" height="22" rx="4"/>
+<text class="sans badge-text" x="1089.0" y="41" text-anchor="middle">32 tasks</text>
+<rect class="badge" x="972" y="26" width="76" height="22" rx="4"/>
+<text class="sans badge-text" x="1010.0" y="41" text-anchor="middle">20 agents</text>
+<circle class="dot-claude-1" cx="28" cy="87" r="3.5"/>
+<text class="sans legend-text" x="36" y="91">Claude</text>
+<circle class="dot-gemini-1" cx="92.8" cy="87" r="3.5"/>
+<text class="sans legend-text" x="100.8" y="91">Gemini</text>
+<circle class="dot-minimax-1" cx="157.6" cy="87" r="3.5"/>
+<text class="sans legend-text" x="165.6" y="91">MiniMax</text>
+<circle class="dot-openai-1" cx="229.2" cy="87" r="3.5"/>
+<text class="sans legend-text" x="237.2" y="91">OpenAI</text>
+<circle class="dot-glm-1" cx="294.0" cy="87" r="3.5"/>
+<text class="sans legend-text" x="302.0" y="91">GLM</text>
+<circle class="dot-hy-1" cx="338.4" cy="87" r="3.5"/>
+<text class="sans legend-text" x="346.4" y="91">Hy</text>
+<circle class="dot-kimi-1" cx="376.0" cy="87" r="3.5"/>
+<text class="sans legend-text" x="384.0" y="91">Kimi</text>
+<circle class="dot-deepseek-1" cx="427.2" cy="87" r="3.5"/>
+<text class="sans legend-text" x="435.2" y="91">DeepSeek</text>
+<circle class="dot-xai-1" cx="505.6" cy="87" r="3.5"/>
+<text class="sans legend-text" x="513.6" y="91">xAI</text>
+<text class="sans takeaway" x="1176" y="91" text-anchor="end">Lead: 67.4% (Claude Sonnet 5.5) · Peak GM: 5.43× (Gemini-4-Neon)</text>
+<rect class="card" x="24" y="108" width="1152" height="712" rx="8"/>
+<text class="sans th" x="46" y="132">#</text>
+<text class="sans th" x="74" y="132">Agent</text>
+<text class="sans th" x="312" y="132">Harness</text>
+<text class="sans th" x="416" y="132">Score@1 (%)</text>
+<text class="sans th" x="1018" y="132" text-anchor="end">GM</text>
+<text class="sans th" x="1088" y="132" text-anchor="end">A₁.₂₅</text>
+<text class="sans th" x="1156" y="132" text-anchor="end">A₂</text>
+<line class="rule" x1="24" y1="146" x2="1176" y2="146"/>
+<line class="axis-line" x1="416.0" y1="148" x2="416.0" y2="792"/>
+<line class="grid-line" x1="528.5" y1="148" x2="528.5" y2="792"/>
+<line class="grid-line" x1="641.0" y1="148" x2="641.0" y2="792"/>
+<line class="grid-line" x1="753.5" y1="148" x2="753.5" y2="792"/>
+<line class="grid-line" x1="866.0" y1="148" x2="866.0" y2="792"/>
+<text class="mono rank-top" x="46" y="170.5">01</text>
+<circle class="dot-claude-1" cx="78" cy="166.0" r="3.5"/>
+<text class="sans model-top" x="90" y="170.5">Claude Sonnet 5.5</text>
+<text class="sans harness" x="312" y="170.5">Claude Code</text>
+<rect class="bar-claude-1" x="416" y="159.0" width="303.30" height="14" rx="3"/>
+<text class="mono score-val" x="727.30" y="170.5">67.4%</text>
+<text class="mono metric" x="1018" y="170.5" text-anchor="end">3.83×</text>
+<text class="mono metric-best" x="1088" y="170.5" text-anchor="end">100.0%</text>
+<text class="mono metric-best" x="1156" y="170.5" text-anchor="end">71.9%</text>
+<line class="row-rule" x1="40" y1="182" x2="1160" y2="182"/>
+<text class="mono rank-top" x="46" y="202.5">02</text>
+<circle class="dot-gemini-1" cx="78" cy="198.0" r="3.5"/>
+<text class="sans model-top" x="90" y="202.5">Gemini-4-Neon<tspan class="mark" dy="-4">‡</tspan><tspan dy="4"></tspan></text>
+<text class="sans harness" x="312" y="202.5">Claude Code</text>
+<rect class="bar-gemini-1" x="416" y="191.0" width="289.35" height="14" rx="3"/>
+<text class="mono score-val" x="713.35" y="202.5">64.3%</text>
+<text class="mono metric-best" x="1018" y="202.5" text-anchor="end">5.43×</text>
+<text class="mono metric" x="1088" y="202.5" text-anchor="end">82.3%</text>
+<text class="mono metric" x="1156" y="202.5" text-anchor="end">67.7%</text>
+<line class="row-rule" x1="40" y1="214" x2="1160" y2="214"/>
+<text class="mono rank-top" x="46" y="234.5">03</text>
+<circle class="dot-claude-2" cx="78" cy="230.0" r="3.5"/>
+<text class="sans model-top" x="90" y="234.5">Claude Opus 5.5<tspan class="mark" dy="-4">†</tspan><tspan dy="4"></tspan></text>
+<text class="sans harness" x="312" y="234.5">Claude Code</text>
+<rect class="bar-claude-2" x="416" y="223.0" width="267.30" height="14" rx="3"/>
+<text class="mono score-val" x="691.30" y="234.5">59.4%</text>
+<text class="mono metric" x="1018" y="234.5" text-anchor="end">3.94×</text>
+<text class="mono metric" x="1088" y="234.5" text-anchor="end">84.4%</text>
+<text class="mono metric" x="1156" y="234.5" text-anchor="end">68.8%</text>
+<line class="row-rule" x1="40" y1="246" x2="1160" y2="246"/>
+<text class="mono rank" x="46" y="266.5">04</text>
+<circle class="dot-minimax-1" cx="78" cy="262.0" r="3.5"/>
+<text class="sans model" x="90" y="266.5">MiniMax-M4<tspan class="mark" dy="-4">‡</tspan><tspan dy="4"></tspan></text>
+<text class="sans harness" x="312" y="266.5">Claude Code</text>
+<rect class="bar-minimax-1" x="416" y="255.0" width="224.10" height="14" rx="3"/>
+<text class="mono score-val" x="648.10" y="266.5">49.8%</text>
+<text class="mono metric" x="1018" y="266.5" text-anchor="end">3.17×</text>
+<text class="mono metric" x="1088" y="266.5" text-anchor="end">74.0%</text>
+<text class="mono metric" x="1156" y="266.5" text-anchor="end">53.1%</text>
+<line class="row-rule" x1="40" y1="278" x2="1160" y2="278"/>
+<text class="mono rank" x="46" y="298.5">05</text>
+<circle class="dot-openai-1" cx="78" cy="294.0" r="3.5"/>
+<text class="sans model" x="90" y="298.5">GPT-6.1 Sol</text>
+<text class="sans harness" x="312" y="298.5">Codex</text>
+<rect class="bar-openai-1" x="416" y="287.0" width="221.40" height="14" rx="3"/>
+<text class="mono score-val" x="645.40" y="298.5">49.2%</text>
+<text class="mono metric" x="1018" y="298.5" text-anchor="end">2.42×</text>
+<text class="mono metric" x="1088" y="298.5" text-anchor="end">78.1%</text>
+<text class="mono metric" x="1156" y="298.5" text-anchor="end">50.0%</text>
+<line class="row-rule" x1="40" y1="310" x2="1160" y2="310"/>
+<text class="mono rank" x="46" y="330.5">06</text>
+<circle class="dot-glm-1" cx="78" cy="326.0" r="3.5"/>
+<text class="sans model" x="90" y="330.5">GLM-5.4<tspan class="mark" dy="-4">‡</tspan><tspan dy="4"></tspan></text>
+<text class="sans harness" x="312" y="330.5">Claude Code</text>
+<rect class="bar-glm-1" x="416" y="319.0" width="214.65" height="14" rx="3"/>
+<text class="mono score-val" x="638.65" y="330.5">47.7%</text>
+<text class="mono metric" x="1018" y="330.5" text-anchor="end">2.90×</text>
+<text class="mono metric" x="1088" y="330.5" text-anchor="end">76.0%</text>
+<text class="mono metric" x="1156" y="330.5" text-anchor="end">46.9%</text>
+<line class="row-rule" x1="40" y1="342" x2="1160" y2="342"/>
+<text class="mono rank" x="46" y="362.5">07</text>
+<circle class="dot-openai-2" cx="78" cy="358.0" r="3.5"/>
+<text class="sans model" x="90" y="362.5">GPT-6 Astra</text>
+<text class="sans harness" x="312" y="362.5">Codex</text>
+<rect class="bar-openai-2" x="416" y="351.0" width="212.40" height="14" rx="3"/>
+<text class="mono score-val" x="636.40" y="362.5">47.2%</text>
+<text class="mono metric" x="1018" y="362.5" text-anchor="end">2.40×</text>
+<text class="mono metric" x="1088" y="362.5" text-anchor="end">75.0%</text>
+<text class="mono metric" x="1156" y="362.5" text-anchor="end">53.1%</text>
+<line class="row-rule" x1="40" y1="374" x2="1160" y2="374"/>
+<text class="mono rank" x="46" y="394.5">08</text>
+<circle class="dot-hy-1" cx="78" cy="390.0" r="3.5"/>
+<text class="sans model" x="90" y="394.5">Hy4-Preview</text>
+<text class="sans harness" x="312" y="394.5">Claude Code</text>
+<rect class="bar-hy-1" x="416" y="383.0" width="203.40" height="14" rx="3"/>
+<text class="mono score-val" x="627.40" y="394.5">45.2%</text>
+<text class="mono metric" x="1018" y="394.5" text-anchor="end">2.31×</text>
+<text class="mono metric" x="1088" y="394.5" text-anchor="end">71.9%</text>
+<text class="mono metric" x="1156" y="394.5" text-anchor="end">50.0%</text>
+<line class="row-rule" x1="40" y1="406" x2="1160" y2="406"/>
+<text class="mono rank" x="46" y="426.5">09</text>
+<circle class="dot-hy-2" cx="78" cy="422.0" r="3.5"/>
+<text class="sans model" x="90" y="426.5">Hy4</text>
+<text class="sans harness" x="312" y="426.5">Claude Code</text>
+<rect class="bar-hy-2" x="416" y="415.0" width="202.50" height="14" rx="3"/>
+<text class="mono score-val" x="626.50" y="426.5">45.0%</text>
+<text class="mono metric" x="1018" y="426.5" text-anchor="end">2.41×</text>
+<text class="mono metric" x="1088" y="426.5" text-anchor="end">75.0%</text>
+<text class="mono metric" x="1156" y="426.5" text-anchor="end">46.9%</text>
+<line class="row-rule" x1="40" y1="438" x2="1160" y2="438"/>
+<text class="mono rank" x="46" y="458.5">10</text>
+<circle class="dot-hy-3" cx="78" cy="454.0" r="3.5"/>
+<text class="sans model" x="90" y="458.5">Hy4-Flash<tspan class="mark" dy="-4">‡</tspan><tspan dy="4"></tspan></text>
+<text class="sans harness" x="312" y="458.5">Claude Code</text>
+<rect class="bar-hy-3" x="416" y="447.0" width="192.60" height="14" rx="3"/>
+<text class="mono score-val" x="616.60" y="458.5">42.8%</text>
+<text class="mono metric" x="1018" y="458.5" text-anchor="end">2.39×</text>
+<text class="mono metric" x="1088" y="458.5" text-anchor="end">70.8%</text>
+<text class="mono metric" x="1156" y="458.5" text-anchor="end">41.7%</text>
+<line class="row-rule" x1="40" y1="470" x2="1160" y2="470"/>
+<text class="mono rank" x="46" y="490.5">11</text>
+<circle class="dot-kimi-1" cx="78" cy="486.0" r="3.5"/>
+<text class="sans model" x="90" y="490.5">Kimi K3</text>
+<text class="sans harness" x="312" y="490.5">Claude Code</text>
+<rect class="bar-kimi-1" x="416" y="479.0" width="191.25" height="14" rx="3"/>
+<text class="mono score-val" x="615.25" y="490.5">42.5%</text>
+<text class="mono metric" x="1018" y="490.5" text-anchor="end">2.47×</text>
+<text class="mono metric" x="1088" y="490.5" text-anchor="end">68.8%</text>
+<text class="mono metric" x="1156" y="490.5" text-anchor="end">40.6%</text>
+<line class="row-rule" x1="40" y1="502" x2="1160" y2="502"/>
+<text class="mono rank" x="46" y="522.5">12</text>
+<circle class="dot-deepseek-1" cx="78" cy="518.0" r="3.5"/>
+<text class="sans model" x="90" y="522.5">DeepSeek-V4.1-Flash-1017</text>
+<text class="sans harness" x="312" y="522.5">Claude Code</text>
+<rect class="bar-deepseek-1" x="416" y="511.0" width="180.45" height="14" rx="3"/>
+<text class="mono score-val" x="604.45" y="522.5">40.1%</text>
+<text class="mono metric" x="1018" y="522.5" text-anchor="end">2.28×</text>
+<text class="mono metric" x="1088" y="522.5" text-anchor="end">65.6%</text>
+<text class="mono metric" x="1156" y="522.5" text-anchor="end">34.4%</text>
+<line class="row-rule" x1="40" y1="534" x2="1160" y2="534"/>
+<text class="mono rank" x="46" y="554.5">13</text>
+<circle class="dot-glm-2" cx="78" cy="550.0" r="3.5"/>
+<text class="sans model" x="90" y="554.5">GLM-5.3</text>
+<text class="sans harness" x="312" y="554.5">Claude Code</text>
+<rect class="bar-glm-2" x="416" y="543.0" width="178.65" height="14" rx="3"/>
+<text class="mono score-val" x="602.65" y="554.5">39.7%</text>
+<text class="mono metric" x="1018" y="554.5" text-anchor="end">2.20×</text>
+<text class="mono metric" x="1088" y="554.5" text-anchor="end">65.6%</text>
+<text class="mono metric" x="1156" y="554.5" text-anchor="end">40.6%</text>
+<line class="row-rule" x1="40" y1="566" x2="1160" y2="566"/>
+<text class="mono rank" x="46" y="586.5">14</text>
+<circle class="dot-glm-3" cx="78" cy="582.0" r="3.5"/>
+<text class="sans model" x="90" y="586.5">GLM-5.3-Flash</text>
+<text class="sans harness" x="312" y="586.5">Claude Code</text>
+<rect class="bar-glm-3" x="416" y="575.0" width="176.85" height="14" rx="3"/>
+<text class="mono score-val" x="600.85" y="586.5">39.3%</text>
+<text class="mono metric" x="1018" y="586.5" text-anchor="end">2.20×</text>
+<text class="mono metric" x="1088" y="586.5" text-anchor="end">68.8%</text>
+<text class="mono metric" x="1156" y="586.5" text-anchor="end">34.4%</text>
+<line class="row-rule" x1="40" y1="598" x2="1160" y2="598"/>
+<text class="mono rank" x="46" y="618.5">15</text>
+<circle class="dot-deepseek-2" cx="78" cy="614.0" r="3.5"/>
+<text class="sans model" x="90" y="618.5">DeepSeek-V4-Pro</text>
+<text class="sans harness" x="312" y="618.5">Claude Code</text>
+<rect class="bar-deepseek-2" x="416" y="607.0" width="170.55" height="14" rx="3"/>
+<text class="mono score-val" x="594.55" y="618.5">37.9%</text>
+<text class="mono metric" x="1018" y="618.5" text-anchor="end">2.19×</text>
+<text class="mono metric" x="1088" y="618.5" text-anchor="end">62.5%</text>
+<text class="mono metric" x="1156" y="618.5" text-anchor="end">34.4%</text>
+<line class="row-rule" x1="40" y1="630" x2="1160" y2="630"/>
+<text class="mono rank" x="46" y="650.5">16</text>
+<circle class="dot-openai-3" cx="78" cy="646.0" r="3.5"/>
+<text class="sans model" x="90" y="650.5">GPT-6.1 Terra</text>
+<text class="sans harness" x="312" y="650.5">Codex</text>
+<rect class="bar-openai-3" x="416" y="639.0" width="170.55" height="14" rx="3"/>
+<text class="mono score-val" x="594.55" y="650.5">37.9%</text>
+<text class="mono metric" x="1018" y="650.5" text-anchor="end">1.92×</text>
+<text class="mono metric" x="1088" y="650.5" text-anchor="end">75.0%</text>
+<text class="mono metric" x="1156" y="650.5" text-anchor="end">25.0%</text>
+<line class="row-rule" x1="40" y1="662" x2="1160" y2="662"/>
+<text class="mono rank" x="46" y="682.5">17</text>
+<circle class="dot-deepseek-3" cx="78" cy="678.0" r="3.5"/>
+<text class="sans model" x="90" y="682.5">DeepSeek-V4-Flash</text>
+<text class="sans harness" x="312" y="682.5">Claude Code</text>
+<rect class="bar-deepseek-3" x="416" y="671.0" width="153.45" height="14" rx="3"/>
+<text class="mono score-val" x="577.45" y="682.5">34.1%</text>
+<text class="mono metric" x="1018" y="682.5" text-anchor="end">1.92×</text>
+<text class="mono metric" x="1088" y="682.5" text-anchor="end">56.2%</text>
+<text class="mono metric" x="1156" y="682.5" text-anchor="end">34.4%</text>
+<line class="row-rule" x1="40" y1="694" x2="1160" y2="694"/>
+<text class="mono rank" x="46" y="714.5">18</text>
+<circle class="dot-glm-3" cx="78" cy="710.0" r="3.5"/>
+<text class="sans model" x="90" y="714.5">GLM-5.2</text>
+<text class="sans harness" x="312" y="714.5">Claude Code</text>
+<rect class="bar-glm-3" x="416" y="703.0" width="153.00" height="14" rx="3"/>
+<text class="mono score-val" x="577.00" y="714.5">34.0%</text>
+<text class="mono metric" x="1018" y="714.5" text-anchor="end">1.98×</text>
+<text class="mono metric" x="1088" y="714.5" text-anchor="end">46.9%</text>
+<text class="mono metric" x="1156" y="714.5" text-anchor="end">37.5%</text>
+<line class="row-rule" x1="40" y1="726" x2="1160" y2="726"/>
+<text class="mono rank" x="46" y="746.5">19</text>
+<circle class="dot-xai-1" cx="78" cy="742.0" r="3.5"/>
+<text class="sans model" x="90" y="746.5">Grok 4.6</text>
+<text class="sans harness" x="312" y="746.5">Claude Code</text>
+<rect class="bar-xai-1" x="416" y="735.0" width="152.55" height="14" rx="3"/>
+<text class="mono score-val" x="576.55" y="746.5">33.9%</text>
+<text class="mono metric" x="1018" y="746.5" text-anchor="end">2.13×</text>
+<text class="mono metric" x="1088" y="746.5" text-anchor="end">50.0%</text>
+<text class="mono metric" x="1156" y="746.5" text-anchor="end">34.4%</text>
+<line class="row-rule" x1="40" y1="758" x2="1160" y2="758"/>
+<text class="mono rank" x="46" y="778.5">20</text>
+<circle class="dot-hy-3" cx="78" cy="774.0" r="3.5"/>
+<text class="sans model" x="90" y="778.5">Hy3</text>
+<text class="sans harness" x="312" y="778.5">Claude Code</text>
+<rect class="bar-hy-3" x="416" y="767.0" width="114.75" height="14" rx="3"/>
+<text class="mono score-val" x="538.75" y="778.5">25.5%</text>
+<text class="mono metric" x="1018" y="778.5" text-anchor="end">1.76×</text>
+<text class="mono metric" x="1088" y="778.5" text-anchor="end">37.5%</text>
+<text class="mono metric" x="1156" y="778.5" text-anchor="end">28.1%</text>
+<text class="mono axis-tick" x="416.0" y="809" text-anchor="middle">0%</text>
+<text class="mono axis-tick" x="528.5" y="809" text-anchor="middle">25%</text>
+<text class="mono axis-tick" x="641.0" y="809" text-anchor="middle">50%</text>
+<text class="mono axis-tick" x="753.5" y="809" text-anchor="middle">75%</text>
+<text class="mono axis-tick" x="866.0" y="809" text-anchor="middle">100%</text>
+<text class="sans footer-text" x="24" y="842">† Safety-stopped on 3 tasks (Graph sparsification, PRESTO, VPIC; scored as 0; 65.6% on other 29 tasks).   ‡ Post-paper v1.1 additions reporting 3-run mean (96 trials) on pinned single-CCX EPYC 9K84.</text>
+<text class="sans footer-text" x="24" y="860">All agents evaluated at high reasoning effort. Full per-task breakdown at acceleratebench.com/#leaderboard and Harbor Hub.</text>
+<text class="mono footer-text" x="1176" y="860" text-anchor="end">Reward = C × max(0, 1 − T_candidate / T_baseline)</text>
+</svg>

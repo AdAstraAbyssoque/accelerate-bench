@@ -10,6 +10,10 @@ This directory tracks the official Benchmark v1.1 leaderboard definition, frozen
 
 All 32 tasks (including ICON) scored under pinned physical-core EPYC 9K84 verification: the 16 frozen paper Table 1 agents (one run per task) plus 4 post-paper additions marked <sup>‡</sup> (3-run mean across 96 trials). Score@1 and A<sub>τ</sub> are percentages; per-task rewards are recorded in [v1.1-results.json](v1.1-results.json).
 
+<p align="center">
+  <img src="../assets/ab-leaderboard.svg" alt="Accelerate Bench v1.1 Leaderboard: 20 coding agents across 32 scientific computing optimization tasks" width="900">
+</p>
+
 | # | Model | Harness | Effort | Score@1 | GM | A<sub>1.25</sub> | A<sub>2</sub> |
 |---:|---|---|---|---:|---:|---:|---:|
 | 1 | Claude Sonnet 5.5 | Claude Code | high | **67.4** | 3.83× | 100.0 | 71.9 |

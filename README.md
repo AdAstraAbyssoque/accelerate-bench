@@ -65,6 +65,10 @@ During `docker build`, `icon-atmosphere-checkpoint` fetches its official MPI-M /
 
 Official Benchmark v1.1 results across all 32 tasks (16 paper Table 1 agents at 1-run + 4 post-paper additions at 3-run mean, all scored under pinned physical-core EPYC 9K84 verification). See [`leaderboard/`](leaderboard/), the [Harbor Hub leaderboard](https://hub.harborframework.com/orgs/accelerate-bench/datasets/accelerate-bench?tab=leaderboard&leaderboard=main), and [acceleratebench.com/#leaderboard](https://acceleratebench.com/#leaderboard) for per-task results and submission instructions ([`leaderboard/SUBMIT.md`](leaderboard/SUBMIT.md)).
 
+<p align="center">
+  <img src="assets/ab-leaderboard.svg" alt="Accelerate Bench v1.1 Leaderboard: 20 coding agents across 32 scientific computing optimization tasks" width="900">
+</p>
+
 | # | Agent | Harness | Score@1 | GM | A<sub>1.25</sub> | A<sub>2</sub> |
 |---:|---|---|---:|---:|---:|---:|
 | 1 | Claude Sonnet 5.5 | Claude Code | **67.4** | 3.83× | 100.0 | 71.9 |

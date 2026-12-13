@@ -34,7 +34,7 @@ Accelerate Bench evaluates whether coding agents can speed up real scientific co
 
 [Open the chart](https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-domains.svg) to see resource limits on hover. Click a block to open the task on GitHub.
 
-<details>
+<details open>
 <summary><strong>All 32 tasks on GitHub and Harbor Hub</strong></summary>
 
 | Domain | Tasks (`tasks/` · Harbor Hub) |
@@ -88,7 +88,7 @@ During `docker build`, `icon-atmosphere-checkpoint` fetches its official MPI-M /
 
 [Open the chart](https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg) and hover over a bar to see the harness and speedup metrics.
 
-<details>
+<details open>
 <summary><strong>Full results for all 20 agents</strong></summary>
 
 | # | Agent | Harness | Score@1 (%) | GM | A<sub>1.25</sub> (%) | A<sub>2</sub> (%) |

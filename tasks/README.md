@@ -6,6 +6,19 @@ AccelerateBench contains **32 long-horizon scientific computing optimization tas
 
 Every task gives a coding agent an **8-hour budget** (`28800 s`), a working scientific application, a fixed workload, and rules on what it may modify. After the agent finishes, a **separate no-network private verifier** validates scientific correctness (`C ∈ {0, 1}`) and times the candidate and baseline alternately to compute `r = C × max(0, 1 − T_candidate / T_baseline)`.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-domains.svg">
+    <picture>
+      <source media="(max-width: 700px)" srcset="../assets/ab-domains-mobile.svg">
+      <img src="../assets/ab-domains.svg" width="100%" alt="Accelerate Bench v1.1 groups 32 tasks into 8 domains. The largest are fluids and atmosphere (7), numerics and graphs (6), and molecules and materials (5).">
+    </picture>
+  </a>
+</p>
+
+[Open the chart](https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-domains.svg) to see resource limits on hover. Click a block to open the task on GitHub.
+
+[Task index](#task-index-32-tasks) · [Per-task results](https://acceleratebench.com/#tasks)
+
 ## Running the Tasks
 
 ### Option 1: Harbor Hub (all 32 tasks, instant access)

@@ -21,11 +21,21 @@ Accelerate Bench evaluates whether coding agents can speed up real scientific co
 
 ## Tasks
 
-Browse all 32 task definitions directly in [`tasks/`](tasks/) ([index & resource limits](tasks/README.md)), run all 32 tasks directly from [Harbor Hub](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench) (`@v1.1-rc2`), download the full 32-task archive from [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench), or explore per-task breakdowns on the [website](https://acceleratebench.com/#tasks).
+[Task files](tasks/) · [Resource limits](tasks/README.md#task-index-32-tasks) · [Per-task results](https://acceleratebench.com/#tasks) · [Harbor Hub `@v1.1-rc2`](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench) · [Full archive on Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench)
 
 <p align="center">
-  <img src="assets/ab-domains.svg" alt="Accelerate Bench v1.1: 32 tasks grouped across 8 scientific domains" width="900">
+  <a href="https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-domains.svg">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/ab-domains-mobile.svg">
+      <img src="assets/ab-domains.svg" width="100%" alt="Accelerate Bench v1.1 groups 32 tasks into 8 domains. The largest are fluids and atmosphere (7), numerics and graphs (6), and molecules and materials (5).">
+    </picture>
+  </a>
 </p>
+
+[Open the chart](https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-domains.svg) to see resource limits on hover. Click a block to open the task on GitHub.
+
+<details>
+<summary><strong>All 32 tasks on GitHub and Harbor Hub</strong></summary>
 
 | Domain | Tasks (`tasks/` · Harbor Hub) |
 |---|---|
@@ -37,6 +47,8 @@ Browse all 32 task definitions directly in [`tasks/`](tasks/) ([index & resource
 | **Quantum circuits** (2) | [QuEST](tasks/quest-circuit-simulation/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/quest-circuit-simulation)) · [QiboTN](tasks/qibotn-tensor-network-circuits/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/qibotn-tensor-network-circuits)) |
 | **Machine learning** (2) | [Paged LM generation](tasks/paged-lm-generation/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/paged-lm-generation)) · [ThunderSVM](tasks/thundersvm-train-predict/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/thundersvm-train-predict)) |
 | **Scientific I/O** (2) | [DataLife](tasks/datalife-io-monitoring/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/datalife-io-monitoring)) · [IO500-derived](tasks/io500-file-io/) ([Hub](https://hub.harborframework.com/tasks/accelerate-bench/io500-file-io)) |
+
+</details>
 
 ## Running the Benchmark
 
@@ -63,16 +75,23 @@ During `docker build`, `icon-atmosphere-checkpoint` fetches its official MPI-M /
 
 ## Leaderboard
 
-Benchmark v1.1 across all 32 tasks ([interactive board](https://acceleratebench.com/#leaderboard) · [Harbor Hub](https://hub.harborframework.com/orgs/accelerate-bench/datasets/accelerate-bench?tab=leaderboard&leaderboard=main) · [submit](leaderboard/SUBMIT.md)):
+[Interactive leaderboard](https://acceleratebench.com/#leaderboard) · [Harbor Hub](https://hub.harborframework.com/orgs/accelerate-bench/datasets/accelerate-bench?tab=leaderboard&leaderboard=main) · [v1.1 results](leaderboard/v1.1-results.json) · [Metric definitions](leaderboard/README.md#metrics) · [Submit a result](leaderboard/SUBMIT.md)
 
 <p align="center">
-  <img src="assets/ab-leaderboard.svg" alt="Accelerate Bench v1.1 Leaderboard: Score@1 across 20 coding agents" width="900">
+  <a href="https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/ab-leaderboard-mobile.svg">
+      <img src="assets/ab-leaderboard.svg" width="100%" alt="Score@1 across 32 tasks for 20 agents. Claude Sonnet 5.5 leads at 67.4%, followed by Gemini-4-Neon at 64.3% and Claude Opus 5.5 at 59.4%.">
+    </picture>
+  </a>
 </p>
 
-<details>
-<summary>Full numeric table (Score@1, GM, A<sub>1.25</sub>, A<sub>2</sub> &amp; footnotes)</summary>
+[Open the chart](https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg) and hover over a bar to see the harness and speedup metrics.
 
-| # | Agent | Harness | Score@1 | GM | A<sub>1.25</sub> | A<sub>2</sub> |
+<details>
+<summary><strong>Full results for all 20 agents</strong></summary>
+
+| # | Agent | Harness | Score@1 (%) | GM | A<sub>1.25</sub> (%) | A<sub>2</sub> (%) |
 |---:|---|---|---:|---:|---:|---:|
 | 1 | Claude Sonnet 5.5 | Claude Code | **67.4** | 3.83× | 100.0 | 71.9 |
 | 2 | Gemini-4-Neon<sup>‡</sup> | Claude Code | **64.3** | 5.43× | 82.3 | 67.7 |

@@ -11,8 +11,15 @@ This directory tracks the official Benchmark v1.1 leaderboard definition, frozen
 All 32 tasks (including ICON) scored under pinned physical-core EPYC 9K84 verification: the 16 frozen paper Table 1 agents (one run per task) plus 4 post-paper additions marked <sup>‡</sup> (3-run mean across 96 trials). Score@1 and A<sub>τ</sub> are percentages; per-task rewards are recorded in [v1.1-results.json](v1.1-results.json).
 
 <p align="center">
-  <img src="../assets/ab-leaderboard.svg" alt="Accelerate Bench v1.1 Leaderboard: 20 coding agents across 32 scientific computing optimization tasks" width="900">
+  <a href="https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg">
+    <picture>
+      <source media="(max-width: 700px)" srcset="../assets/ab-leaderboard-mobile.svg">
+      <img src="../assets/ab-leaderboard.svg" width="100%" alt="Score@1 across 32 tasks for 20 agents. Claude Sonnet 5.5 leads at 67.4%, followed by Gemini-4-Neon at 64.3% and Claude Opus 5.5 at 59.4%.">
+    </picture>
+  </a>
 </p>
+
+[Open the chart](https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg) and hover over a bar to see the harness and speedup metrics.
 
 | # | Model | Harness | Effort | Score@1 | GM | A<sub>1.25</sub> | A<sub>2</sub> |
 |---:|---|---|---|---:|---:|---:|---:|

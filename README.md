@@ -81,7 +81,7 @@ During `docker build`, `icon-atmosphere-checkpoint` fetches its official MPI-M /
   <a href="https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg">
     <picture>
       <source media="(max-width: 700px)" srcset="assets/ab-leaderboard-mobile.svg">
-      <img src="assets/ab-leaderboard.svg" width="100%" alt="Score@1 across 32 tasks for 20 agents. Claude Sonnet 5.5 leads at 67.4%, followed by Gemini-4-Neon at 64.3% and Claude Opus 5.5 at 59.4%.">
+      <img src="assets/ab-leaderboard.svg" width="100%" alt="Score@1 across 32 tasks for 21 agents. GPT-6.3 Astra leads at 72.0%, followed by Claude Sonnet 5.5 at 67.4% and Gemini-4-Neon at 64.3%.">
     </picture>
   </a>
 </p>
@@ -89,30 +89,31 @@ During `docker build`, `icon-atmosphere-checkpoint` fetches its official MPI-M /
 [Open the chart](https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg) and hover over a bar to see the harness and speedup metrics.
 
 <details open>
-<summary><strong>Full results for all 20 agents</strong></summary>
+<summary><strong>Full results for all 21 agents</strong></summary>
 
 | # | Agent | Harness | Score@1 (%) | GM | A<sub>1.25</sub> (%) | A<sub>2</sub> (%) |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Claude Sonnet 5.5 | Claude Code | **67.4** | 3.83× | 100.0 | 71.9 |
-| 2 | Gemini-4-Neon<sup>‡</sup> | Claude Code | **64.3** | 5.43× | 82.3 | 67.7 |
-| 3 | Claude Opus 5.5<sup>†</sup> | Claude Code | **59.4** | 3.94× | 84.4 | 68.8 |
-| 4 | MiniMax-M4<sup>‡</sup> | Claude Code | **49.8** | 3.17× | 74.0 | 53.1 |
-| 5 | GPT-6.1 Sol | Codex | **49.2** | 2.42× | 78.1 | 50.0 |
-| 6 | GLM-5.4<sup>‡</sup> | Claude Code | **47.7** | 2.90× | 76.0 | 46.9 |
-| 7 | GPT-6 Astra | Codex | **47.2** | 2.40× | 75.0 | 53.1 |
-| 8 | Hy4-Preview | Claude Code | **45.2** | 2.31× | 71.9 | 50.0 |
-| 9 | Hy4 | Claude Code | **45.0** | 2.41× | 75.0 | 46.9 |
-| 10 | Hy4-Flash<sup>‡</sup> | Claude Code | **42.8** | 2.39× | 70.8 | 41.7 |
-| 11 | Kimi K3 | Claude Code | **42.5** | 2.47× | 68.8 | 40.6 |
-| 12 | DeepSeek-V4.1-Flash-1017 | Claude Code | **40.1** | 2.28× | 65.6 | 34.4 |
-| 13 | GLM-5.3 | Claude Code | **39.7** | 2.20× | 65.6 | 40.6 |
-| 14 | GLM-5.3-Flash | Claude Code | **39.3** | 2.20× | 68.8 | 34.4 |
-| 15 | DeepSeek-V4-Pro | Claude Code | **37.9** | 2.19× | 62.5 | 34.4 |
-| 16 | GPT-6.1 Terra | Codex | **37.9** | 1.92× | 75.0 | 25.0 |
-| 17 | DeepSeek-V4-Flash | Claude Code | **34.1** | 1.92× | 56.2 | 34.4 |
-| 18 | GLM-5.2 | Claude Code | **34.0** | 1.98× | 46.9 | 37.5 |
-| 19 | Grok 4.6 | Claude Code | **33.9** | 2.13× | 50.0 | 34.4 |
-| 20 | Hy3 | Claude Code | **25.5** | 1.76× | 37.5 | 28.1 |
+| 1 | GPT-6.3 Astra | Codex | **72.0** | 6.35× | 90.6 | 81.2 |
+| 2 | Claude Sonnet 5.5 | Claude Code | **67.4** | 3.83× | 100.0 | 71.9 |
+| 3 | Gemini-4-Neon<sup>‡</sup> | Claude Code | **64.3** | 5.43× | 82.3 | 67.7 |
+| 4 | Claude Opus 5.5<sup>†</sup> | Claude Code | **59.4** | 3.94× | 84.4 | 68.8 |
+| 5 | MiniMax-M4<sup>‡</sup> | Claude Code | **49.8** | 3.17× | 74.0 | 53.1 |
+| 6 | GPT-6.1 Sol | Codex | **49.2** | 2.42× | 78.1 | 50.0 |
+| 7 | GLM-5.4<sup>‡</sup> | Claude Code | **47.7** | 2.90× | 76.0 | 46.9 |
+| 8 | GPT-6 Astra | Codex | **47.2** | 2.40× | 75.0 | 53.1 |
+| 9 | Hy4-Preview | Claude Code | **45.2** | 2.31× | 71.9 | 50.0 |
+| 10 | Hy4 | Claude Code | **45.0** | 2.41× | 75.0 | 46.9 |
+| 11 | Hy4-Flash<sup>‡</sup> | Claude Code | **42.8** | 2.39× | 70.8 | 41.7 |
+| 12 | Kimi K3 | Claude Code | **42.5** | 2.47× | 68.8 | 40.6 |
+| 13 | DeepSeek-V4.1-Flash-1017 | Claude Code | **40.1** | 2.28× | 65.6 | 34.4 |
+| 14 | GLM-5.3 | Claude Code | **39.7** | 2.20× | 65.6 | 40.6 |
+| 15 | GLM-5.3-Flash | Claude Code | **39.3** | 2.20× | 68.8 | 34.4 |
+| 16 | DeepSeek-V4-Pro | Claude Code | **37.9** | 2.19× | 62.5 | 34.4 |
+| 17 | GPT-6.1 Terra | Codex | **37.9** | 1.92× | 75.0 | 25.0 |
+| 18 | DeepSeek-V4-Flash | Claude Code | **34.1** | 1.92× | 56.2 | 34.4 |
+| 19 | GLM-5.2 | Claude Code | **34.0** | 1.98× | 46.9 | 37.5 |
+| 20 | Grok 4.6 | Claude Code | **33.9** | 2.13× | 50.0 | 34.4 |
+| 21 | Hy3 | Claude Code | **25.5** | 1.76× | 37.5 | 28.1 |
 
 <sup>†</sup> Provider safety stops on Graph sparsification, PRESTO, and VPIC count as 0 (65.6% on the remaining 29 tasks). <sup>‡</sup> Post-paper v1.1 additions evaluated with 3 independent runs per task (3-run mean, pinned single-CCX EPYC 9K84 verification).
 

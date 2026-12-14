@@ -20,6 +20,11 @@ description: >-
   [acceleratebench.com](https://acceleratebench.com/#leaderboard). † Three
   Claude Opus 5.5 runs (Graph sparsification, PRESTO, VPIC) were stopped by the
   provider's safety system and count as 0 (65.6% on the other 29 tasks).
+  Ongoing post-paper evaluations are maintained by Bowen Liu in a personal
+  capacity; because long-horizon 8h runs can occasionally encounter API,
+  harness, or infrastructure variance, model teams and researchers are welcome
+  to contact [bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hkust-gz.edu.cn)
+  to align setups, review results, or co-build the benchmark.
 visibility: public
 dataset_version_ids:
 - 1a284bd4-40f2-4cc1-b7d8-3875c05ba014

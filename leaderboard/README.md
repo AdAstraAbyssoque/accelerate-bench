@@ -48,6 +48,9 @@ All 32 tasks (including ICON) scored under pinned physical-core EPYC 9K84 verifi
 <sup>†</sup> The provider's safety system stopped the Claude Opus 5.5 runs on Graph sparsification, PRESTO, and VPIC; they count as failures with zero reward. On its remaining 29 tasks, Claude Opus 5.5 scores 65.6%.
 <sup>‡</sup> Post-paper v1.1 additions (`Gemini-4-Neon`, `MiniMax-M4`, `GLM-5.4`, `Hy4-Flash`) evaluated across 3 independent runs per task (3-run mean) under pinned single-CCX AMD EPYC 9K84 verification.
 
+> [!NOTE]
+> **Evaluation & Community Note:** Ongoing post-paper evaluations and leaderboard updates are maintained by Bowen Liu in a personal capacity. Because long-horizon 8-hour runs can occasionally be affected by upstream API availability, harness configuration differences, or evaluation-infrastructure variance, model teams and researchers who notice discrepancies or would like to align setups, verify results, or co-build Accelerate Bench are warmly welcome to reach out at [bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hkust-gz.edu.cn).
+
 ## Metrics
 
 For each task, the private verifier checks correctness ($C \in \{0, 1\}$) and times the candidate and unmodified reference alternately on the same workload:

@@ -119,6 +119,9 @@ During `docker build`, `icon-atmosphere-checkpoint` fetches its official MPI-M /
 
 </details>
 
+> [!NOTE]
+> **Evaluation & Community Note:** Ongoing post-paper evaluations and leaderboard updates are maintained by Bowen Liu in a personal capacity. Because long-horizon 8-hour runs can occasionally be affected by upstream API availability, harness configuration differences, or evaluation-infrastructure variance, model teams and researchers who notice discrepancies or would like to align setups, verify results, or co-build Accelerate Bench are warmly welcome to reach out at [bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hkust-gz.edu.cn).
+
 ## Documentation & Contamination
 
 - [`docs/reproducibility.md`](docs/reproducibility.md) — Reporting rules, hardware isolation, and audit artifacts
@@ -147,3 +150,5 @@ Contact: Bowen Liu ([bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hku
 ## 中文简介
 
 Accelerate Bench 评测编码 agent 在保持结果正确的前提下加速完整科学计算应用的能力。v1.1 共 32 道 Harbor CPU 任务（覆盖 8 个领域，单题 8 小时预算），全部 32 题已统一发布至 GitHub、[Harbor Hub](https://hub.harborframework.com/datasets/accelerate-bench/accelerate-bench)（`harbor run -d accelerate-bench/accelerate-bench@v1.1-rc2`）和 [Hugging Face](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench)（自动开通并校验下载）；ICON 网格在镜像构建期自动从官方源拉取并校验固定 SHA-256。单题得分 `r = C × max(0, 1 − T_候选 / T_基线)`，Score@1 为 32 题均值；全部题目含去污染 canary 标记，仅供评测，请勿用于训练。
+
+**评测说明与共建邀请：** 论文发布后的持续评测与榜单维护由刘博文（Bowen Liu）以个人身份推进。鉴于 8 小时级别的长时程评测仍可能受到上游 API 稳定性、Agent 框架配置差异或评测基础设施波动的影响，欢迎各模型团队与社区研究者随时邮件联系 [bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hkust-gz.edu.cn)，一起对齐评测配置、核对结果并共建 Accelerate Bench。

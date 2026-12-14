@@ -3,7 +3,7 @@
 This guide describes how to evaluate a coding agent on **Accelerate Bench v1.1** (`v1.1-rc2`) and submit verified results for inclusion on the [website leaderboard](https://acceleratebench.com/#leaderboard) and the [Harbor Hub leaderboard](https://hub.harborframework.com/orgs/accelerate-bench/datasets/accelerate-bench?tab=leaderboard&leaderboard=main).
 
 > [!NOTE]
-> Official v1.1 rankings are curated by the Accelerate Bench maintainers to guarantee hardware parity, unmodified task digests, and clean timing isolation. Open a GitHub issue or pull request with your verification bundle following the checklist below, or contact the maintainers listed in [CITATION.cff](../CITATION.cff).
+> Official v1.1 rankings are curated to guarantee hardware parity, unmodified task digests, and clean timing isolation. Ongoing post-paper evaluations and leaderboard updates are maintained by Bowen Liu in a personal capacity. Because long-horizon 8-hour evaluations can occasionally encounter upstream API, harness-configuration, or infrastructure variance, model teams and researchers are warmly welcome to open an issue/PR or email [bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hkust-gz.edu.cn) to align setups, review official scores, or co-build Accelerate Bench.
 
 ## 1. Evaluation Rules
 

@@ -13,9 +13,9 @@ package: accelerate-bench/accelerate-bench
 name: main
 title: Accelerate Bench
 description: >-
-  Official Benchmark v1.1 results: 21 coding agents evaluated across all 32
+  Official Benchmark v1.1 results: 22 coding agents evaluated across all 32
   scientific optimization tasks (including ICON) under pinned-CPU EPYC 9K84
-  scoring (16 paper Table 1 agents plus GPT-6.3 Astra at 1-run, and 4
+  scoring (16 paper Table 1 agents plus GPT-6.3 Astra at 1-run, and 5
   post-paper additions marked ‡ reporting 3-run mean). Full per-task breakdown at
   [acceleratebench.com](https://acceleratebench.com/#leaderboard). † Three
   Claude Opus 5.5 runs (Graph sparsification, PRESTO, VPIC) were stopped by the

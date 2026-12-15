@@ -8,13 +8,13 @@ This directory tracks the official Benchmark v1.1 leaderboard definition, frozen
 
 ## Official v1.1 Results
 
-All 32 tasks (including ICON) scored under pinned physical-core EPYC 9K84 verification: the 16 frozen paper Table 1 agents (one run per task) plus 5 post-paper additions (`GPT-6.3 Astra` at 1-run, and 4 models marked <sup>‡</sup> reporting the 3-run mean across 96 trials). Score@1 and A<sub>τ</sub> are percentages; per-task rewards are recorded in [v1.1-results.json](v1.1-results.json).
+All 32 tasks (including ICON) scored under pinned physical-core EPYC 9K84 verification: the 16 frozen paper Table 1 agents (one run per task) plus 6 post-paper additions (`GPT-6.3 Astra` at 1-run, and 5 models marked <sup>‡</sup> reporting the 3-run mean across 96 trials). Score@1 and A<sub>τ</sub> are percentages; per-task rewards are recorded in [v1.1-results.json](v1.1-results.json).
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg">
     <picture>
       <source media="(max-width: 700px)" srcset="../assets/ab-leaderboard-mobile.svg">
-      <img src="../assets/ab-leaderboard.svg" width="100%" alt="Score@1 across 32 tasks for 21 agents. GPT-6.3 Astra leads at 72.0%, followed by Claude Sonnet 5.5 at 67.4% and Gemini-4-Neon at 64.3%.">
+      <img src="../assets/ab-leaderboard.svg" width="100%" alt="Score@1 across 32 tasks for 22 agents. GPT-6.3 Astra leads at 72.0%, followed by Claude Sonnet 5.5 at 67.4% and Gemini-4-Neon at 64.3%.">
     </picture>
   </a>
 </p>
@@ -26,27 +26,28 @@ All 32 tasks (including ICON) scored under pinned physical-core EPYC 9K84 verifi
 | 1 | GPT-6.3 Astra | Codex | max | **72.0** | 6.35× | 90.6 | 81.2 |
 | 2 | Claude Sonnet 5.5 | Claude Code | high | **67.4** | 3.83× | 100.0 | 71.9 |
 | 3 | Gemini-4-Neon<sup>‡</sup> | Claude Code | high | **64.3** | 5.43× | 82.3 | 67.7 |
-| 4 | Claude Opus 5.5<sup>†</sup> | Claude Code | high | **59.4** | 3.94× | 84.4 | 68.8 |
-| 5 | MiniMax-M4<sup>‡</sup> | Claude Code | high | **49.8** | 3.17× | 74.0 | 53.1 |
-| 6 | GPT-6.1 Sol | Codex | high | **49.2** | 2.42× | 78.1 | 50.0 |
-| 7 | GLM-5.4<sup>‡</sup> | Claude Code | high | **47.7** | 2.90× | 76.0 | 46.9 |
-| 8 | GPT-6 Astra | Codex | high | **47.2** | 2.40× | 75.0 | 53.1 |
-| 9 | Hy4-Preview | Claude Code | high | **45.2** | 2.31× | 71.9 | 50.0 |
-| 10 | Hy4 | Claude Code | high | **45.0** | 2.41× | 75.0 | 46.9 |
-| 11 | Hy4-Flash<sup>‡</sup> | Claude Code | high | **42.8** | 2.39× | 70.8 | 41.7 |
-| 12 | Kimi K3 | Claude Code | high | **42.5** | 2.47× | 68.8 | 40.6 |
-| 13 | DeepSeek-V4.1-Flash-1017 | Claude Code | high | **40.1** | 2.28× | 65.6 | 34.4 |
-| 14 | GLM-5.3 | Claude Code | high | **39.7** | 2.20× | 65.6 | 40.6 |
-| 15 | GLM-5.3-Flash | Claude Code | high | **39.3** | 2.20× | 68.8 | 34.4 |
-| 16 | DeepSeek-V4-Pro | Claude Code | high | **37.9** | 2.19× | 62.5 | 34.4 |
-| 17 | GPT-6.1 Terra | Codex | high | **37.9** | 1.92× | 75.0 | 25.0 |
-| 18 | DeepSeek-V4-Flash | Claude Code | high | **34.1** | 1.92× | 56.2 | 34.4 |
-| 19 | GLM-5.2 | Claude Code | high | **34.0** | 1.98× | 46.9 | 37.5 |
-| 20 | Grok 4.6 | Claude Code | high | **33.9** | 2.13× | 50.0 | 34.4 |
-| 21 | Hy3 | Claude Code | high | **25.5** | 1.76× | 37.5 | 28.1 |
+| 4 | DeepSeek-V4.1-Flash-1214<sup>‡</sup> | Claude Code | max | **61.2** | 4.17× | 80.2 | 70.8 |
+| 5 | Claude Opus 5.5<sup>†</sup> | Claude Code | high | **59.4** | 3.94× | 84.4 | 68.8 |
+| 6 | MiniMax-M4<sup>‡</sup> | Claude Code | high | **49.8** | 3.17× | 74.0 | 53.1 |
+| 7 | GPT-6.1 Sol | Codex | high | **49.2** | 2.42× | 78.1 | 50.0 |
+| 8 | GLM-5.4<sup>‡</sup> | Claude Code | high | **47.7** | 2.90× | 76.0 | 46.9 |
+| 9 | GPT-6 Astra | Codex | high | **47.2** | 2.40× | 75.0 | 53.1 |
+| 10 | Hy4-Preview | Claude Code | high | **45.2** | 2.31× | 71.9 | 50.0 |
+| 11 | Hy4 | Claude Code | high | **45.0** | 2.41× | 75.0 | 46.9 |
+| 12 | Hy4-Flash<sup>‡</sup> | Claude Code | high | **42.8** | 2.39× | 70.8 | 41.7 |
+| 13 | Kimi K3 | Claude Code | high | **42.5** | 2.47× | 68.8 | 40.6 |
+| 14 | DeepSeek-V4.1-Flash-1017 | Claude Code | high | **40.1** | 2.28× | 65.6 | 34.4 |
+| 15 | GLM-5.3 | Claude Code | high | **39.7** | 2.20× | 65.6 | 40.6 |
+| 16 | GLM-5.3-Flash | Claude Code | high | **39.3** | 2.20× | 68.8 | 34.4 |
+| 17 | DeepSeek-V4-Pro | Claude Code | high | **37.9** | 2.19× | 62.5 | 34.4 |
+| 18 | GPT-6.1 Terra | Codex | high | **37.9** | 1.92× | 75.0 | 25.0 |
+| 19 | DeepSeek-V4-Flash | Claude Code | high | **34.1** | 1.92× | 56.2 | 34.4 |
+| 20 | GLM-5.2 | Claude Code | high | **34.0** | 1.98× | 46.9 | 37.5 |
+| 21 | Grok 4.6 | Claude Code | high | **33.9** | 2.13× | 50.0 | 34.4 |
+| 22 | Hy3 | Claude Code | high | **25.5** | 1.76× | 37.5 | 28.1 |
 
 <sup>†</sup> The provider's safety system stopped the Claude Opus 5.5 runs on Graph sparsification, PRESTO, and VPIC; they count as failures with zero reward. On its remaining 29 tasks, Claude Opus 5.5 scores 65.6%.
-<sup>‡</sup> Post-paper v1.1 additions (`Gemini-4-Neon`, `MiniMax-M4`, `GLM-5.4`, `Hy4-Flash`) evaluated across 3 independent runs per task (3-run mean) under pinned single-CCX AMD EPYC 9K84 verification.
+<sup>‡</sup> Post-paper v1.1 additions (`Gemini-4-Neon`, `DeepSeek-V4.1-Flash-1214`, `MiniMax-M4`, `GLM-5.4`, `Hy4-Flash`) evaluated across 3 independent runs per task (3-run mean) under pinned single-CCX AMD EPYC 9K84 verification.
 
 > [!NOTE]
 > **Evaluation & Community Note:** Ongoing post-paper evaluations and leaderboard updates are maintained by Bowen Liu in a personal capacity. Because long-horizon 8-hour runs can occasionally be affected by upstream API availability, harness configuration differences, or evaluation-infrastructure variance, model teams and researchers who notice discrepancies or would like to align setups, verify results, or co-build Accelerate Bench are warmly welcome to reach out at [bliu690@connect.hkust-gz.edu.cn](mailto:bliu690@connect.hkust-gz.edu.cn).

@@ -8,7 +8,7 @@ This directory tracks the official Benchmark v1.1 leaderboard definition, frozen
 
 ## Official v1.1 Results
 
-All 32 tasks (including ICON) scored under pinned physical-core EPYC 9K84 verification: the 16 frozen paper Table 1 agents (one run per task) plus 6 post-paper additions (`GPT-6.3 Astra` at 1-run, and 5 models marked <sup>‡</sup> reporting the 3-run mean across 96 trials). Score@1 and A<sub>τ</sub> are percentages; per-task rewards are recorded in [v1.1-results.json](v1.1-results.json).
+22 coding agents evaluated across all 32 tasks (including ICON) under pinned physical-core EPYC 9K84 verification — covering the 16 paper Table 1 agents and `GPT-6.3 Astra` (1 run per task), plus 5 post-paper additions marked <sup>‡</sup> reporting the 3-run mean (96 trials each). Score@1 and A<sub>τ</sub> are percentages; per-task rewards are recorded in [v1.1-results.json](v1.1-results.json).
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench/main/assets/ab-leaderboard.svg">
@@ -60,7 +60,7 @@ For each task, the private verifier checks correctness ($C \in \{0, 1\}$) and ti
 r = C × max(0, 1 − T_candidate / T_baseline)
 ```
 
-- **Score@1 (%)**: mean reward $r \times 100$ across all 32 tasks (one run per task).
+- **Score@1 (%)**: mean reward $r \times 100$ across all 32 tasks (one scored run per task; 3-run mean for post-paper <sup>‡</sup> additions).
 - **GM**: geometric mean speedup across all 32 tasks, counting incorrect or unaccelerated outcomes as $1.0\times$.
 - **A<sub>1.25</sub> / A<sub>2</sub> (%)**: share of tasks that are correct and at least $1.25\times$ or $2.0\times$ faster than baseline.
 
@@ -69,7 +69,7 @@ r = C × max(0, 1 − T_candidate / T_baseline)
 | File | Purpose |
 |---|---|
 | [`leaderboard.yaml`](leaderboard.yaml) | Harbor Hub curated leaderboard definition (`accelerate-bench/accelerate-bench/main`) |
-| [`v1.1-results.json`](v1.1-results.json) | Frozen v1.1 summary and per-task rewards for all 20 models × 32 tasks |
+| [`v1.1-results.json`](v1.1-results.json) | Benchmark v1.1 summary and per-task rewards for all 22 agents × 32 tasks |
 | [`SUBMIT.md`](SUBMIT.md) | Evaluation protocol, Harbor Hub schema contract, and submission checklist |
 
 Inspect the live board from the command line with Harbor:

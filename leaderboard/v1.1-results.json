@@ -1,7 +1,7 @@
 {
   "title": "Accelerate Bench: Evaluating Agents for Application-Level Program Optimization",
-  "snapshot": "Benchmark v1.1: 16 paper Table 1 agents (1-run) plus 6 post-paper additions (1 at 1-run and 5 at 3-run mean); all final programs scored under pinned physical-core EPYC 9K84 verification (updated 15 December 2026)",
-  "metric_note": "The leaderboard combines the 16 frozen paper Table 1 agents (512 single-run outcomes) with 6 post-paper additions scored under pinned single-CCX AMD EPYC 9K84 physical cores: GPT-6.3 Astra (Codex, max effort, 1 run per task) and 5 models evaluated over 3 independent runs per task (Gemini-4-Neon, DeepSeek-V4.1-Flash-1214, MiniMax-M4, GLM-5.4, and Hy4-Flash; marked ‡, reporting the 3-run mean across 96 outcomes). On Graph sparsification, PRESTO and VPIC, the provider's safety system stopped the Claude Opus 5.5 run; these runs count as failures with zero reward (65.6% on its other 29 tasks). Per-task rewards are rounded; recompute nothing from them.",
+  "snapshot": "Benchmark v1.1: 22 coding agents across 32 tasks (16 paper Table 1 agents + GPT-6.3 Astra at 1-run, and 5 post-paper additions at 3-run mean); all final programs scored under pinned physical-core EPYC 9K84 verification (updated 16 December 2026)",
+  "metric_note": "The v1.1 leaderboard covers 22 coding agents across 32 tasks scored under pinned physical-core AMD EPYC 9K84 verification: the 16 paper Table 1 agents and GPT-6.3 Astra (Codex, max effort) at 1 run per task, plus 5 post-paper additions evaluated over 3 independent runs per task (Gemini-4-Neon, DeepSeek-V4.1-Flash-1214, MiniMax-M4, GLM-5.4, and Hy4-Flash; marked ‡, reporting the 3-run mean across 96 outcomes). On Graph sparsification, PRESTO and VPIC, the provider's safety system stopped the Claude Opus 5.5 run; these runs count as failures with zero reward (65.6% on its other 29 tasks). Per-task rewards are rounded; recompute nothing from them.",
   "models": [
     {
       "name": "GPT-6.3 Astra",
@@ -1650,16 +1650,16 @@
     "Peking University"
   ],
   "sources": {
-    "leaderboard": "Paper Table 1 (16 models, 1-run) + verified post-paper v1.1 updates (GPT-6.3 Astra 1-run; 5 models 3-run mean)",
+    "leaderboard": "22 coding agents on benchmark v1.1: paper Table 1 (16 agents, 1-run) + verified post-paper updates (GPT-6.3 Astra 1-run; 5 agents 3-run mean)",
     "tasks": "task.toml of the released v1.1 task packages",
-    "per_task": "First-run rewards on benchmark v1.1 from the frozen snapshot behind Table 1",
+    "per_task": "Per-task rewards on benchmark v1.1 for all 22 agents (1-run for paper Table 1 and GPT-6.3 Astra; 3-run mean for the 5 post-paper ‡ additions)",
     "analysis": "Separate 480-run analysis cohort on benchmark v1.0; paper Section 5 and appendices"
   },
   "selection": {
     "snapshot_id": "v11-round1-unified-20261116",
     "benchmark_version": "1.1",
-    "aggregation": "first_run (paper Table 1, 16 models + GPT-6.3 Astra); 3_run_mean (post-paper additions, 5 models)",
-    "scoring": "all final programs scored once on the same machine",
+    "aggregation": "22 agents total: first_run (16 paper Table 1 agents + GPT-6.3 Astra) and 3_run_mean (5 post-paper ‡ additions)",
+    "scoring": "all final programs scored under pinned physical-core EPYC 9K84 verification",
     "not_listed": [
       "Gemini-3.8-Flash"
     ],
